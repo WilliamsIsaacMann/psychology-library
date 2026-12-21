@@ -9,3 +9,6 @@
 - `guides.jpg` - File:Open Book Tahquitz.JPG - Public domain - by OMCV - https://commons.wikimedia.org/wiki/File:Open_Book_Tahquitz.JPG
 - `grammar.jpg` - File:Day 185 - West Midlands Police - Letter (9207104075).jpg - CC BY-SA 2.0 - by West Midlands Police from West Midlands, United Kingdom - https://commons.wikimedia.org/wiki/File:Day_185_-_West_Midlands_Police_-_Letter_(9207104075).jpg
 - `library.jpg` - File:Bookshelf Prunksaal OeNB Vienna AT matl00786ch.jpg - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Bookshelf_Prunksaal_OeNB_Vienna_AT_matl00786ch.jpg
+- `being-beloved.jpg` - File:Three friends by train tracks (Unsplash).jpg - CC0 - https://commons.wikimedia.org/wiki/File:Three_friends_by_train_tracks_(Unsplash).jpg
+- `talking-casually.jpg` - File:Wikimania 2009 - Attendees talking (1).jpg - CC BY 3.0 - https://commons.wikimedia.org/wiki/File:Wikimania_2009_-_Attendees_talking_(1).jpg
+- `reading-people.jpg` - File:Palaestra conversation MAR Palermo NI2052.jpg - CC BY 2.5 - https://commons.wikimedia.org/wiki/File:Palaestra_conversation_MAR_Palermo_NI2052.jpg
