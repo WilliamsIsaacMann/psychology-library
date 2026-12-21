@@ -12,3 +12,4 @@
 - `being-beloved.jpg` - File:Three friends by train tracks (Unsplash).jpg - CC0 - https://commons.wikimedia.org/wiki/File:Three_friends_by_train_tracks_(Unsplash).jpg
 - `talking-casually.jpg` - File:Wikimania 2009 - Attendees talking (1).jpg - CC BY 3.0 - https://commons.wikimedia.org/wiki/File:Wikimania_2009_-_Attendees_talking_(1).jpg
 - `reading-people.jpg` - File:Palaestra conversation MAR Palermo NI2052.jpg - CC BY 2.5 - https://commons.wikimedia.org/wiki/File:Palaestra_conversation_MAR_Palermo_NI2052.jpg
+- `attracting-girls.jpg` - File:Lesbian Couple love in bed 01.jpg - CC BY 2.0 - https://commons.wikimedia.org/wiki/File:Lesbian_Couple_love_in_bed_01.jpg
