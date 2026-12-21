@@ -93,3 +93,14 @@
 - `talking-casually-7.jpg` - File:Two young people demonstrating a lively conversation.jpg - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Two_young_people_demonstrating_a_lively_conversation.jpg
 - `talking-casually-8.jpg` - File:Frances (Appleton) Longfellow to Isaac Appleton Jewett, 6 January 1842 (0279920b-8c5f-4d2c-9aa1-71db56c475d3).jpg - Public domain - https://commons.wikimedia.org/wiki/File:Frances_(Appleton)_Longfellow_to_Isaac_Appleton_Jewett,_6_January_1842_(0279920b-8c5f-4d2c-9aa1-71db56c475d3).jpg
 - `talking-casually-9.jpg` - File:Two young people demonstrating a lively conversation.jpg - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Two_young_people_demonstrating_a_lively_conversation.jpg
+- `gifting-1.jpg` - File:Giving a gift.jpg - CC BY 2.0 - https://commons.wikimedia.org/wiki/File:Giving_a_gift.jpg
+- `gifting-3.jpg` - File:KOCIS Korea-Japan Festival 2011 in Tokyo (6259532719).jpg - CC BY-SA 2.0 - https://commons.wikimedia.org/wiki/File:KOCIS_Korea-Japan_Festival_2011_in_Tokyo_(6259532719).jpg
+- `reading-people-2.jpg` - File:Hao Kuei as Snow Miku sitting and giving heart hand gesture 20200823b.jpg - CC0 - https://commons.wikimedia.org/wiki/File:Hao_Kuei_as_Snow_Miku_sitting_and_giving_heart_hand_gesture_20200823b.jpg
+- `reading-people-3.jpg` - File:Day 14 Occupy Wall Street September 30 2011 Shankbone 2.JPG - CC BY 3.0 - https://commons.wikimedia.org/wiki/File:Day_14_Occupy_Wall_Street_September_30_2011_Shankbone_2.JPG
+- `steering-conversations-2.jpg` - Opera House - Water Street, Buxton - BY-SA 2.0 - by ell brown - https://www.flickr.com/photos/39415781@N06/15218321920
+- `steering-conversations-3.jpg` - File:Memorial Day flight, Djibouti, May 2011 (5789687788).jpg - CC BY 2.0 - https://commons.wikimedia.org/wiki/File:Memorial_Day_flight,_Djibouti,_May_2011_(5789687788).jpg
+- `steering-conversations-4.jpg` - File:My Non Digital Campfire (15289857900).jpg - CC BY 2.0 - https://commons.wikimedia.org/wiki/File:My_Non_Digital_Campfire_(15289857900).jpg
+- `steering-conversations-9.jpg` - Exit - Stage Left - BY-SA 2.0 - by Anne Worner - https://www.flickr.com/photos/28652129@N06/15159899387
+- `steering-conversations-3.jpg` - REPLACED assets/sections/steering-conversations-3.jpg -> File:MND-B DCG listens to Iraqi concerns west of Baghdad DVIDS76726.jpg - Public domain - https://commons.wikimedia.org/wiki/File:MND-B_DCG_listens_to_Iraqi_concerns_west_of_Baghdad_DVIDS76726.jpg
+- `steering-conversations-2.png` - REPLACED -> File:Ballroom dance.png - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Ballroom_dance.png
+
