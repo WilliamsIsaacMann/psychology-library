@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Search - Psycology Lectures</title>
+<meta name="description" content="A local library of psychology concepts. The channels that teach them speak in their own words.">
+<meta property="og:title" content="Search - Psycology Lectures">
+<meta property="og:description" content="A local library of psychology concepts. The channels that teach them speak in their own words.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://williamsisaacmann.github.io/psychology-library/search.html">
+<meta property="og:image" content="https://williamsisaacmann.github.io/psychology-library/assets/covers/library.jpg">
+<meta property="og:site_name" content="Psycology Lectures">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="masthead">
+  <div class="masthead-inner">
+    <a class="wordmark" href="index.html">Psycology Lectures</a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="guides/index.html">Guides</a>
+      <a href="library.html">Library</a>
+      <a href="topics.html">Topics</a>
+      <a href="grammar.html">Grammar</a>
+      <a href="search.html">Search</a>
+      <a href="about.html">About</a>
+    </nav>
+  </div>
+</header>
+<main>
+
+<section class="hero">
+  <p class="eyebrow">Search</p>
+  <h1>Find something</h1>
+  <form id="search-form" class="search-box" role="search">
+    <input id="search-q" type="search" name="q" placeholder="Search concepts, guides, channels, grammar..." aria-label="Search the site" autofocus>
+    <button type="submit">Search</button>
+  </form>
+  <p class="lede" id="search-status">Type a word or a phrase. Titles rank first, then topics, then the full text.</p>
+</section>
+<div class="search-kinds" id="search-kinds">
+  <button data-kind="" class="kind-chip is-on">All</button>
+  <button data-kind="guide" class="kind-chip">Guides</button>
+  <button data-kind="concept" class="kind-chip">Concepts</button>
+  <button data-kind="channel" class="kind-chip">Channels</button>
+  <button data-kind="grammar" class="kind-chip">Grammar</button>
+  <button data-kind="topic" class="kind-chip">Topics</button>
+</div>
+<div id="search-results" class="search-results"></div>
+<script src="assets/search.js"></script>
+
+</main>
+<footer class="colophon">
+  <p>Transcripts were collected with the IDE's <code>youtube</code> tool.
+  Quotes are verbatim from the channels' captions. I cleaned punctuation, nothing else. Auto-captions may contain errors.
+  Every sentence in a concept entry names its channel. If a claim has no channel, it is mine, and I say so.</p>
+  <p><strong>This is education, not therapy.</strong> Nothing here replaces a licensed professional.
+  If you own this content and want it corrected or removed, open an issue at
+  <a href="https://github.com/WilliamsIsaacMann/psychology-library/issues">github.com/WilliamsIsaacMann/psychology-library</a> and it will be handled promptly.</p>
+</footer>
+<script src="assets/app.js"></script>
+<script data-goatcounter="https://asd1281yss.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

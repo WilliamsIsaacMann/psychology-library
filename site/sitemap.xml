@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://williamsisaacmann.github.io/psychology-library/about.html</loc></url>
   <url><loc>https://williamsisaacmann.github.io/psychology-library/catalog.html</loc></url>
   <url><loc>https://williamsisaacmann.github.io/psychology-library/categories/adhd.html</loc></url>
   <url><loc>https://williamsisaacmann.github.io/psychology-library/categories/attractiveness.html</loc></url>
@@ -166,5 +167,6 @@
   <url><loc>https://williamsisaacmann.github.io/psychology-library/guides/talking-casually.html</loc></url>
   <url><loc>https://williamsisaacmann.github.io/psychology-library/index.html</loc></url>
   <url><loc>https://williamsisaacmann.github.io/psychology-library/library.html</loc></url>
+  <url><loc>https://williamsisaacmann.github.io/psychology-library/search.html</loc></url>
   <url><loc>https://williamsisaacmann.github.io/psychology-library/topics.html</loc></url>
 </urlset>

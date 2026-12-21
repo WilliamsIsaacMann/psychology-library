@@ -593,6 +593,7 @@ def thumb_tag(video_id, alt, cls="thumb"):
 STYLE_LINK = '<link rel="stylesheet" href="{prefix}assets/style.css">'
 
 SITE_URL = "https://williamsisaacmann.github.io/psychology-library/"
+SITE_NAME = "Psycology Lectures"
 
 # GoatCounter site code (account: asd1281yss.goatcounter.com, owner itamioa743@gmail.com).
 GOATCOUNTER_CODE = "asd1281yss"
@@ -609,6 +610,7 @@ def analytics_tag():
 
 def page(title, body, prefix="", description="A local library of psychology concepts. The channels that teach them speak in their own words.",
          url_path="", og_image="assets/covers/library.jpg"):
+    title = title.replace("The Concept Library", SITE_NAME)
     og_url = SITE_URL + url_path
     og_img = SITE_URL + og_image.lstrip("/")
     return f"""<!DOCTYPE html>
@@ -623,20 +625,22 @@ def page(title, body, prefix="", description="A local library of psychology conc
 <meta property="og:type" content="website">
 <meta property="og:url" content="{escape(og_url)}">
 <meta property="og:image" content="{escape(og_img)}">
-<meta property="og:site_name" content="The Concept Library">
+<meta property="og:site_name" content="{escape(SITE_NAME)}">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="{prefix}assets/style.css">
 </head>
 <body>
 <header class="masthead">
   <div class="masthead-inner">
-    <a class="wordmark" href="{prefix}index.html">The Concept Library</a>
+    <a class="wordmark" href="{prefix}index.html">{SITE_NAME}</a>
     <nav>
+      <a href="{prefix}index.html">Home</a>
+      <a href="{prefix}guides/index.html">Guides</a>
       <a href="{prefix}library.html">Library</a>
       <a href="{prefix}topics.html">Topics</a>
-      <a href="{prefix}catalog.html">Videos</a>
-      <a href="{prefix}index.html">Guides</a>
       <a href="{prefix}grammar.html">Grammar</a>
+      <a href="{prefix}search.html">Search</a>
+      <a href="{prefix}about.html">About</a>
     </nav>
   </div>
 </header>
@@ -712,7 +716,7 @@ def build_index(channels, concepts, stats):
     body = f"""
 <section class="hero">
   <p class="eyebrow">Psychology, in the channels' own words</p>
-  <h1>The Concept Library</h1>
+  <h1>The Library</h1>
   <p class="lede">I collected notes from <strong>{stats['channels']} psychology channels</strong>. There are {stats['concepts']} concepts so far.
   Each one is quoted from <strong>{stats['saved']} saved transcripts</strong>, and the channel is named next to it.</p>
 </section>
@@ -1255,6 +1259,156 @@ def load_status():
 # ----------------------------------------------------------------- main
 
 
+
+def build_home(guides, channels, concepts):
+    tiles = ""
+    for slug, label, url, blurb in (
+        ("library", "Library", "library.html", "Every concept, in the channels' words."),
+        ("topics", "Topics", "topics.html", "Browse the map of themes."),
+        ("videos", "Videos", "catalog.html", "All the source channels."),
+        ("guides", "Guides", "guides/index.html", "Long reads, assembled and sourced."),
+        ("grammar", "Grammar", "grammar.html", "The shapes of good sentences."),
+    ):
+        cover = cover_for(slug, "")
+        img = f'<img src="{cover}" alt="" loading="lazy">' if cover else ""
+        tiles += (f'<a class="section-tile" href="{url}">{img}<span>{escape(label)}</span>'
+                  f'<em>{escape(blurb)}</em></a>')
+    cards = ""
+    for g in guides[:6]:
+        cover = cover_for(g["slug"], "")
+        img = f'<img class="cover" src="{cover}" alt="" loading="lazy">' if cover else ""
+        cards += (f'<a class="guide-card" href="guides/{escape(g["slug"])}.html">{img}'
+                  f'<h2>{escape(g.get("title", ""))}</h2><p>{escape(g.get("subtitle", ""))}</p>'
+                  f'<span class="theme-chip">{len(g.get("sections", []))} chapters</span></a>')
+    counts = {}
+    for c in concepts:
+        for cid in concept_categories(c):
+            counts[cid] = counts.get(cid, 0) + 1
+    cats = ""
+    for cid, n in sorted(counts.items(), key=lambda kv: (-kv[1], kv[0]))[:10]:
+        cats += (f'<a class="cat-tile" href="categories/{escape(cid)}.html">'
+                 f'<span>{escape(CATEGORY_LABEL.get(cid, cid))}</span><em>{n}</em></a>')
+    body = f"""
+<section class="hero home-hero">
+  <p class="eyebrow">A psychology library, read slowly</p>
+  <h1>{SITE_NAME}</h1>
+  <p class="lede">Guides, concepts and grammar for understanding people - assembled from
+  {len(channels)} channels and {len(concepts)} concepts, with every sourced sentence naming its source.</p>
+  <form class="search-box" action="search.html" method="get" role="search">
+    <input type="search" name="q" placeholder="Search concepts, guides, channels..." aria-label="Search the site">
+    <button type="submit">Search</button>
+  </form>
+</section>
+<div class="section-tiles home-tiles">{tiles}</div>
+<div class="tear" aria-hidden="true"></div>
+<section class="home-block">
+  <h2 class="block-title">Featured guides</h2>
+  <div class="guide-grid">{cards}</div>
+</section>
+<div class="tear" aria-hidden="true"></div>
+<section class="home-block">
+  <h2 class="block-title">Browse by topic</h2>
+  <div class="cat-grid">{cats}</div>
+</section>
+"""
+    return page(SITE_NAME, body,
+                description="A psychology learning library: sourced concepts, long-form guides and a grammar of good sentences.")
+
+
+def build_about(channels, concepts):
+    body = f"""
+<section class="hero">
+  <p class="eyebrow">About</p>
+  <h1>About {SITE_NAME}</h1>
+  <p class="lede">A library of psychology, kept honest about where every sentence comes from.</p>
+</section>
+<article class="about-page">
+  <h2>What this is</h2>
+  <p>{SITE_NAME} collects the best psychology explanations I could find on YouTube, one idea at a time,
+  and turns them into something you can actually study: concept entries, long-form guides and a grammar of good sentences.</p>
+  <h2>What is sourced and what is mine</h2>
+  <p><strong>Sourced:</strong> every concept entry quotes a channel verbatim - captions cleaned for punctuation and nothing else.
+  Each quote names its channel, and the channel pages link the original videos. The channels are the authors; I am the curator.</p>
+  <p><strong>Mine:</strong> the connecting text in the guides, the structure, the examples I wrote, and the site itself.
+  When a number or claim inside a concept is secondhand it is labeled SECONDARY; when I could not verify something it says UNVERIFIED.</p>
+  <h2>How it is built</h2>
+  <p>Transcripts are collected with the IDE's youtube tool. I pick the passages worth keeping and assemble them by hand
+  into entries and guides. The site is generated as plain HTML and served by GitHub Pages - no accounts,
+  no cookies, no trackers beyond a cookie-free visit counter.</p>
+  <h2>Corrections and removals</h2>
+  <p>If a quote is wrong, a source is missing, or you own this content and want it corrected or removed,
+  open an issue at <a href="https://github.com/WilliamsIsaacMann/psychology-library/issues">github.com/WilliamsIsaacMann/psychology-library</a> -
+  it will be handled promptly.</p>
+  <h2>One honest disclaimer</h2>
+  <p><strong>This is education, not therapy.</strong> Nothing here replaces a licensed professional.
+  If you are struggling, talk to someone qualified.</p>
+</article>
+"""
+    return page(f"About - {SITE_NAME}", body, url_path="about.html")
+
+
+def build_search_page():
+    body = f"""
+<section class="hero">
+  <p class="eyebrow">Search</p>
+  <h1>Find something</h1>
+  <form id="search-form" class="search-box" role="search">
+    <input id="search-q" type="search" name="q" placeholder="Search concepts, guides, channels, grammar..." aria-label="Search the site" autofocus>
+    <button type="submit">Search</button>
+  </form>
+  <p class="lede" id="search-status">Type a word or a phrase. Titles rank first, then topics, then the full text.</p>
+</section>
+<div class="search-kinds" id="search-kinds">
+  <button data-kind="" class="kind-chip is-on">All</button>
+  <button data-kind="guide" class="kind-chip">Guides</button>
+  <button data-kind="concept" class="kind-chip">Concepts</button>
+  <button data-kind="channel" class="kind-chip">Channels</button>
+  <button data-kind="grammar" class="kind-chip">Grammar</button>
+  <button data-kind="topic" class="kind-chip">Topics</button>
+</div>
+<div id="search-results" class="search-results"></div>
+<script src="assets/search.js"></script>
+"""
+    return page(f"Search - {SITE_NAME}", body, url_path="search.html")
+
+
+def write_search_index(channels, concepts, guides):
+    import html as html_mod
+    entries = []
+    for c in concepts:
+        entries.append({
+            "k": "concept", "t": c.get("title", ""), "u": f"concepts/{c['id']}.html",
+            "c": c["channel"], "g": [CATEGORY_LABEL.get(x, x) for x in concept_categories(c)],
+            "d": shorten(c.get("quote", ""), 160), "x": c.get("quote", ""),
+        })
+    for g in guides:
+        text = " ".join([g.get("intro", "")] + [s.get("heading", "") for s in g.get("sections", [])])
+        entries.append({
+            "k": "guide", "t": g.get("title", ""), "u": f"guides/{g['slug']}.html",
+            "c": g.get("kicker", ""), "g": [], "d": g.get("subtitle", ""), "x": text,
+        })
+    for ch in channels:
+        ctitles = " ".join(c.get("title", "") for c in concepts if c["channel"] == ch["folder"])
+        entries.append({
+            "k": "channel", "t": ch["folder"], "u": f"channels/{ch['slug']}.html",
+            "c": "Channel", "g": [], "d": f"{ch.get('saved', 0)} transcripts saved", "x": ctitles,
+        })
+    grammar = (SITE / "grammar.html").read_text() if (SITE / "grammar.html").exists() else ""
+    for m in re.finditer(r'<section class="grammar-chapter" id="g-([^"]+)">\s*<h2>([^<]+)</h2>', grammar):
+        entries.append({
+            "k": "grammar", "t": html_mod.unescape(m.group(2)), "u": f"grammar.html#g-{m.group(1)}",
+            "c": "Grammar", "g": [], "d": "", "x": "",
+        })
+    for cid, label, group in TAXONOMY:
+        n = sum(1 for c in concepts if cid in concept_categories(c))
+        entries.append({
+            "k": "topic", "t": label, "u": f"categories/{cid}.html",
+            "c": group, "g": [], "d": f"{n} concepts", "x": "",
+        })
+    (SITE / "search-index.json").write_text(json.dumps(entries, ensure_ascii=False, separators=(",", ":")))
+    print(f"   search index: {len(entries)} entries")
+
+
 def main():
     channels = load_channels()
     concepts = load_concepts()
@@ -1264,6 +1418,8 @@ def main():
     (SITE / "concepts").mkdir(parents=True, exist_ok=True)
     if not (SITE / "assets" / "app.js").exists():
         (SITE / "assets" / "app.js").write_text(APP_JS)
+    if not (SITE / "assets" / "search.js").exists():
+        (SITE / "assets" / "search.js").write_text(SEARCH_JS)
     if not (SITE / "assets" / "style.css").exists():
         (SITE / "assets" / "style.css").write_text(STYLE_CSS)
 
@@ -1307,7 +1463,10 @@ def main():
         for g in guides:
             (SITE / "guides" / f'{g["slug"]}.html').write_text(build_guide_page(g, guides))
         (SITE / "guides" / "index.html").write_text(build_guides_index(guides))
-        (SITE / "index.html").write_text(build_guides_index(guides, at_root=True))
+        (SITE / "index.html").write_text(build_home(guides, channels, concepts))
+        (SITE / "about.html").write_text(build_about(channels, concepts))
+        (SITE / "search.html").write_text(build_search_page())
+        write_search_index(channels, concepts, guides)
     for ch in channels:
         (SITE / "channels" / f"{ch['slug']}.html").write_text(
             build_channel_page(ch, concepts, ch["transcripts"]))
@@ -1359,6 +1518,113 @@ APP_JS = """// Library filtering: search + channel select.
   q.addEventListener('input', apply);
   chan.addEventListener('change', apply);
   if (cat) cat.addEventListener('change', apply);
+})();
+"""
+
+SEARCH_JS = """// Site search: loads search-index.json, ranks with weighted token scoring.
+(function () {
+  var form = document.getElementById('search-form');
+  var input = document.getElementById('search-q');
+  var results = document.getElementById('search-results');
+  var status = document.getElementById('search-status');
+  var kinds = document.getElementById('search-kinds');
+  if (!form || !results) return;
+  var index = null, kind = '';
+
+  function tokens(q) {
+    return (q.normalize('NFKC').toLocaleLowerCase().match(/[\\p{L}\\p{N}]+/gu) || []);
+  }
+  function load() {
+    if (index) return Promise.resolve(index);
+    return fetch('search-index.json').then(function (r) { return r.json(); }).then(function (d) { index = d; return d; });
+  }
+  function score(e, q, toks) {
+    var t = (e.t || '').toLowerCase(), s = 0;
+    if (t === q) s += 100; else if (t.indexOf(q) !== -1) s += 60;
+    toks.forEach(function (k) {
+      if (t.indexOf(k) !== -1) s += 20;
+      if ((e.g || []).some(function (g) { return g.toLowerCase().indexOf(k) !== -1; })) s += 12;
+      if ((e.d || '').toLowerCase().indexOf(k) !== -1) s += 5;
+      if ((e.x || '').toLowerCase().indexOf(k) !== -1) s += 1;
+    });
+    var allInTitle = toks.every(function (k) { return t.indexOf(k) !== -1; });
+    if (toks.length > 1 && !allInTitle && s < 20) s = Math.min(s, 3);
+    return s;
+  }
+  function el(tag, cls, text) {
+    var n = document.createElement(tag);
+    if (cls) n.className = cls;
+    if (text) n.textContent = text;
+    return n;
+  }
+  function highlight(container, text, toks) {
+    var lower = text.toLowerCase(), ranges = [];
+    toks.forEach(function (k) {
+      var j = lower.indexOf(k);
+      while (j !== -1) { ranges.push([j, j + k.length]); j = lower.indexOf(k, j + k.length); }
+    });
+    ranges.sort(function (a, b) { return a[0] - b[0]; });
+    var merged = [];
+    ranges.forEach(function (r) {
+      var last = merged[merged.length - 1];
+      if (last && r[0] <= last[1]) last[1] = Math.max(last[1], r[1]);
+      else merged.push([r[0], r[1]]);
+    });
+    var i = 0;
+    merged.forEach(function (r) {
+      if (r[0] > i) container.appendChild(document.createTextNode(text.slice(i, r[0])));
+      var m = document.createElement('mark');
+      m.textContent = text.slice(r[0], r[1]);
+      container.appendChild(m); i = r[1];
+    });
+    if (i < text.length) container.appendChild(document.createTextNode(text.slice(i)));
+  }
+  var KIND_LABEL = { guide: 'Guide', concept: 'Concept', channel: 'Channel', grammar: 'Grammar', topic: 'Topic' };
+  function render(q) {
+    var toks = tokens(q);
+    results.textContent = '';
+    if (!toks.length) {
+      if (status) status.textContent = 'Type a word or a phrase. Titles rank first, then topics, then the full text.';
+      return;
+    }
+    load().then(function (data) {
+      var hits = data.map(function (e) { return [score(e, q.toLowerCase(), toks), e]; })
+        .filter(function (h) { return h[0] > 0 && (!kind || h[1].k === kind); })
+        .sort(function (a, b) { return b[0] - a[0] || a[1].t.localeCompare(b[1].t); })
+        .slice(0, 60);
+      if (status) status.textContent = hits.length
+        ? hits.length + (hits.length === 1 ? ' result' : ' results') + ' for \\u201c' + q + '\\u201d'
+        : 'Nothing found for \\u201c' + q + '\\u201d. Try fewer or different words.';
+      hits.forEach(function (h) {
+        var e = h[1];
+        var a = el('a', 'result'); a.href = e.u;
+        a.appendChild(el('span', 'kind-chip', KIND_LABEL[e.k] || e.k));
+        var h3 = el('h3'); highlight(h3, e.t, toks); a.appendChild(h3);
+        var sub = [e.c].concat(e.g || []).filter(Boolean).join(' \\u00b7 ');
+        if (sub) a.appendChild(el('p', 'result-meta', sub));
+        if (e.d) { var pr = el('p', 'result-snippet'); highlight(pr, e.d, toks); a.appendChild(pr); }
+        results.appendChild(a);
+      });
+    });
+  }
+  function sync() {
+    var q = input.value;
+    var u = new URL(location.href);
+    if (q) u.searchParams.set('q', q); else u.searchParams.delete('q');
+    history.replaceState(null, '', u);
+    render(q);
+  }
+  form.addEventListener('submit', function (ev) { ev.preventDefault(); sync(); });
+  input.addEventListener('input', function () { clearTimeout(input._t); input._t = setTimeout(sync, 120); });
+  if (kinds) kinds.addEventListener('click', function (ev) {
+    var b = ev.target.closest('button'); if (!b) return;
+    kind = b.dataset.kind || '';
+    Array.prototype.forEach.call(kinds.children, function (x) { x.classList.toggle('is-on', x === b); });
+    render(input.value);
+  });
+  var q0 = new URLSearchParams(location.search).get('q') || '';
+  input.value = q0;
+  if (q0) render(q0);
 })();
 """
 
@@ -1667,6 +1933,79 @@ main { max-width: 1120px; margin: 0 auto; padding: 0 24px 72px; }
   padding: 22px 24px 60px; font-size: 13px; color: var(--muted); max-width: 760px;
 }
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+
+/* --- ancient library: grain, candlelight, torn edges --- */
+:root { --paper2: #ebe1cf; --accent: #865b38; --border: #d5c7ae; }
+body::before {
+  content: ""; position: fixed; inset: 0; z-index: 0; pointer-events: none;
+  opacity: 0.055;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2'/><feColorMatrix values='0 0 0 0 0.32 0 0 0 0 0.25 0 0 0 0 0.16 0 0 0 0.6 0'/></filter><rect width='220' height='220' filter='url(%23n)'/></svg>");
+}
+body::after {
+  content: ""; position: fixed; inset: 0; z-index: 0; pointer-events: none;
+  background:
+    radial-gradient(58vw 38vh at 10% -4%, rgba(255, 176, 66, 0.14), transparent 62%),
+    radial-gradient(40vw 30vh at 92% 6%, rgba(255, 150, 40, 0.09), transparent 58%);
+  animation: candle 9s ease-in-out infinite alternate;
+}
+@keyframes candle { from { opacity: 0.55; } to { opacity: 0.95; } }
+@media (prefers-reduced-motion: reduce) { body::after { animation: none; opacity: 0.75; } }
+.masthead, main, .colophon { position: relative; z-index: 1; }
+.tear {
+  height: 20px; margin: 30px 0; opacity: 0.9;
+  background: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='240' height='20'><path d='M0 12 L8 8 L16 14 L26 7 L36 12 L48 6 L58 13 L70 8 L82 15 L94 7 L104 12 L116 6 L128 13 L140 9 L152 15 L164 7 L176 12 L188 8 L200 14 L212 7 L224 12 L236 9 L240 12 L240 20 L0 20 Z' fill='%23201c17' opacity='0.16'/></svg>") repeat-x center / auto 20px;
+}
+.guide-section > p:first-of-type::first-letter {
+  font-family: var(--serif); font-size: 3.1em; line-height: 0.9; float: left;
+  padding: 5px 8px 0 0; color: var(--oxblood);
+}
+/* home */
+.home-hero .search-box { margin-top: 26px; }
+.search-box { display: flex; gap: 10px; margin-top: 26px; max-width: 560px; }
+.search-box input {
+  flex: 1; font: inherit; font-size: 15px; padding: 12px 14px; color: var(--ink);
+  background: var(--card); border: 1px solid var(--line); border-radius: 2px; box-shadow: 2px 2px 0 var(--faint);
+}
+.search-box input:focus { outline: 2px solid var(--gold); outline-offset: 1px; }
+.search-box button {
+  font: inherit; font-size: 13px; letter-spacing: 0.1em; text-transform: uppercase;
+  padding: 12px 18px; background: var(--ink); color: var(--paper); border: 0; border-radius: 2px; cursor: pointer;
+}
+.home-tiles { margin-top: 32px; }
+.home-block { padding: 30px 0 10px; }
+.block-title { font-family: var(--serif); font-weight: 500; font-size: 30px; margin: 0 0 6px; }
+.cat-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 12px; margin-top: 18px; }
+.cat-tile {
+  display: flex; justify-content: space-between; align-items: baseline; gap: 10px; text-decoration: none;
+  background: var(--card); border: 1px solid var(--line); padding: 12px 16px; border-radius: 2px; box-shadow: 2px 2px 0 var(--faint);
+}
+.cat-tile:hover { border-color: var(--ink); }
+.cat-tile em { color: var(--muted); font-style: normal; font-size: 12px; }
+.section-tile em { display: block; padding: 0 14px 12px; font-size: 12px; color: var(--muted); font-style: normal; }
+/* about */
+.about-page { max-width: 720px; padding: 30px 0; }
+.about-page h2 { font-family: var(--serif); font-weight: 500; font-size: 24px; margin: 28px 0 8px; }
+.about-page p { line-height: 1.7; margin: 0 0 12px; }
+.about-page a { color: var(--oxblood); }
+/* search */
+.search-kinds { display: flex; flex-wrap: wrap; gap: 8px; padding: 22px 0 8px; }
+.kind-chip {
+  font: inherit; font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase;
+  padding: 6px 12px; background: var(--card); border: 1px solid var(--line); border-radius: 999px;
+  color: var(--muted); cursor: pointer;
+}
+.kind-chip.is-on { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+.search-results { max-width: 760px; padding: 14px 0 40px; }
+.result {
+  display: block; text-decoration: none; padding: 16px 18px; margin: 0 0 12px;
+  background: var(--card); border: 1px solid var(--line); border-radius: 3px; box-shadow: 2px 2px 0 var(--faint);
+}
+.result:hover { border-color: var(--ink); }
+.result h3 { font-family: var(--serif); font-weight: 500; font-size: 22px; margin: 6px 0 4px; }
+.result .kind-chip { cursor: default; }
+.result-meta { font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); margin: 0 0 6px; }
+.result-snippet { font-size: 14px; color: #4a443a; margin: 0; }
+.result mark { background: rgba(185, 138, 46, 0.28); color: inherit; padding: 0 1px; }
 
 @media (max-width: 640px) {
   .hero { padding-top: 40px; }
