@@ -1,0 +1,247 @@
+{
+ "slug": "reading-people",
+ "title": "How to Predict What Someone Is Thinking",
+ "kicker": "Social intelligence",
+ "subtitle": "Infer what people think from context, tone, baseline and behavior - then check the inference instead of calling it mind-reading.",
+ "intro": "Mind-reading is not literally possible, and the library's Lisa Feldman Barrett material is blunt about it: no one detects emotion in anyone else - not you, not judges, not algorithms. What we actually do is infer: the brain takes a face, a body, a situation and a history, and guesses. This guide is about making that guess honestly - reading context before faces, getting a baseline before trusting a deviation, listening to tone, asking instead of accusing, and checking a read before acting on it. The quotes are verbatim from the captions. I wrote the connecting sentences. Where a channel states something as fact that is really a pop statistic, I label it.",
+ "sections": [
+  {
+   "heading": "Start with the situation, not the face",
+   "paras": [
+    "A face on its own is a terrible source of information. The same expression can be disgust, fear, celebration or frustration - Barrett's channel makes this point with screaming. What disambiguates the face is everything around it: what just happened, who is in the room, what the person has been through.",
+    "So before I interpret an expression, I answer three cheaper questions. Where is this person? What just happened to them? What do they normally look like? Only then does the face add information instead of inventing it.",
+    "This is also why video feels more readable than it is. We see a face and a story at the same time, and then we credit the face for what the story told us."
+   ],
+   "quotes": [
+    {
+     "text": "integrating the context of you know what this person's been through",
+     "channel": "ADHD Chatter Podcast"
+    },
+    {
+     "text": "we see a person's face her body the situation she's in and our brains try to guess what she's experiencing",
+     "channel": "Lisa Feldman Barrett"
+    },
+    {
+     "text": "To be human is to suffer from an unbridgeable gap between what's going on inside us and what our faces make apparent to others.",
+     "channel": "The School of Life"
+    }
+   ],
+   "examples": [
+    "What it looks like: someone seems tense at a party - but the room is loud, they have been standing for an hour, and their resting face is serious. Situation first, face last.",
+    "The three questions: Where are we? What just happened? What is this person's normal? Only then: what changed?",
+    "Same face, different emotions: a person can scream in fear or in celebration. If all you have is the scream, you have nothing yet.",
+    "The gap is permanent: every face under-reports its owner's inner state, so a blank face is not evidence of a blank person.",
+    "Honest label: 'context first' is psychological consensus; specific percentages people attach to faces are usually SECONDARY pop science."
+   ],
+   "cover": "assets/sections/reading-people-1.jpg"
+  },
+  {
+   "heading": "Body language is a clue, not a confession",
+   "paras": [
+    "Body language is real information, but it is weak and multiple-meaning. A blink can be stress, dry eyes or bright lights. Crossed arms can be defensiveness, cold, or a comfortable habit.",
+    "The people who analyze it professionally hedge for a reason. Dr. G calls his body-language analyses opinions rather than evaluations, and he reads a blink as suggesting stress - not as proof of anything.",
+    "My rule: body language can move my suspicion, never settle it. It tells me where to ask a question, not what the answer is."
+   ],
+   "quotes": [
+    {
+     "text": "this is not a psychological evaluation of any kind. These are just my opinions.",
+     "channel": "Dr. G Explains"
+    },
+    {
+     "text": "Jensen Huang does tend to blink a lot, and that suggests stress",
+     "channel": "Dr. G Explains"
+    },
+    {
+     "text": "When people are feeling really open, when they're feeling really emphatic, we do tend to see both hands come up.",
+     "channel": "Dr. G Explains"
+    }
+   ],
+   "examples": [
+    "What it is good for: noticing a change - hands that stop moving, a blink rate that jumps, a face that locks - and then asking a neutral question.",
+    "What it is bad for: lie detection. There is no single gesture that means lying; arousal looks the same whether someone is afraid, excited, or uncomfortable.",
+    "Dr. G's read of one hearing: blinking suggested stress, one-handed speaking suggested preparation, raised eyebrows suggested emphasis. Notice the word 'suggests' in each.",
+    "A raised eyebrow at a wedding can be joy or irony. The gesture alone will not tell you which.",
+    "If a read rests on one clip, label it: OPINION (Dr. G), not evidence."
+   ]
+  },
+  {
+   "heading": "Tone carries what the transcript drops",
+   "paras": [
+    "Text strips everything except words. A short 'fine' over message is unreadable; a short 'fine' out loud is not.",
+    "Mehrabian's 7% figure is famous and widely misused - it came from a narrow study about communicating feelings - but the direction is right: how something is said carries information the words do not.",
+    "I listen for pace, pitch, pauses and what happens at the end of a sentence. A sentence that speeds up is often a sentence the person cares about."
+   ],
+   "quotes": [
+    {
+     "text": "as Dr. Albert Mehrabian found in 1967, only 7% of communication is verbal. The rest comes from tone and body language.",
+     "channel": "Zoomology"
+    },
+    {
+     "text": "in 2021, a study that was highlighted in The Atlantic found out that people can detect lies better from audio alone than from video or text",
+     "channel": "Zoomology"
+    },
+    {
+     "text": "In digital communication, we lose about 90% of nonverbal cues like tone of voice and eye contact.",
+     "channel": "Apex Psychology"
+    }
+   ],
+   "examples": [
+    "What to listen for: a pause mid-sentence (thinking, editing, discomfort), pitch rising with excitement, flatness that was not there last week.",
+    "Weak evidence: 'she sounded annoyed' after one text message. Unless something was typed in caps, there is no tone to hear.",
+    "On the 7%: SECONDARY and over-applied (Zoomology). Do not quote it as 'words do not matter' - it measured feelings, not information.",
+    "A quick calibration: say 'great, thanks' in your head in two tones. The difference you hear is exactly the channel you are trying to read.",
+    "Better audio than video for lie detection is still not good lie detection - it is a relative result, not a superpower."
+   ]
+  },
+  {
+   "heading": "Get a baseline before you trust a deviation",
+   "paras": [
+    "No gesture means anything until you know what the person is like at rest. Someone who always talks with their hands is not lying when the hands keep moving; someone who never does may be holding something back when they stop.",
+    "So I watch first. How fast do they normally talk, how much do they blink, what does their face do while waiting? Only the deviation from that is data.",
+    "With people I know, the baseline is the relationship itself. That is what makes 'you seem off tonight' a real observation instead of a projection."
+   ],
+   "quotes": [
+    {
+     "text": "the thing with baselining is you've got to figure out how often somebody normally does that",
+     "channel": "Doc Snipes"
+    },
+    {
+     "text": "the right person is paying attention. They know your baseline. They can feel your stress.",
+     "channel": "Jimmy on Relationships"
+    },
+    {
+     "text": "Over time, you can get really, really good at noticing little changes like a different tone of voice, a shorter answer, a sigh, the way someone closes a cabinet.",
+     "channel": "Kati Morton"
+    }
+   ],
+   "examples": [
+    "The baseline interview: first ten minutes, no interpretation. Note speed, volume, blink rate, posture, and what they do while not talking.",
+    "Then compare: what changed when the topic changed? The contrast is the signal; the gesture is not.",
+    "The resting face: a person with a stern resting face is not angry. Doc Snipes calls her own version a resting bitchface - the face is not the mood.",
+    "With a partner: 'you seem quieter than usual' is baseline plus deviation. 'You are angry at me' is a deviation with no baseline - usually a guess.",
+    "Kati Morton's caution: people from volatile homes get very good at noticing changes - but noticing a change is not the same as knowing what it means."
+   ],
+   "cover": "assets/sections/reading-people-4.jpg"
+  },
+  {
+   "heading": "Ask, don't accuse",
+   "paras": [
+    "An accusation asks someone to defend an identity. A question asks them for information. Both can be direct; only one gets a useful answer.",
+    "The structure I use is the I-statement Doc Snipes teaches: behavior, feeling, tangible effect. 'When you're late, I get worried and I interrogate you when you get home' is honest and opens a door. 'You don't care about me' closes one.",
+    "Good questions are about what, not why-do-you-hate-me. 'What happened at lunch?' gets a story. 'Why are you avoiding me?' gets a defense."
+   ],
+   "quotes": [
+    {
+     "text": "I statements. They have three specific elements: a behavior, a feeling, and a tangible effect.",
+     "channel": "Doc Snipes"
+    },
+    {
+     "text": "So much of what we're working toward here is being able to say what you want. Directly.",
+     "channel": "Forrest Hanson"
+    },
+    {
+     "text": "stay curious. Like you want to have a discovery mindset. Discover if somebody's interested. Discover if this is going anywhere. Don't decide it.",
+     "channel": "Dr Thomas Smithyman"
+    }
+   ],
+   "examples": [
+    "Accusation: 'You clearly don't respect my time.' Question: 'When you're late, I get worried - could you text me?'",
+    "Accusation: 'You're lying.' Question: 'Your story changed on the second telling - help me understand what happened?'",
+    "The curious frame (Smithyman): discover whether someone is interested; do not decide it for them from one ambiguous signal.",
+    "Direct is not harsh: say what you want instead of hinting, then feeling ignored when the hint is missed (Forrest Hanson).",
+    "When to skip the question: if the answer will not change anything - repeated betrayals, abuse - the pattern is already the answer."
+   ],
+   "cover": "assets/sections/reading-people-5.png"
+  },
+  {
+   "heading": "Emotion-reading is inference, not detection",
+   "paras": [
+    "Barrett's point is not that we are blind to each other. It is that perception is construction: the brain takes a face, a body, a situation and its own past, and guesses. Sometimes the guess matches the person's state. Sometimes it does not.",
+    "That is why confidence is a bad guide. A vivid guess feels like a perception, and it is still a guess.",
+    "The honest move is to hold the guess as a hypothesis: say it out loud, ask, and let the answer update you."
+   ],
+   "quotes": [
+    {
+     "text": "the emotions we think we detect in others are just our brains guessing automatically and naturally",
+     "channel": "Lisa Feldman Barrett"
+    },
+    {
+     "text": "no one detects emotion in anyone else not you not me not judges or juries not AI algorithms not polygraph machines",
+     "channel": "Lisa Feldman Barrett"
+    },
+    {
+     "text": "Reality didn't change, perception did.",
+     "channel": "Jung at Night"
+    }
+   ],
+   "examples": [
+    "Same face, different emotions: one expression can be disgust, fear, celebration or frustration. With only the face you are guessing from one variable.",
+    "Same emotion, many faces: happiness laughs, cries, smiles and screams. If you are looking for one 'happy face', you will miss most of them.",
+    "The lens: what you see is filtered by your memory and mood (Jung at Night). The colleague who did not greet you may be preoccupied, not hostile.",
+    "A test: write the read ('he is dismissive'), then write what evidence would make it wrong ('he answers warmly when asked about his week'). Then go get the evidence.",
+    "Honest label: 'I feel like she hates me' is a feeling - an INFERENCE, not evidence."
+   ],
+   "cover": "assets/sections/reading-people-6.jpg"
+  },
+  {
+   "heading": "What actually predicts behavior",
+   "paras": [
+    "A person's mood predicts the next minute. Their incentives and their history predict the next month.",
+    "So instead of interpreting one moment, I look at three things: what someone did when it was costly, how they treat people who can do nothing for them, and what their situation rewards. Those are far more stable than a glance.",
+    "Feelings are real data about the relationship, but they are not necessarily data about the person. 'Is this person a narcissist?' is mostly unanswerable. 'What does this behavior do to me over time?' is answerable."
+   ],
+   "quotes": [
+    {
+     "text": "the first time that an incentive presents itself",
+     "channel": "Psychology with Dr. Ana"
+    },
+    {
+     "text": "So watch the pattern, not the moment.",
+     "channel": "Thynksee"
+    },
+    {
+     "text": "How do they treat those who cannot benefit them?",
+     "channel": "Jung at Night"
+    }
+   ],
+   "examples": [
+    "Track the pattern: one forgotten birthday is noise; forgetting only your birthday is a pattern.",
+    "Watch incentives: what someone does when a benefit appears is more informative than what they said about themselves before it did.",
+    "The waiter test: how someone treats the waiter, the janitor, or the person who cannot help them says more than how they treat the boss.",
+    "Believe the record: the friend who was late to everything for a year will probably be late again. Past behavior is not destiny, but it is the best data you own.",
+    "The relationship question: 'does this behavior make me feel safe or unsafe' is answerable; 'is this person a narcissist' mostly is not."
+   ],
+   "cover": "assets/sections/reading-people-7.jpg"
+  },
+  {
+   "heading": "Check your read before you act on it",
+   "paras": [
+    "Every read is a hypothesis, and every hypothesis deserves one cheap test before it becomes an action. The cheap test is almost always a question, or a wait.",
+    "There are two failure modes: deciding too early (treating a guess as a fact) and never deciding (staying endlessly open). I try to date the read: 'this is a guess from one conversation' versus 'this is a pattern from three months'.",
+    "And when the read is about danger, the check matters less than the exit. You do not owe a stranger a second data point if your body says leave."
+   ],
+   "quotes": [
+    {
+     "text": "mind reading and jumping to conclusions without communication is another big issue",
+     "channel": "Doc Snipes"
+    },
+    {
+     "text": "I'm not a mind reader to know his intentions for sure",
+     "channel": "Psychology with Dr. Ana"
+    },
+    {
+     "text": "sometimes the most intelligent thing you can do is stay curious enough to realize you might still be wrong",
+     "channel": "Psych2Go"
+    }
+   ],
+   "examples": [
+    "The one-question test: turn the read into a neutral question - 'I got the sense you were annoyed after the call; was it something I said?' - and notice whether the answer fits.",
+    "The time test: most one-off reads do not need an action. Wait a week. Patterns persist; moods do not.",
+    "The inversion: write the kindest plausible explanation and the least kind one. If both fit the evidence, you do not have a read yet.",
+    "The body exception: in a genuinely unsafe situation, do not A/B test - leave. Checking is for ambiguity, not for danger.",
+    "The friend check: say the read out loud to someone who knows the person. If they laugh, your confidence was the wrong variable."
+   ],
+   "cover": "assets/sections/reading-people-8.jpg"
+  }
+ ]
+}

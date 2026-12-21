@@ -1,97 +1,176 @@
 {
-  "slug": "getting-friends",
-  "title": "How to Get Friends",
-  "kicker": "Friendship and connection",
-  "subtitle": "Small talk, groups and belonging, in the library's words.",
-  "intro": "The quotes are verbatim from the captions. I wrote the connecting sentences. The principles come from social psychology. The anecdotes come from YouTube, so treat them as illustrations, not evidence.",
-  "sections": [
+ "slug": "getting-friends",
+ "title": "How to Get Friends",
+ "kicker": "Friendship and connection",
+ "subtitle": "Small talk, groups and belonging, in the library's words.",
+ "intro": "The quotes are verbatim from the captions. I wrote the connecting sentences. The principles come from social psychology. The anecdotes come from YouTube, so treat them as illustrations, not evidence.",
+ "sections": [
+  {
+   "heading": "Small talk is the front door",
+   "paras": [
+    "Friendship almost never starts with a deep conversation. It starts with nothing in particular, said out loud, repeatedly.",
+    "So the goal of small talk is not to be impressive. It is to lower the cost of talking to you."
+   ],
+   "quotes": [
     {
-      "heading": "Small talk is the front door",
-      "paras": [
-        "Friendship almost never starts with a deep conversation. It starts with nothing in particular, said out loud, repeatedly.",
-        "So the goal of small talk is not to be impressive. It is to lower the cost of talking to you."
-      ],
-      "quotes": [
-        {"text": "70% of friendships start with small talk.", "channel": "Zoomology"}
-      ]
-    },
-    {
-      "heading": "Win people one at a time",
-      "paras": [
-        "In a new group, do not try to charm the room. Pick one person, listen properly, and ask them something specific about what they just said. When they answer, they will naturally turn toward you - and the rest of the group sees that you are interesting to talk to.",
-        "The channel uses a chilling historical figure for this - take the principle, not the person."
-      ],
-      "quotes": [
-        {"text": "crowds are very chaotic and hard to impress but you can do that by winning people over one by one", "channel": "Zoomology"}
-      ]
-    },
-    {
-      "heading": "Vibe: body first",
-      "paras": [
-        "People read your posture before your sentences. Angling your shoulders away from a face-to-face standoff, keeping your limbs open rather than crossed, and smiling most - but not all - of the time sends that you are safe to be around."
-      ],
-      "quotes": [
-        {"text": "a face-to-face standoff can be subconsciously seen as aggressive when you don't really know someone so keep a relaxed pose and make sure your shoulders aren't parallel to theirs", "channel": "Zoomology"},
-        {"text": "when we are near new people we tend to adopt a more defensive position like crossed arms crossed legs and hunched over posture if you do the opposite of that you will subconsciously signal the others that you're trusting them so they will also trust you more", "channel": "Zoomology"},
-        {"text": "a great smile will make their oxytocin level aka the bonding hormone go up but if you do it all the time you'll be seen as fake so only smile for about 80% of the time", "channel": "Zoomology"}
-      ]
-    },
-    {
-      "heading": "Never run out of things to say",
-      "paras": [
-        "Every sentence has jump points - words you can bounce off of. Someone says the town is too crowded: now you can ask which town they would rather live in, or whether they prefer the countryside."
-      ],
-      "quotes": [
-        {"text": "every phrase has at least one jump point that can allow you to keep the conversation going", "channel": "Zoomology"}
-      ]
-    },
-    {
-      "heading": "Ask better questions",
-      "paras": [
-        "Observational statements beat interrogations. Instead of 'how are you?', name something you both can see, then add to it: the weather, the queue, the place you are both standing in.",
-        "Then switch from closed questions (one-word answers) to open ones (why, how, what was that like)."
-      ],
-      "quotes": [
-        {"text": "Observational statements. There are three steps that you have to take in order to create one.", "channel": "Zoomology"},
-        {"text": "Pretty hot out there, isn't it?", "channel": "Zoomology"}
-      ]
-    },
-    {
-      "heading": "Go deeper: the 36 questions",
-      "paras": [
-        "Small talk opens the door, but closeness needs self-disclosure from both sides. In a famous 1997 experiment, pairs of strangers who worked through a set of increasingly personal questions felt far closer than pairs left to chat freely.",
-        "You do not need the exact list. You need the shape: escalating honesty, one rung at a time, with the other person climbing too."
-      ],
-      "quotes": [
-        {"text": "In 1997, Arthur Aaron, a famous psychologist, made one of the greatest social experiments of all time. He gathered 96 complete strangers. Then he matched them into pairs of two. Half of them were left alone for 45 minutes to make small talk on their own. Nothing significant happened, but for the other half, he prepared a set of 36 questions to ask each other. The result, most of them turned from complete strangers to good friends. One pair even got married.", "channel": "Zoomology"}
-      ]
-    },
-    {
-      "heading": "Be the friend you'd want",
-      "paras": [
-        "The psychology above gets you into the room; these behaviors keep you there. None of them are tricks:"
-      ],
-      "list": [
-        "Remember details - names, plans, worries - and ask about them next time.",
-        "Initiate. Most people wait; the one who texts first gets the friends.",
-        "Invite specifically: an activity, a day, a time.",
-        "Be reliable. Do what you said you would do.",
-        "Listen without fixing, unless fixing is what was asked for.",
-        "Share something real about yourself so others are allowed to do the same.",
-        "Let friendships have seasons. Some fade without anyone being wrong."
-      ]
-    },
-    {
-      "heading": "What not to do",
-      "paras": ["From the same library, the recurring failure modes:"],
-      "list": [
-        "Do not try to impress a group at once - win one person at a time.",
-        "Do not interview people - thread their answers into a conversation.",
-        "Do not monopolize: the person who asks and listens is remembered as interesting.",
-        "Do not trauma-dump in the first conversation; escalate intimacy together.",
-        "Do not fake a constant smile or constant energy - it reads as fake.",
-        "Do not keep score of favors; investment should come from genuine liking, not from debt."
-      ]
+     "text": "70% of friendships start with small talk.",
+     "channel": "Zoomology"
     }
-  ]
+   ],
+   "examples": [
+    "What it is: low-stakes talk about shared context - the weather of the room, said cheerfully, to make talking to you cheap.",
+    "Lines that work: 'How do you know the host?' 'That talk was long - worth it?' 'Is the coffee here always this slow?' 'What are you working on these days?'",
+    "Lines that die: 'So... what do you do?' with no follow-up; or five interview questions in a row with nothing shared back.",
+    "The formula: notice something shared, say it out loud, hand the ball back ('what brought you here?'), share something small of yours.",
+    "On the 70% number: it is SECONDARY (Zoomology). The mechanism behind it is well supported - mere exposure and liking-from-proximity are classic findings."
+   ],
+   "cover": "assets/sections/getting-friends-1.jpg"
+  },
+  {
+   "heading": "Win people one at a time",
+   "paras": [
+    "In a new group, do not try to charm the room. Pick one person, listen properly, and ask them something specific about what they just said. When they answer, they will naturally turn toward you - and the rest of the group sees that you are interesting to talk to.",
+    "The channel uses a chilling historical figure for this - take the principle, not the person."
+   ],
+   "quotes": [
+    {
+     "text": "crowds are very chaotic and hard to impress but you can do that by winning people over one by one",
+     "channel": "Zoomology"
+    }
+   ],
+   "examples": [
+    "A group of 6 is a stage; a group of 2 is a room. Peel one person off - 'what did you think of it?' - and make that connection first.",
+    "At a party: instead of entertaining the circle, find the quiet one at the edge. One 20-minute conversation beats ten shallow ones.",
+    "Follow up one-on-one: 'great meeting you all' versus 'you mentioned your thesis - how did the defense go?'"
+   ],
+   "cover": "assets/sections/getting-friends-2.jpg"
+  },
+  {
+   "heading": "Vibe: body first",
+   "paras": [
+    "People read your posture before your sentences. Angling your shoulders away from a face-to-face standoff, keeping your limbs open rather than crossed, and smiling most - but not all - of the time sends that you are safe to be around."
+   ],
+   "quotes": [
+    {
+     "text": "a face-to-face standoff can be subconsciously seen as aggressive when you don't really know someone so keep a relaxed pose and make sure your shoulders aren't parallel to theirs",
+     "channel": "Zoomology"
+    },
+    {
+     "text": "when we are near new people we tend to adopt a more defensive position like crossed arms crossed legs and hunched over posture if you do the opposite of that you will subconsciously signal the others that you're trusting them so they will also trust you more",
+     "channel": "Zoomology"
+    },
+    {
+     "text": "a great smile will make their oxytocin level aka the bonding hormone go up but if you do it all the time you'll be seen as fake so only smile for about 80% of the time",
+     "channel": "Zoomology"
+    }
+   ],
+   "examples": [
+    "Open posture: shoulders back, phone away, eyes up. A closed body says 'do not talk to me' before your mouth says 'hi'.",
+    "Mirroring gently: same energy level, same pace of speech - not copying gestures.",
+    "The smile that reaches the eyes reads real; a mouth-only smile reads as a mask."
+   ],
+   "cover": "assets/sections/getting-friends-3.jpg"
+  },
+  {
+   "heading": "Never run out of things to say",
+   "paras": [
+    "Every sentence has jump points - words you can bounce off of. Someone says the town is too crowded: now you can ask which town they would rather live in, or whether they prefer the countryside."
+   ],
+   "quotes": [
+    {
+     "text": "every phrase has at least one jump point that can allow you to keep the conversation going",
+     "channel": "Zoomology"
+    }
+   ],
+   "examples": [
+    "Use the room: 'this playlist is doing a lot of work tonight.' Use the person: 'that pin - is it from a conference?' Use yourself: 'I am mid-move, my whole life is boxes.'",
+    "The answer-plus rule: never answer with one word. 'Work is good - I chased a bug all day and it was a missing comma. What do you do?'",
+    "When stuck, ask for a story: 'what is the weirdest thing that happened to you this week?'"
+   ],
+   "cover": "assets/sections/getting-friends-4.jpg"
+  },
+  {
+   "heading": "Ask better questions",
+   "paras": [
+    "Observational statements beat interrogations. Instead of 'how are you?', name something you both can see, then add to it: the weather, the queue, the place you are both standing in.",
+    "Then switch from closed questions (one-word answers) to open ones (why, how, what was that like)."
+   ],
+   "quotes": [
+    {
+     "text": "Observational statements. There are three steps that you have to take in order to create one.",
+     "channel": "Zoomology"
+    },
+    {
+     "text": "Pretty hot out there, isn't it?",
+     "channel": "Zoomology"
+    }
+   ],
+   "examples": [
+    "Weak: 'how was your weekend?' Strong: 'what did you do on the weekend - anything ridiculous?' Open questions get stories; yes/no gets walls.",
+    "Follow the energy: when someone talks faster or leans in, ask about THAT - 'wait, you built what?'",
+    "The echo: 'I just got back from Japan' becomes 'Japan - what surprised you most?' (echo plus a specific question)."
+   ],
+   "cover": "assets/sections/getting-friends-5.jpg"
+  },
+  {
+   "heading": "Go deeper: the 36 questions",
+   "paras": [
+    "Small talk opens the door, but closeness needs self-disclosure from both sides. In a famous 1997 experiment, pairs of strangers who worked through a set of increasingly personal questions felt far closer than pairs left to chat freely.",
+    "You do not need the exact list. You need the shape: escalating honesty, one rung at a time, with the other person climbing too."
+   ],
+   "quotes": [
+    {
+     "text": "In 1997, Arthur Aaron, a famous psychologist, made one of the greatest social experiments of all time. He gathered 96 complete strangers. Then he matched them into pairs of two. Half of them were left alone for 45 minutes to make small talk on their own. Nothing significant happened, but for the other half, he prepared a set of 36 questions to ask each other. The result, most of them turned from complete strangers to good friends. One pair even got married.",
+     "channel": "Zoomology"
+    }
+   ],
+   "examples": [
+    "The ladder: preferences ('favorite movie?') to experiences ('what do you do on weekends?') to values ('what would you regret not doing?') to vulnerability ('what are you struggling with?').",
+    "One 36-questions example: 'If you could change anything about how you were raised, what would it be?' - asked only after warmth exists.",
+    "Pace rule: one level deeper per meeting, not per minute."
+   ],
+   "cover": "assets/sections/getting-friends-6.jpg"
+  },
+  {
+   "heading": "Be the friend you'd want",
+   "paras": [
+    "The psychology above gets you into the room; these behaviors keep you there. None of them are tricks:"
+   ],
+   "list": [
+    "Remember details - names, plans, worries - and ask about them next time.",
+    "Initiate. Most people wait; the one who texts first gets the friends.",
+    "Invite specifically: an activity, a day, a time.",
+    "Be reliable. Do what you said you would do.",
+    "Listen without fixing, unless fixing is what was asked for.",
+    "Share something real about yourself so others are allowed to do the same.",
+    "Let friendships have seasons. Some fade without anyone being wrong."
+   ],
+   "examples": [
+    "The friend you would want: remembers small things, keeps promises, shows up when it is inconvenient.",
+    "Concretely: calendar her birthday; reply when it matters; do not only call when you need something.",
+    "The asymmetry test: if you would be hurt by it, do not do it; if you would be glad to receive it, do it."
+   ],
+   "cover": "assets/sections/getting-friends-7.jpg"
+  },
+  {
+   "heading": "What not to do",
+   "paras": [
+    "From the same library, the recurring failure modes:"
+   ],
+   "list": [
+    "Do not try to impress a group at once - win one person at a time.",
+    "Do not interview people - thread their answers into a conversation.",
+    "Do not monopolize: the person who asks and listens is remembered as interesting.",
+    "Do not trauma-dump in the first conversation; escalate intimacy together.",
+    "Do not fake a constant smile or constant energy - it reads as fake.",
+    "Do not keep score of favors; investment should come from genuine liking, not from debt."
+   ],
+   "examples": [
+    "Do not monopolize: if you have talked for five minutes straight, ask a question.",
+    "Do not trauma-dump on a new friend - depth has a speed limit.",
+    "Do not vanish for months and reappear with 'we should catch up!' - consistency is the friendship."
+   ],
+   "cover": "assets/sections/getting-friends-8.jpg"
+  }
+ ]
 }

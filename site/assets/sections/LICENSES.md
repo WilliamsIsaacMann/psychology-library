@@ -1,0 +1,95 @@
+# Section image licenses (Wikimedia Commons)
+
+- `getting-a-girl-1.png` - File:ILSMJ.png - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:ILSMJ.png
+- `getting-a-girl-2.jpg` - File:Don Yeomans, Where Cultures Meet, 2009 (14448231598).jpg - CC BY-SA 2.0 - https://commons.wikimedia.org/wiki/File:Don_Yeomans,_Where_Cultures_Meet,_2009_(14448231598).jpg
+- `getting-a-girl-3.jpg` - File:Varna (1) (1536746840).jpg - CC BY-SA 2.0 - https://commons.wikimedia.org/wiki/File:Varna_(1)_(1536746840).jpg
+- `getting-a-girl-4.jpg` - File:Model Rosie on a bed - In Black and White (14192377223).jpg - CC BY 2.0 - https://commons.wikimedia.org/wiki/File:Model_Rosie_on_a_bed_-_In_Black_and_White_(14192377223).jpg
+- `getting-a-girl-5.jpg` - File:User-Eliza Beth.jpg - Public domain - https://commons.wikimedia.org/wiki/File:User-Eliza_Beth.jpg
+- `getting-a-girl-7.jpg` - File:10 Yen (Japan).jpg - Public domain - https://commons.wikimedia.org/wiki/File:10_Yen_(Japan).jpg
+- `getting-a-girl-8.jpg` - File:Practical pistol shooting sequence score sheet DVIDS1100970.jpg - Public domain - https://commons.wikimedia.org/wiki/File:Practical_pistol_shooting_sequence_score_sheet_DVIDS1100970.jpg
+- `getting-a-girl-9.jpg` - File:Boy Scouts and What They Do - title page - logo.jpg - Public domain - https://commons.wikimedia.org/wiki/File:Boy_Scouts_and_What_They_Do_-_title_page_-_logo.jpg
+- `getting-friends-2.jpg` - File:Hope Blooms Eternal - Flickr - Don Komarechka.jpg - CC0 - https://commons.wikimedia.org/wiki/File:Hope_Blooms_Eternal_-_Flickr_-_Don_Komarechka.jpg
+- `getting-friends-3.jpg` - File:Talking to Friends, Yemen (11463225316).jpg - CC BY-SA 2.0 - https://commons.wikimedia.org/wiki/File:Talking_to_Friends,_Yemen_(11463225316).jpg
+- `getting-friends-4.jpg` - File:Talking to Friends, Yemen (11463225316).jpg - CC BY-SA 2.0 - https://commons.wikimedia.org/wiki/File:Talking_to_Friends,_Yemen_(11463225316).jpg
+- `getting-friends-5.jpg` - File:Talking to Friends, Yemen (11463225316).jpg - CC BY-SA 2.0 - https://commons.wikimedia.org/wiki/File:Talking_to_Friends,_Yemen_(11463225316).jpg
+- `getting-friends-6.jpg` - File:Title unknown (Clown, Horse, Salamander) (1911) - Amadeu de Souza Cardoso (1887 - 1918) (45089021254).jpg - CC BY 2.0 - https://commons.wikimedia.org/wiki/File:Title_unknown_(Clown,_Horse,_Salamander)_(1911)_-_Amadeu_de_Souza_Cardoso_(1887_-_1918)_(45089021254).jpg
+- `getting-friends-7.jpg` - File:Talking to Friends, Yemen (11463225316).jpg - CC BY-SA 2.0 - https://commons.wikimedia.org/wiki/File:Talking_to_Friends,_Yemen_(11463225316).jpg
+- `getting-friends-8.jpg` - File:Talking to Friends, Yemen (11463225316).jpg - CC BY-SA 2.0 - https://commons.wikimedia.org/wiki/File:Talking_to_Friends,_Yemen_(11463225316).jpg
+- `manners-4.jpg` - File:A Party at Dinner or Supper. (1836) - TIMEA.jpg - CC BY-SA 2.5 - https://commons.wikimedia.org/wiki/File:A_Party_at_Dinner_or_Supper._(1836)_-_TIMEA.jpg
+- `manners-5.jpg` - File:A Party at Dinner or Supper. (1836) - TIMEA.jpg - CC BY-SA 2.5 - https://commons.wikimedia.org/wiki/File:A_Party_at_Dinner_or_Supper._(1836)_-_TIMEA.jpg
+- `manners-6.jpg` - File:A Party at Dinner or Supper. (1836) - TIMEA.jpg - CC BY-SA 2.5 - https://commons.wikimedia.org/wiki/File:A_Party_at_Dinner_or_Supper._(1836)_-_TIMEA.jpg
+- `manners-7.jpg` - File:A Party at Dinner or Supper. (1836) - TIMEA.jpg - CC BY-SA 2.5 - https://commons.wikimedia.org/wiki/File:A_Party_at_Dinner_or_Supper._(1836)_-_TIMEA.jpg
+- `manners-8.jpg` - File:A Party at Dinner or Supper. (1836) - TIMEA.jpg - CC BY-SA 2.5 - https://commons.wikimedia.org/wiki/File:A_Party_at_Dinner_or_Supper._(1836)_-_TIMEA.jpg
+- `manners-9.jpg` - File:A Party at Dinner or Supper. (1836) - TIMEA.jpg - CC BY-SA 2.5 - https://commons.wikimedia.org/wiki/File:A_Party_at_Dinner_or_Supper._(1836)_-_TIMEA.jpg
+- `manners-10.jpg` - File:A Party at Dinner or Supper. (1836) - TIMEA.jpg - CC BY-SA 2.5 - https://commons.wikimedia.org/wiki/File:A_Party_at_Dinner_or_Supper._(1836)_-_TIMEA.jpg
+- `study-perfectly-5.jpg` - File:Lady and Child asleep in a punter under the willows (1887) - John Singer Sargent (1886 - 1925) (30462902862).jpg - CC BY 2.0 - https://commons.wikimedia.org/wiki/File:Lady_and_Child_asleep_in_a_punter_under_the_willows_(1887)_-_John_Singer_Sargent_(1886_-_1925)_(30462902862).jpg
+- `getting-a-girl-6.jpg` - File:Lesbian couple holding hands.jpg - CC BY 2.0 - https://commons.wikimedia.org/wiki/File:Lesbian_couple_holding_hands.jpg
+- `manners-1.jpg` - File:Kamal Nath, Union Cabinet Minister of Urban Development, India, arriving in Ras Al Khaimah for the 2011 Horasis Global Arab Business Meeting - Flickr - Horasis.jpg - CC BY-SA 2.0 - https://commons.wikimedia.org/wiki/File:Kamal_Nath,_Union_Cabinet_Minister_of_Urban_Development,_India,_arriving_in_Ras_Al_Khaimah_for_the_2011_Horasis_Global_Arab_Business_Meeting_-_Flickr_-_Horasis.jpg
+- `study-perfectly-2.jpg` - File:Caelum (caelum-flashcard).jpg - CC BY 4.0 - https://commons.wikimedia.org/wiki/File:Caelum_(caelum-flashcard).jpg
+- `study-perfectly-10.jpg` - File:Sign at Crofton - closeup - geograph.org.uk - 670784.jpg - CC BY-SA 2.0 - https://commons.wikimedia.org/wiki/File:Sign_at_Crofton_-_closeup_-_geograph.org.uk_-_670784.jpg
+- `getting-friends-1.jpg` - File:Two young people demonstrating a lively conversation.jpg - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Two_young_people_demonstrating_a_lively_conversation.jpg
+- `manners-3.jpg` - File:Man in a sweater adjusting tie (Unsplash).jpg - CC0 - https://commons.wikimedia.org/wiki/File:Man_in_a_sweater_adjusting_tie_(Unsplash).jpg
+- `study-perfectly-9.png` - File:Trinityglassactivity.png - Public domain - https://commons.wikimedia.org/wiki/File:Trinityglassactivity.png
+- `attracting-girls-1.jpg` - File:People talking crowd.jpg - Public domain - https://commons.wikimedia.org/wiki/File:People_talking_crowd.jpg
+- `attracting-girls-2.jpg` - File:Lady and Child asleep in a punter under the willows (1887) - John Singer Sargent (1886 - 1925) (30462902862).jpg - CC BY 2.0 - https://commons.wikimedia.org/wiki/File:Lady_and_Child_asleep_in_a_punter_under_the_willows_(1887)_-_John_Singer_Sargent_(1886_-_1925)_(30462902862).jpg
+- `attracting-girls-3.jpg` - File:People talking crowd.jpg - Public domain - https://commons.wikimedia.org/wiki/File:People_talking_crowd.jpg
+- `attracting-girls-4.jpg` - File:People talking crowd.jpg - Public domain - https://commons.wikimedia.org/wiki/File:People_talking_crowd.jpg
+- `attracting-girls-5.jpg` - File:“Alpha”-Bison (1338213272).gif - CC BY 2.0 - https://commons.wikimedia.org/wiki/File:%E2%80%9CAlpha%E2%80%9D-Bison_(1338213272).gif
+- `attracting-girls-6.jpg` - File:People talking crowd.jpg - Public domain - https://commons.wikimedia.org/wiki/File:People_talking_crowd.jpg
+- `attracting-girls-7.jpg` - File:People talking crowd.jpg - Public domain - https://commons.wikimedia.org/wiki/File:People_talking_crowd.jpg
+- `attracting-girls-8.jpg` - File:People talking crowd.jpg - Public domain - https://commons.wikimedia.org/wiki/File:People_talking_crowd.jpg
+- `attracting-girls-9.jpg` - File:People talking crowd.jpg - Public domain - https://commons.wikimedia.org/wiki/File:People_talking_crowd.jpg
+- `attracting-boys-1.jpg` - File:People talking crowd.jpg - Public domain - https://commons.wikimedia.org/wiki/File:People_talking_crowd.jpg
+- `attracting-boys-2.jpg` - File:People talking crowd.jpg - Public domain - https://commons.wikimedia.org/wiki/File:People_talking_crowd.jpg
+- `attracting-boys-3.jpg` - File:People talking crowd.jpg - Public domain - https://commons.wikimedia.org/wiki/File:People_talking_crowd.jpg
+- `attracting-boys-4.jpg` - File:People talking crowd.jpg - Public domain - https://commons.wikimedia.org/wiki/File:People_talking_crowd.jpg
+- `attracting-boys-5.jpg` - File:Sarah Ruhl on HowlRound.jpg - CC BY 3.0 - https://commons.wikimedia.org/wiki/File:Sarah_Ruhl_on_HowlRound.jpg
+- `attracting-boys-6.jpg` - File:Happy man in a rainy day.jpg - CC BY-SA 2.0 - https://commons.wikimedia.org/wiki/File:Happy_man_in_a_rainy_day.jpg
+- `attracting-boys-7.jpg` - File:People talking crowd.jpg - Public domain - https://commons.wikimedia.org/wiki/File:People_talking_crowd.jpg
+- `attracting-boys-8.jpg` - File:People talking crowd.jpg - Public domain - https://commons.wikimedia.org/wiki/File:People_talking_crowd.jpg
+- `attracting-boys-9.jpg` - File:People talking crowd.jpg - Public domain - https://commons.wikimedia.org/wiki/File:People_talking_crowd.jpg
+- `being-beloved-1.jpg` - File:Iraqi girl smiles.jpg - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Iraqi_girl_smiles.jpg
+- `being-beloved-2.jpg` - File:Iraqi girl smiles.jpg - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Iraqi_girl_smiles.jpg
+- `being-beloved-3.jpg` - File:Iraqi girl smiles.jpg - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Iraqi_girl_smiles.jpg
+- `being-beloved-4.jpg` - File:Портрет Ни Цзаня ок 1340 Аноним.Гугун, Тайбэй..jpg - Public domain - https://commons.wikimedia.org/wiki/File:%D0%9F%D0%BE%D1%80%D1%82%D1%80%D0%B5%D1%82_%D0%9D%D0%B8_%D0%A6%D0%B7%D0%B0%D0%BD%D1%8F_%D0%BE%D0%BA_1340_%D0%90%D0%BD%D0%BE%D0%BD%D0%B8%D0%BC.%D0%93%D1%83%D0%B3%D1%83%D0%BD,_%D0%A2%D0%B0%D0%B9%D0%B1%D1%8D%D0%B9..jpg
+- `being-beloved-5.jpg` - File:Iraqi girl smiles.jpg - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Iraqi_girl_smiles.jpg
+- `being-beloved-6.jpg` - File:Thomas Butler Gunn Diaries- Volume 10, page 207 (newspaper clipping), April 1859.jpg - Public domain - https://commons.wikimedia.org/wiki/File:Thomas_Butler_Gunn_Diaries-_Volume_10,_page_207_(newspaper_clipping),_April_1859.jpg
+- `being-beloved-7.jpg` - File:Iraqi girl smiles.jpg - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Iraqi_girl_smiles.jpg
+- `being-beloved-8.jpg` - File:Iraqi girl smiles.jpg - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Iraqi_girl_smiles.jpg
+- `being-beloved-9.jpg` - File:Wow, serendipity! A Thailand- Laos train on the Friendship Bridge! (14524579794).jpg - CC BY 2.0 - https://commons.wikimedia.org/wiki/File:Wow,_serendipity!_A_Thailand-_Laos_train_on_the_Friendship_Bridge!_(14524579794).jpg
+- `gifting-4.jpg` - File:Gift-wrapped Cambio - geograph.org.uk - 295002.jpg - CC BY-SA 2.0 - https://commons.wikimedia.org/wiki/File:Gift-wrapped_Cambio_-_geograph.org.uk_-_295002.jpg
+- `gifting-5.jpg` - File:Gift-wrapped Cambio - geograph.org.uk - 295002.jpg - CC BY-SA 2.0 - https://commons.wikimedia.org/wiki/File:Gift-wrapped_Cambio_-_geograph.org.uk_-_295002.jpg
+- `gifting-6.jpg` - File:Gift-wrapped Cambio - geograph.org.uk - 295002.jpg - CC BY-SA 2.0 - https://commons.wikimedia.org/wiki/File:Gift-wrapped_Cambio_-_geograph.org.uk_-_295002.jpg
+- `gifting-7.jpg` - File:Gift-wrapped Cambio - geograph.org.uk - 295002.jpg - CC BY-SA 2.0 - https://commons.wikimedia.org/wiki/File:Gift-wrapped_Cambio_-_geograph.org.uk_-_295002.jpg
+- `gifting-8.jpg` - File:Gift-wrapped Cambio - geograph.org.uk - 295002.jpg - CC BY-SA 2.0 - https://commons.wikimedia.org/wiki/File:Gift-wrapped_Cambio_-_geograph.org.uk_-_295002.jpg
+- `gifting-9.jpg` - File:Gift-wrapped Cambio - geograph.org.uk - 295002.jpg - CC BY-SA 2.0 - https://commons.wikimedia.org/wiki/File:Gift-wrapped_Cambio_-_geograph.org.uk_-_295002.jpg
+- `appearing-handsome-1.jpg` - File:People talking crowd.jpg - Public domain - https://commons.wikimedia.org/wiki/File:People_talking_crowd.jpg
+- `appearing-handsome-2.jpg` - File:People talking crowd.jpg - Public domain - https://commons.wikimedia.org/wiki/File:People_talking_crowd.jpg
+- `appearing-handsome-3.jpg` - File:People talking crowd.jpg - Public domain - https://commons.wikimedia.org/wiki/File:People_talking_crowd.jpg
+- `appearing-handsome-4.jpg` - File:SusanBoyle 2.jpg - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:SusanBoyle_2.jpg
+- `appearing-handsome-5.jpg` - File:People talking crowd.jpg - Public domain - https://commons.wikimedia.org/wiki/File:People_talking_crowd.jpg
+- `appearing-handsome-6.jpg` - File:People talking crowd.jpg - Public domain - https://commons.wikimedia.org/wiki/File:People_talking_crowd.jpg
+- `appearing-handsome-7.jpg` - File:People talking crowd.jpg - Public domain - https://commons.wikimedia.org/wiki/File:People_talking_crowd.jpg
+- `appearing-handsome-8.jpg` - File:People talking crowd.jpg - Public domain - https://commons.wikimedia.org/wiki/File:People_talking_crowd.jpg
+- `appearing-handsome-9.jpg` - File:People talking crowd.jpg - Public domain - https://commons.wikimedia.org/wiki/File:People_talking_crowd.jpg
+- `gifting-2.jpg` - File:Box, patch (AM 5474-3).jpg - CC BY 4.0 - https://commons.wikimedia.org/wiki/File:Box,_patch_(AM_5474-3).jpg
+- `reading-people-1.jpg` - File:Malcesine - Castle - Goethe's direction of view.jpg - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Malcesine_-_Castle_-_Goethe%27s_direction_of_view.jpg
+- `reading-people-4.jpg` - File:Watrous discussion.jpg - Public domain - https://commons.wikimedia.org/wiki/File:Watrous_discussion.jpg
+- `reading-people-5.png` - File:Galdan-Tseren–Yongzheng War map.png - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Galdan-Tseren%E2%80%93Yongzheng_War_map.png
+- `reading-people-6.jpg` - File:Watrous discussion.jpg - Public domain - https://commons.wikimedia.org/wiki/File:Watrous_discussion.jpg
+- `reading-people-7.jpg` - File:Watrous discussion.jpg - Public domain - https://commons.wikimedia.org/wiki/File:Watrous_discussion.jpg
+- `reading-people-8.jpg` - File:Dülmen, Kirchspiel, Visbeck (Skulptur nahe Marienkapelle) -- 2011 -- 2154.jpg - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_Kirchspiel,_Visbeck_(Skulptur_nahe_Marienkapelle)_--_2011_--_2154.jpg
+- `steering-conversations-1.jpg` - File:Malcesine - Castle - Goethe's direction of view.jpg - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Malcesine_-_Castle_-_Goethe%27s_direction_of_view.jpg
+- `steering-conversations-5.jpg` - File:Captain Lord George Graham, 1715-47, in his Cabin RMG L9661.jpg - Public domain - https://commons.wikimedia.org/wiki/File:Captain_Lord_George_Graham,_1715-47,_in_his_Cabin_RMG_L9661.jpg
+- `steering-conversations-6.png` - File:Galdan-Tseren–Yongzheng War map.png - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Galdan-Tseren%E2%80%93Yongzheng_War_map.png
+- `steering-conversations-7.jpg` - File:Female Opinions on Military Tactics (BM 1935,0522.8.36).jpg - Public domain - https://commons.wikimedia.org/wiki/File:Female_Opinions_on_Military_Tactics_(BM_1935,0522.8.36).jpg
+- `steering-conversations-8.jpg` - File:When lost in a gap of silence.jpg - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:When_lost_in_a_gap_of_silence.jpg
+- `talking-casually-1.jpg` - File:Two young people demonstrating a lively conversation.jpg - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Two_young_people_demonstrating_a_lively_conversation.jpg
+- `talking-casually-2.jpg` - File:Two young people demonstrating a lively conversation.jpg - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Two_young_people_demonstrating_a_lively_conversation.jpg
+- `talking-casually-3.jpg` - File:Two young people demonstrating a lively conversation.jpg - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Two_young_people_demonstrating_a_lively_conversation.jpg
+- `talking-casually-4.jpg` - File:Two young people demonstrating a lively conversation.jpg - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Two_young_people_demonstrating_a_lively_conversation.jpg
+- `talking-casually-5.jpg` - File:Two young people demonstrating a lively conversation.jpg - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Two_young_people_demonstrating_a_lively_conversation.jpg
+- `talking-casually-6.jpg` - File:Uma terra fértil (fertile soil) (2532905279).jpg - CC BY-SA 2.0 - https://commons.wikimedia.org/wiki/File:Uma_terra_f%C3%A9rtil_(fertile_soil)_(2532905279).jpg
+- `talking-casually-7.jpg` - File:Two young people demonstrating a lively conversation.jpg - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Two_young_people_demonstrating_a_lively_conversation.jpg
+- `talking-casually-8.jpg` - File:Frances (Appleton) Longfellow to Isaac Appleton Jewett, 6 January 1842 (0279920b-8c5f-4d2c-9aa1-71db56c475d3).jpg - Public domain - https://commons.wikimedia.org/wiki/File:Frances_(Appleton)_Longfellow_to_Isaac_Appleton_Jewett,_6_January_1842_(0279920b-8c5f-4d2c-9aa1-71db56c475d3).jpg
+- `talking-casually-9.jpg` - File:Two young people demonstrating a lively conversation.jpg - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Two_young_people_demonstrating_a_lively_conversation.jpg

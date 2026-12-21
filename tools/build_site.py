@@ -919,6 +919,11 @@ def build_guide_page(g, guides):
             )
         for q in s.get("quotes", []):
             parts.append(guide_quote(q))
+        cover = s.get("cover")
+        if cover:
+            parts.append(
+                f'<figure class="guide-image"><img src="../{escape(cover)}" alt="" loading="lazy"></figure>'
+            )
         if s.get("examples"):
             parts.append("<h3>Examples</h3><ul>" + "".join(f"<li>{escape(x)}</li>" for x in s["examples"]) + "</ul>")
         if s.get("why"):

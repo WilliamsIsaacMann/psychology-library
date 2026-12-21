@@ -1,121 +1,240 @@
 {
-  "slug": "getting-a-girl",
-  "title": "How to Get a Girl",
-  "kicker": "Dating and attraction",
-  "subtitle": "Attraction, conversation and confidence, assembled from the library's own channels.",
-  "intro": "Every quote below comes verbatim from the channels' captions. I wrote only the connecting sentences. Sometimes I add a caveat, because a claim is weaker than YouTube makes it sound.",
-  "sections": [
+ "slug": "getting-a-girl",
+ "title": "How to Get a Girl",
+ "kicker": "Dating and attraction",
+ "subtitle": "Attraction, conversation and confidence, assembled from the library's own channels.",
+ "intro": "Every quote below comes verbatim from the channels' captions. I wrote only the connecting sentences. Sometimes I add a caveat, because a claim is weaker than YouTube makes it sound.",
+ "sections": [
+  {
+   "heading": "Attraction is a process, not a look",
+   "paras": [
+    "Most dating advice treats attraction as a score you either have or you don't. The clinical psychologists in the library keep describing it as a direction of travel: you get closer - physically, emotionally, and in conversation - and liking grows as connection grows.",
+    "That is good news. You cannot change your face in an afternoon, but you can change how close you let a conversation come."
+   ],
+   "quotes": [
     {
-      "heading": "Attraction is a process, not a look",
-      "paras": [
-        "Most dating advice treats attraction as a score you either have or you don't. The clinical psychologists in the library keep describing it as a direction of travel: you get closer - physically, emotionally, and in conversation - and liking grows as connection grows.",
-        "That is good news. You cannot change your face in an afternoon, but you can change how close you let a conversation come."
-      ],
-      "quotes": [
-        {"text": "A lot of times people talk about attractiveness as though it is the same thing as how we look. And yes, looks matter in attraction, but they are just one piece of the pie.", "channel": "Dr Thomas Smithyman"},
-        {"text": "really attraction is the continuously updating process of moving closer to somebody else physically, emotionally, and in conversation. The more connected we become to somebody, the more attractive we think they are.", "channel": "Dr Thomas Smithyman"}
-      ]
+     "text": "A lot of times people talk about attractiveness as though it is the same thing as how we look. And yes, looks matter in attraction, but they are just one piece of the pie.",
+     "channel": "Dr Thomas Smithyman"
     },
     {
-      "heading": "Where to meet people",
-      "paras": [
-        "Approach is much easier where you are a familiar face. Join an activity you genuinely enjoy, show up regularly, and be pleasant to everyone there - not just the women.",
-        "Two old findings do most of the work here: repeated exposure breeds liking, and we tend to like people who are near us and similar to us."
-      ],
-      "quotes": [
-        {"text": "you can't just go to a random place like a mall or a park and start approaching girls because if you don't have your social skills maxed out, you're going to be nervous and act like a dumbass", "channel": "Zoomology"},
-        {"text": "the more someone sees you, the more they tend to like you", "channel": "Zoomology"},
-        {"text": "From a practical perspective, we can mention physical proximity as a factor because people who are close to us, our neighbors, students who sit near us in class, or the barista at the coffee shop, these are the best predictors of whom we'll meet.", "channel": "5-Minute Psych"},
-        {"text": "And when it comes to romance, opposites do not attract.", "channel": "5-Minute Psych"}
-      ]
-    },
-    {
-      "heading": "Be warm - and don't become a 'nice guy'",
-      "paras": [
-        "Warmth is not the problem. Warmth is the mechanism: it signals safety, and safety is what lets someone be vulnerable with you. The problem is warmth traded for approval - being agreeable, self-erasing, endlessly available - and expecting attraction in return.",
-        "The trap has a shape: you rescue, then resent, then feel like a victim."
-      ],
-      "quotes": [
-        {"text": "So, the reason that kindness is literally attractive is because it makes us feel safe to be vulnerable with somebody.", "channel": "Dr Thomas Smithyman"},
-        {"text": "if we are being warm in a way that is giving up ourselves, where we are losing our own boundaries or we're giving too much, then that can be problematic.", "channel": "Dr Thomas Smithyman"},
-        {"text": "when you do a favor for someone else you tend to become more emotionally invested in that relationship rather than the other way around", "channel": "Zoomology"},
-        {"text": "you make her feel like you are taking away her Freedom", "channel": "Zoomology"}
-      ]
-    },
-    {
-      "heading": "How to actually talk to her",
-      "paras": [
-        "Facts make an interview; feelings make a conversation. Take what she says, pick one word or idea from it, and go one level deeper: how it felt, what changed, what she made of it.",
-        "Open questions beat closed ones. 'Is traffic usually this bad?' is a dead end; a why or how question carries the conversation."
-      ],
-      "quotes": [
-        {"text": "You talk facts. But studies show that women are more emotionally intelligent than men. So, you have to talk feelings.", "channel": "Zoomology"},
-        {"text": "A closed-ended question is something like, 'Is traffic usually this bad around here?' This is a bad question because it can be answered with just one word.", "channel": "Zoomology"}
-      ],
-      "list": [
-        "Thread: take a word from her sentence and ask something related.",
-        "Share a little of yourself so she has something to thread on too.",
-        "Let her finish - no interrupting.",
-        "One real question beats five shallow ones."
-      ]
-    },
-    {
-      "heading": "Confidence without cosplay",
-      "paras": [
-        "Big gestures do not read as confidence; ownership does. Say what you actually think, like what you actually like, and stop shaping yourself into whatever seems acceptable in the moment.",
-        "The paradox: the person who needs everyone's approval gets no one's deep approval."
-      ],
-      "quotes": [
-        {"text": "What I mean by self-fidelity is faithfulness with the self. So knowing who I am and owning it no matter how people respond.", "channel": "Dr Thomas Smithyman"},
-        {"text": "Those who please broadly don't please deeply.", "channel": "Dr Thomas Smithyman"}
-      ]
-    },
-    {
-      "heading": "Neediness, attachment and space",
-      "paras": [
-        "The fastest way to lose interest is to make someone responsible for your emotional state. Attachment research suggests we replay early relational patterns - anxious pushing, avoidant pulling - until we notice them.",
-        "A practical middle path: reveal one genuine thing about yourself, then turn the attention back to her. Intimacy grows in that exchange, not in hours of talking about yourself."
-      ],
-      "quotes": [
-        {"text": "Because of this, we become too needy, clingy, and eventually lose her interest.", "channel": "Zoomology"},
-        {"text": "Before he became too clingy, he pulled back.", "channel": "Zoomology"}
-      ]
-    },
-    {
-      "heading": "Presentation: what actually matters",
-      "paras": [
-        "The famous 55/38/7 breakdown of first impressions is often over-read, but its direction is right: how you carry yourself and how you sound dominate the words early on. Clothes that fit, good grooming, steady posture and a relaxed face do more than any line.",
-        "Attraction research also suggests people tend to pair up with others at a similar level of conventional attractiveness. You are not competing for the whole world - just for your actual match."
-      ],
-      "quotes": [
-        {"text": "Studies have shown that women form 55% of their impression based on your appearance and Body Language 38% on how you speak and only 7% on what you actually say", "channel": "Zoomology"},
-        {"text": "But even though we're attracted to beautiful people, we tend to end up with a partner that matches our own level of attraction.", "channel": "5-Minute Psych"}
-      ]
-    },
-    {
-      "heading": "A practical sequence",
-      "paras": ["If you want an order of operations:"],
-      "list": [
-        "Put yourself where people are: one regular activity you enjoy.",
-        "Get known as warm and reliable before you approach anyone romantically.",
-        "Talk to everyone - men, women, older people - until conversation is normal.",
-        "When you like someone: greet her, ask open questions, thread, disclose a little, listen more than you talk.",
-        "Ask her out plainly ('Would you like to get coffee this week?') instead of hinting.",
-        "Accept the answer. If it is no, be gracious and unchanged - that is what confidence actually looks like."
-      ],
-      "diagram": {"kind": "flow", "labels": ["Meet", "Talk", "Connect", "Ask out"]}
-    },
-    {
-      "heading": "What not to do",
-      "paras": ["The failure modes repeat across the library:"],
-      "list": [
-        "Do not be a rescuer: fixing her life to be needed creates resentment, not attraction.",
-        "Do not use lines that could apply to anyone - sounding personal without being personal is a shallow trick, and shallow is where it stays.",
-        "Do not cling: constant texting and self-sacrifice read as pressure, not love.",
-        "Do not treat 'nice' as a transaction ('I was nice, therefore she should like me').",
-        "Do not keep pushing after a no - consent is not a negotiation, and respecting it is both the decent and the attractive choice.",
-        "Do not confuse understanding a person with being responsible for fixing them."
-      ]
+     "text": "really attraction is the continuously updating process of moving closer to somebody else physically, emotionally, and in conversation. The more connected we become to somebody, the more attractive we think they are.",
+     "channel": "Dr Thomas Smithyman"
     }
-  ]
+   ],
+   "examples": [
+    "Attraction as a process: first impression (grooming, posture, voice) is the door; repeated good interactions are the room; reliability over weeks is the house.",
+    "Two versions of the same 3 minutes: (a) a rehearsed line delivered to 20 strangers; (b) a genuine question about the book she is holding, a real follow-up, and remembering her answer next time.",
+    "What attraction is not: a scoreboard of compliments given. What it is: she chooses to spend another 10 minutes talking to you."
+   ],
+   "cover": "assets/sections/getting-a-girl-1.png"
+  },
+  {
+   "heading": "Where to meet people",
+   "paras": [
+    "Approach is much easier where you are a familiar face. Join an activity you genuinely enjoy, show up regularly, and be pleasant to everyone there - not just the women.",
+    "Two old findings do most of the work here: repeated exposure breeds liking, and we tend to like people who are near us and similar to us."
+   ],
+   "quotes": [
+    {
+     "text": "you can't just go to a random place like a mall or a park and start approaching girls because if you don't have your social skills maxed out, you're going to be nervous and act like a dumbass",
+     "channel": "Zoomology"
+    },
+    {
+     "text": "the more someone sees you, the more they tend to like you",
+     "channel": "Zoomology"
+    },
+    {
+     "text": "From a practical perspective, we can mention physical proximity as a factor because people who are close to us, our neighbors, students who sit near us in class, or the barista at the coffee shop, these are the best predictors of whom we'll meet.",
+     "channel": "5-Minute Psych"
+    },
+    {
+     "text": "And when it comes to romance, opposites do not attract.",
+     "channel": "5-Minute Psych"
+    }
+   ],
+   "examples": [
+    "High-repeat contexts: a climbing gym, a class, a volunteering shift - same people, same time, every week. Attraction needs repetition, not one lucky night.",
+    "The library example: someone returns to the same desk; over a month you have said hello 12 times - 12 cheap opens.",
+    "Cold open at a bar vs warm open at a friend's dinner: one is a lottery ticket, the other has a host vouching for you."
+   ],
+   "cover": "assets/sections/getting-a-girl-2.jpg"
+  },
+  {
+   "heading": "Be warm - and don't become a 'nice guy'",
+   "paras": [
+    "Warmth is not the problem. Warmth is the mechanism: it signals safety, and safety is what lets someone be vulnerable with you. The problem is warmth traded for approval - being agreeable, self-erasing, endlessly available - and expecting attraction in return.",
+    "The trap has a shape: you rescue, then resent, then feel like a victim."
+   ],
+   "quotes": [
+    {
+     "text": "So, the reason that kindness is literally attractive is because it makes us feel safe to be vulnerable with somebody.",
+     "channel": "Dr Thomas Smithyman"
+    },
+    {
+     "text": "if we are being warm in a way that is giving up ourselves, where we are losing our own boundaries or we're giving too much, then that can be problematic.",
+     "channel": "Dr Thomas Smithyman"
+    },
+    {
+     "text": "when you do a favor for someone else you tend to become more emotionally invested in that relationship rather than the other way around",
+     "channel": "Zoomology"
+    },
+    {
+     "text": "you make her feel like you are taking away her Freedom",
+     "channel": "Zoomology"
+    }
+   ],
+   "examples": [
+    "Warmth: you remember her name, you ask the second question, you notice when she is tired.",
+    "Nice-guy pattern: doing favors to buy attention, then getting angry when it does not work - 'I held the door, so you owe me interest.'",
+    "The test: does your kindness have a backspace? A warm person can say 'no problem, enjoy your night' and leave. The nice guy keeps hovering."
+   ],
+   "cover": "assets/sections/getting-a-girl-3.jpg"
+  },
+  {
+   "heading": "How to actually talk to her",
+   "paras": [
+    "Facts make an interview; feelings make a conversation. Take what she says, pick one word or idea from it, and go one level deeper: how it felt, what changed, what she made of it.",
+    "Open questions beat closed ones. 'Is traffic usually this bad?' is a dead end; a why or how question carries the conversation."
+   ],
+   "quotes": [
+    {
+     "text": "You talk facts. But studies show that women are more emotionally intelligent than men. So, you have to talk feelings.",
+     "channel": "Zoomology"
+    },
+    {
+     "text": "A closed-ended question is something like, 'Is traffic usually this bad around here?' This is a bad question because it can be answered with just one word.",
+     "channel": "Zoomology"
+    }
+   ],
+   "list": [
+    "Thread: take a word from her sentence and ask something related.",
+    "Share a little of yourself so she has something to thread on too.",
+    "Let her finish - no interrupting.",
+    "One real question beats five shallow ones."
+   ],
+   "examples": [
+    "Open: situational and specific - 'third espresso, are you okay?' beats 'hey, you're cute'.",
+    "Keep: statement plus question, not interview mode - 'I moved here for work. What kept you in this city?' instead of 'where do you work? where do you live? how old are you?'",
+    "Close: 'I have to run - but I would like to continue this. What is your number?' Leave at a high point, not a low one."
+   ],
+   "cover": "assets/sections/getting-a-girl-4.jpg"
+  },
+  {
+   "heading": "Confidence without cosplay",
+   "paras": [
+    "Big gestures do not read as confidence; ownership does. Say what you actually think, like what you actually like, and stop shaping yourself into whatever seems acceptable in the moment.",
+    "The paradox: the person who needs everyone's approval gets no one's deep approval."
+   ],
+   "quotes": [
+    {
+     "text": "What I mean by self-fidelity is faithfulness with the self. So knowing who I am and owning it no matter how people respond.",
+     "channel": "Dr Thomas Smithyman"
+    },
+    {
+     "text": "Those who please broadly don't please deeply.",
+     "channel": "Dr Thomas Smithyman"
+    }
+   ],
+   "examples": [
+    "Cosplay: memorized alpha posture, fake laugh, name-dropping. It reads as a costume because it moves in a different rhythm than your real self.",
+    "Real confidence is mostly exposure: speak first 100 times, survive rejection 20 times, notice you are still alive.",
+    "A drill ladder: ask a stranger for the time; then give a compliment wanting nothing back; then invite someone for coffee."
+   ],
+   "cover": "assets/sections/getting-a-girl-5.jpg"
+  },
+  {
+   "heading": "Neediness, attachment and space",
+   "paras": [
+    "The fastest way to lose interest is to make someone responsible for your emotional state. Attachment research suggests we replay early relational patterns - anxious pushing, avoidant pulling - until we notice them.",
+    "A practical middle path: reveal one genuine thing about yourself, then turn the attention back to her. Intimacy grows in that exchange, not in hours of talking about yourself."
+   ],
+   "quotes": [
+    {
+     "text": "Because of this, we become too needy, clingy, and eventually lose her interest.",
+     "channel": "Zoomology"
+    },
+    {
+     "text": "Before he became too clingy, he pulled back.",
+     "channel": "Zoomology"
+    }
+   ],
+   "examples": [
+    "Neediness is visible math: you text 3 times before she replies once. Space is the same person replying once and living their evening.",
+    "Anxious: 'why didn't you reply?' Secure: 'busy day? talk tomorrow.' The words differ by one breath.",
+    "The 48-hour rule: after a good date, wait until your real life produces something to share - do not manufacture contact."
+   ],
+   "cover": "assets/sections/getting-a-girl-6.jpg"
+  },
+  {
+   "heading": "Presentation: what actually matters",
+   "paras": [
+    "The famous 55/38/7 breakdown of first impressions is often over-read, but its direction is right: how you carry yourself and how you sound dominate the words early on. Clothes that fit, good grooming, steady posture and a relaxed face do more than any line.",
+    "Attraction research also suggests people tend to pair up with others at a similar level of conventional attractiveness. You are not competing for the whole world - just for your actual match."
+   ],
+   "quotes": [
+    {
+     "text": "Studies have shown that women form 55% of their impression based on your appearance and Body Language 38% on how you speak and only 7% on what you actually say",
+     "channel": "Zoomology"
+    },
+    {
+     "text": "But even though we're attracted to beautiful people, we tend to end up with a partner that matches our own level of attraction.",
+     "channel": "5-Minute Psych"
+    }
+   ],
+   "examples": [
+    "Ranks: hygiene and smell > clothes that fit > one distinctive detail (a watch, a jacket, a haircut that suits you) > brand logos.",
+    "A cheap white tee that fits beats a designer shirt that does not. Fit is most of it.",
+    "Photos of what you actually do - hiking, cooking, friends - beat mirror selfies for the same reason real conversation beats lines."
+   ],
+   "cover": "assets/sections/getting-a-girl-7.jpg"
+  },
+  {
+   "heading": "A practical sequence",
+   "paras": [
+    "If you want an order of operations:"
+   ],
+   "list": [
+    "Put yourself where people are: one regular activity you enjoy.",
+    "Get known as warm and reliable before you approach anyone romantically.",
+    "Talk to everyone - men, women, older people - until conversation is normal.",
+    "When you like someone: greet her, ask open questions, thread, disclose a little, listen more than you talk.",
+    "Ask her out plainly ('Would you like to get coffee this week?') instead of hinting.",
+    "Accept the answer. If it is no, be gracious and unchanged - that is what confidence actually looks like."
+   ],
+   "diagram": {
+    "kind": "flow",
+    "labels": [
+     "Meet",
+     "Talk",
+     "Connect",
+     "Ask out"
+    ]
+   },
+   "examples": [
+    "Week 1: fix presentation, pick two repeat contexts. Week 2: say hello 10 times. Week 3: one 5-minute conversation. Week 4: ask one person to coffee.",
+    "The library's own sequence: meet, small talk, shared activity, number, plan, date, repeat."
+   ],
+   "cover": "assets/sections/getting-a-girl-8.jpg"
+  },
+  {
+   "heading": "What not to do",
+   "paras": [
+    "The failure modes repeat across the library:"
+   ],
+   "list": [
+    "Do not be a rescuer: fixing her life to be needed creates resentment, not attraction.",
+    "Do not use lines that could apply to anyone - sounding personal without being personal is a shallow trick, and shallow is where it stays.",
+    "Do not cling: constant texting and self-sacrifice read as pressure, not love.",
+    "Do not treat 'nice' as a transaction ('I was nice, therefore she should like me').",
+    "Do not keep pushing after a no - consent is not a negotiation, and respecting it is both the decent and the attractive choice.",
+    "Do not confuse understanding a person with being responsible for fixing them."
+   ],
+   "examples": [
+    "Do not: perform compliments on her body before you know her name.",
+    "Do not: treat 'no' or a short answer as a negotiation opening. One polite rephrase at most, then leave warmly.",
+    "Do not: text a wall of words into silence. Send one line, then go live your life."
+   ],
+   "cover": "assets/sections/getting-a-girl-9.jpg"
+  }
+ ]
 }

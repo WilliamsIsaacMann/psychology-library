@@ -1,133 +1,208 @@
 {
-  "slug": "manners",
-  "title": "Manners & Being Respectable",
-  "kicker": "Etiquette, principles, behavior",
-  "subtitle": "How to present yourself as someone worth respecting - and how to stay that way under pressure.",
-  "intro": "I quote the library where it has something. The etiquette sections, especially the gift advice, are mine and are marked as mine. No channel said them. Manners are not a politeness performance. They are what you do when being decent costs you.",
-  "sections": [
+ "slug": "manners",
+ "title": "Manners & Being Respectable",
+ "kicker": "Etiquette, principles, behavior",
+ "subtitle": "How to present yourself as someone worth respecting - and how to stay that way under pressure.",
+ "intro": "I quote the library where it has something. The etiquette sections, especially the gift advice, are mine and are marked as mine. No channel said them. Manners are not a politeness performance. They are what you do when being decent costs you.",
+ "sections": [
+  {
+   "heading": "Respect is earned by behavior, not politeness",
+   "paras": [
+    "Respectability is not the same as being agreeable. People respect the person who is warm when it is easy and firm when it is not - who neither bulldozes nor disappears.",
+    "One channel frames it as a balance between reward and punishment in social life: respond generously when people treat you well, and respond clearly when they don't."
+   ],
+   "quotes": [
     {
-      "heading": "Respect is earned by behavior, not politeness",
-      "paras": [
-        "Respectability is not the same as being agreeable. People respect the person who is warm when it is easy and firm when it is not - who neither bulldozes nor disappears.",
-        "One channel frames it as a balance between reward and punishment in social life: respond generously when people treat you well, and respond clearly when they don't."
-      ],
-      "quotes": [
-        {"text": "respect comes from the balance between love and fear, aka reward and punishment", "channel": "Zoomology"},
-        {"text": "people who set strong boundaries and say no confidently are more respected than those who agree all the time or use weak excuses", "channel": "Zoomology"}
-      ]
+     "text": "respect comes from the balance between love and fear, aka reward and punishment",
+     "channel": "Zoomology"
     },
     {
-      "heading": "Principles to hold",
-      "paras": [
-        "These are the load-bearing principles I would build a reputation on. They are mine, not any channel's:"
-      ],
-      "list": [
-        "Tell the truth, especially when it is inconvenient. Reputation is a long game played with small facts.",
-        "Own mistakes immediately and specifically: 'I was wrong about X, here is what I'll do' beats any excuse.",
-        "Respect people's autonomy: their choices about their body, time, money and attention are theirs, not yours to override.",
-        "Reciprocate: gifts, help, hospitality. Keep a rough ledger, never announce it.",
-        "Be consistent: same courtesy to people who can do nothing for you.",
-        "Be discreet: what was shared with you in private stays there.",
-        "Do not weaponize politeness. Respect is behavior; 'how dare you, I was only being polite' is not respect.",
-        "Judge the deed, not the status: be as careful with the powerful as with the waiter."
-      ]
-    },
-    {
-      "heading": "How to present yourself",
-      "paras": [
-        "Presence is mostly physical before it is verbal: posture, breath, pace. The library's charisma material converges on the same few signals."
-      ],
-      "quotes": [
-        {"text": "you have to stand with your chest open, shoulders back, chin up, and legs a little bit spread", "channel": "Zoomology"},
-        {"text": "try to avoid fidgeting around. The human brain instinctively reads this as a sign of weakness.", "channel": "Zoomology"}
-      ],
-      "list": [
-        "Breathe from the belly, not the chest - it steadies the voice.",
-        "Speak a little slower than feels natural and drop the fillers ('um', 'like', 'you know').",
-        "Give a firm, brief handshake - not a squeeze contest.",
-        "Look at people when they talk to you, and look away sometimes when you think - eye contact is for attention, not for staring.",
-        "Dress one notch cleaner than the occasion requires.",
-        "Keep your phone out of your hands when someone is speaking to you."
-      ]
-    },
-    {
-      "heading": "What to do",
-      "paras": ["Small behaviors that quietly build a reputation:"],
-      "list": [
-        "Greet people first, and use their names.",
-        "Say please, thank you, excuse me - to service workers as much as to bosses.",
-        "Listen to finish, not to reply: let people complete their sentence.",
-        "Ask before giving advice: 'Do you want ideas or just to vent?'",
-        "Hold doors, give up seats, and step aside - without making a show of it.",
-        "Be on time, or send a message with a realistic new time.",
-        "Apologize with what you did and what you'll change - not with 'sorry if you felt hurt'.",
-        "Praise in public, correct in private.",
-        "Leave people something of yourself: a follow-up message, a thank-you note, a kept promise."
-      ]
-    },
-    {
-      "heading": "What not to do",
-      "paras": ["The same list from the other side. These are the behaviors that cost respect:"],
-      "list": [
-        "Interrupting, talking over people, or answering a question nobody asked you.",
-        "Checking your phone while someone speaks to you.",
-        "Correcting people's grammar or opinions in front of others - it is not teaching, it is stripping.",
-        "Unsolicited advice, especially about someone's body, money, or relationship.",
-        "Arriving late without notice, or canceling by text at the last minute.",
-        "One-upping stories: 'that happened to me too, but worse'.",
-        "Gossiping about someone who is not there - the listener is now wondering what you say about them.",
-        "Getting loud in an argument, or using someone's private information as ammunition.",
-        "Touching people without an invitation.",
-        "Making jokes at someone's expense, then calling them 'sensitive' when they react."
-      ]
-    },
-    {
-      "heading": "What is disrespectful",
-      "paras": ["Disrespect is rarely a single dramatic act. It is usually one of these:"],
-      "list": [
-        "Ignoring a person's presence - not greeting back, talking past them.",
-        "Pushing past a 'no' - re-asking, re-negotiating, or sulking until they give in.",
-        "Wasting someone's time as if it were worth less than yours.",
-        "Treating service staff as furniture.",
-        "Taking credit for others' work, or blaming others for your outcome.",
-        "Showing up to people's lives only when you need something.",
-        "Public humiliation: mockery, sarcasm, eye-rolling at someone's expense.",
-        "Manipulating with guilt, flattery, or information."
-      ]
-    },
-    {
-      "heading": "When someone disrespects you",
-      "paras": [
-        "The calmest standard is the assertion message: describe the behavior, name the feeling, state the effect - without attacking the person. It works because the other person cannot argue with what you felt."
-      ],
-      "quotes": [
-        {"text": "When you interrupt me, I feel annoyed because I have to raise my voice in order to be heard.", "channel": "Zoomology"}
-      ]
-    },
-    {
-      "heading": "Accepting gifts",
-      "paras": [
-        "Accept with your hands free of judgment. Make eye contact, take it with both hands if it is handed to you, and name what it is: 'Thank you - this is exactly the kind of thing I like.' Thank the thought, not just the object.",
-        "If you cannot use it, do not announce that in the moment. Say thanks, then - if it is appropriate - quietly and privately suggest a swap or regift it discreetly. The gift was the gesture; the object is secondary.",
-        "Send a thank-you note afterward for meaningful gifts: what you did with it, not just 'thanks'. If a gift arrives by mail, acknowledge it the day you open it.",
-        "If a gift feels manipulative (strings attached, inappropriate, or a boundary test), you can decline politely: 'That's generous of you, but I can't accept this.' Then change the subject. You do not owe a justification."
-      ]
-    },
-    {
-      "heading": "Refusing gifts",
-      "paras": [
-        "Refuse rarely, briefly, and warmly. Most awkwardness comes from over-explaining, which turns a small no into a trial.",
-        "A good refusal has three parts: thanks for the intent, a short reason (optional), and a face-saving offer. 'Thank you - that's really kind. I can't take it, but I'd love to have you over for dinner instead.'",
-        "Always refuse: something that comes with an expectation you do not accept, something inappropriate, or something you know you would be expected to repay in ways you will not. Never refuse: food offered in hospitality, unless you have a real reason - and then do it with thanks."
-      ]
-    },
-    {
-      "heading": "Giving gifts",
-      "paras": [
-        "Give for them, not for you. The best gifts are things the person mentioned once and forgot. Watch, note, give later.",
-        "Match the occasion's register - a lavish gift at a small occasion is pressure, not generosity. With money, time or help, give without a running total in your head.",
-        "If you give something, its use is theirs: the book they never read, the mug they regift. A gift with conditions is a loan dressed up."
-      ]
+     "text": "people who set strong boundaries and say no confidently are more respected than those who agree all the time or use weak excuses",
+     "channel": "Zoomology"
     }
-  ]
+   ],
+   "examples": [
+    "Politeness is the surface ('please', 'thank you'); respect is the pattern (you return what you borrow, you do not interrupt, you keep promises).",
+    "The person who holds the elevator door every day without comment - respect. The one who says 'please' while ignoring your name - politeness."
+   ],
+   "cover": "assets/sections/manners-1.jpg"
+  },
+  {
+   "heading": "Principles to hold",
+   "paras": [
+    "These are the load-bearing principles I would build a reputation on. They are mine, not any channel's:"
+   ],
+   "list": [
+    "Tell the truth, especially when it is inconvenient. Reputation is a long game played with small facts.",
+    "Own mistakes immediately and specifically: 'I was wrong about X, here is what I'll do' beats any excuse.",
+    "Respect people's autonomy: their choices about their body, time, money and attention are theirs, not yours to override.",
+    "Reciprocate: gifts, help, hospitality. Keep a rough ledger, never announce it.",
+    "Be consistent: same courtesy to people who can do nothing for you.",
+    "Be discreet: what was shared with you in private stays there.",
+    "Do not weaponize politeness. Respect is behavior; 'how dare you, I was only being polite' is not respect.",
+    "Judge the deed, not the status: be as careful with the powerful as with the waiter."
+   ],
+   "examples": [
+    "Reciprocity: return favors, texts and trust at the speed they arrive.",
+    "Repair beats perfection: when you err, 'I was wrong, here is what I will do' earns more than silence.",
+    "Discretion: the compliment given in private, the correction given quietly."
+   ]
+  },
+  {
+   "heading": "How to present yourself",
+   "paras": [
+    "Presence is mostly physical before it is verbal: posture, breath, pace. The library's charisma material converges on the same few signals."
+   ],
+   "quotes": [
+    {
+     "text": "you have to stand with your chest open, shoulders back, chin up, and legs a little bit spread",
+     "channel": "Zoomology"
+    },
+    {
+     "text": "try to avoid fidgeting around. The human brain instinctively reads this as a sign of weakness.",
+     "channel": "Zoomology"
+    }
+   ],
+   "list": [
+    "Breathe from the belly, not the chest - it steadies the voice.",
+    "Speak a little slower than feels natural and drop the fillers ('um', 'like', 'you know').",
+    "Give a firm, brief handshake - not a squeeze contest.",
+    "Look at people when they talk to you, and look away sometimes when you think - eye contact is for attention, not for staring.",
+    "Dress one notch cleaner than the occasion requires.",
+    "Keep your phone out of your hands when someone is speaking to you."
+   ],
+   "examples": [
+    "The first five seconds: posture, eye contact, your name clearly, a handshake calibrated to the culture.",
+    "Dress one notch above the room's floor, one below its ceiling.",
+    "Phone face up on the table says 'you are on probation'; face down says 'you have my attention'."
+   ],
+   "cover": "assets/sections/manners-3.jpg"
+  },
+  {
+   "heading": "What to do",
+   "paras": [
+    "Small behaviors that quietly build a reputation:"
+   ],
+   "list": [
+    "Greet people first, and use their names.",
+    "Say please, thank you, excuse me - to service workers as much as to bosses.",
+    "Listen to finish, not to reply: let people complete their sentence.",
+    "Ask before giving advice: 'Do you want ideas or just to vent?'",
+    "Hold doors, give up seats, and step aside - without making a show of it.",
+    "Be on time, or send a message with a realistic new time.",
+    "Apologize with what you did and what you'll change - not with 'sorry if you felt hurt'.",
+    "Praise in public, correct in private.",
+    "Leave people something of yourself: a follow-up message, a thank-you note, a kept promise."
+   ],
+   "examples": [
+    "Arrive on time - or send one short message with the new time.",
+    "Introduce people to each other by name and why they matter.",
+    "Thank the host specifically: 'the soup - did you make it?'"
+   ],
+   "cover": "assets/sections/manners-4.jpg"
+  },
+  {
+   "heading": "What not to do",
+   "paras": [
+    "The same list from the other side. These are the behaviors that cost respect:"
+   ],
+   "list": [
+    "Interrupting, talking over people, or answering a question nobody asked you.",
+    "Checking your phone while someone speaks to you.",
+    "Correcting people's grammar or opinions in front of others - it is not teaching, it is stripping.",
+    "Unsolicited advice, especially about someone's body, money, or relationship.",
+    "Arriving late without notice, or canceling by text at the last minute.",
+    "One-upping stories: 'that happened to me too, but worse'.",
+    "Gossiping about someone who is not there - the listener is now wondering what you say about them.",
+    "Getting loud in an argument, or using someone's private information as ammunition.",
+    "Touching people without an invitation.",
+    "Making jokes at someone's expense, then calling them 'sensitive' when they react."
+   ],
+   "examples": [
+    "Do not correct people's pronunciation publicly.",
+    "Do not check your phone mid-sentence.",
+    "Do not one-up every story ('that is nothing - once I...')."
+   ],
+   "cover": "assets/sections/manners-5.jpg"
+  },
+  {
+   "heading": "What is disrespectful",
+   "paras": [
+    "Disrespect is rarely a single dramatic act. It is usually one of these:"
+   ],
+   "list": [
+    "Ignoring a person's presence - not greeting back, talking past them.",
+    "Pushing past a 'no' - re-asking, re-negotiating, or sulking until they give in.",
+    "Wasting someone's time as if it were worth less than yours.",
+    "Treating service staff as furniture.",
+    "Taking credit for others' work, or blaming others for your outcome.",
+    "Showing up to people's lives only when you need something.",
+    "Public humiliation: mockery, sarcasm, eye-rolling at someone's expense.",
+    "Manipulating with guilt, flattery, or information."
+   ],
+   "examples": [
+    "Talking over someone, repeatedly.",
+    "Showing up 30 minutes late without a message.",
+    "Reading someone's private screen, or sharing their news before they did."
+   ],
+   "cover": "assets/sections/manners-6.jpg"
+  },
+  {
+   "heading": "When someone disrespects you",
+   "paras": [
+    "The calmest standard is the assertion message: describe the behavior, name the feeling, state the effect - without attacking the person. It works because the other person cannot argue with what you felt."
+   ],
+   "quotes": [
+    {
+     "text": "When you interrupt me, I feel annoyed because I have to raise my voice in order to be heard.",
+     "channel": "Zoomology"
+    }
+   ],
+   "examples": [
+    "The ladder: ignore (one-off) -> name it lightly ('careful, that was my turn to speak') -> address it privately ('when you interrupted me twice, it felt dismissive') -> boundary (leave, decline the next invite).",
+    "Escalate one rung per incident; public shaming first is how small things become wars."
+   ],
+   "cover": "assets/sections/manners-7.jpg"
+  },
+  {
+   "heading": "Accepting gifts",
+   "paras": [
+    "Accept with your hands free of judgment. Make eye contact, take it with both hands if it is handed to you, and name what it is: 'Thank you - this is exactly the kind of thing I like.' Thank the thought, not just the object.",
+    "If you cannot use it, do not announce that in the moment. Say thanks, then - if it is appropriate - quietly and privately suggest a swap or regift it discreetly. The gift was the gesture; the object is secondary.",
+    "Send a thank-you note afterward for meaningful gifts: what you did with it, not just 'thanks'. If a gift arrives by mail, acknowledge it the day you open it.",
+    "If a gift feels manipulative (strings attached, inappropriate, or a boundary test), you can decline politely: 'That's generous of you, but I can't accept this.' Then change the subject. You do not owe a justification."
+   ],
+   "examples": [
+    "Two hands or both eyes on the giver, then 'thank you - this is thoughtful.'",
+    "Use it visibly next time you meet: 'I have worn it every day.' Gratitude is proven, not just said."
+   ],
+   "cover": "assets/sections/manners-8.jpg"
+  },
+  {
+   "heading": "Refusing gifts",
+   "paras": [
+    "Refuse rarely, briefly, and warmly. Most awkwardness comes from over-explaining, which turns a small no into a trial.",
+    "A good refusal has three parts: thanks for the intent, a short reason (optional), and a face-saving offer. 'Thank you - that's really kind. I can't take it, but I'd love to have you over for dinner instead.'",
+    "Always refuse: something that comes with an expectation you do not accept, something inappropriate, or something you know you would be expected to repay in ways you will not. Never refuse: food offered in hospitality, unless you have a real reason - and then do it with thanks."
+   ],
+   "examples": [
+    "Refuse the object, not the person: 'that is so kind - I cannot accept it, but it made my week.'",
+    "Cultural note: in many East Asian contexts a polite first refusal is expected; in the US a refusal is final. Match the room."
+   ],
+   "cover": "assets/sections/manners-9.jpg"
+  },
+  {
+   "heading": "Giving gifts",
+   "paras": [
+    "Give for them, not for you. The best gifts are things the person mentioned once and forgot. Watch, note, give later.",
+    "Match the occasion's register - a lavish gift at a small occasion is pressure, not generosity. With money, time or help, give without a running total in your head.",
+    "If you give something, its use is theirs: the book they never read, the mug they regift. A gift with conditions is a loan dressed up."
+   ],
+   "examples": [
+    "Give to their taste, not your budget: the out-of-print book they mentioned beats the expensive gadget they did not.",
+    "Occasion plus utility plus thought: 'you said your kettle died - here is one that whistles like a train.'"
+   ],
+   "cover": "assets/sections/manners-10.jpg"
+  }
+ ]
 }
