@@ -168,6 +168,13 @@ main { max-width: 1120px; margin: 0 auto; padding: 0 24px 72px; }
   font-family: var(--serif); font-style: italic; font-size: 17px; line-height: 1.55;
 }
 .guide-quote footer { display: flex; align-items: center; gap: 8px; margin-top: 10px; font-family: var(--sans); font-style: normal; font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); }
+.guide-card .cover { display: block; width: calc(100% + 48px); margin: -22px -24px 16px; aspect-ratio: 16 / 9; object-fit: cover; border-bottom: 1px solid var(--line); filter: saturate(0.85); }
+.guide-hero-cover { margin: 26px 0 0; max-width: 560px; width: 100%; border: 1px solid var(--line); box-shadow: 4px 4px 0 var(--faint); filter: saturate(0.85); }
+.section-tiles { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 14px; margin-top: 28px; }
+.section-tile { display: block; text-decoration: none; background: var(--card); border: 1px solid var(--line); border-radius: 3px; overflow: hidden; box-shadow: 3px 3px 0 var(--faint); }
+.section-tile:hover { border-color: var(--ink); }
+.section-tile img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-bottom: 1px solid var(--line); filter: saturate(0.85); }
+.section-tile span { display: block; padding: 10px 14px; font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted); }
 
 /* front page entry cards + topics index */
 .entry-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 16px; padding: 28px 0 8px; }

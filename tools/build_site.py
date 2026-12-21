@@ -204,6 +204,16 @@ def slugify(text: str) -> str:
     return re.sub(r"[^a-z0-9]+", "-", text.lower()).strip("-") or "channel"
 
 
+COVERS = SITE / "assets" / "covers"
+
+
+def cover_for(slug, prefix=""):
+    for ext in (".jpg", ".jpeg", ".png"):
+        if (COVERS / f"{slug}{ext}").exists():
+            return f"{prefix}assets/covers/{slug}{ext}"
+    return None
+
+
 def norm(text: str) -> str:
     return re.sub(r"[^a-z0-9]+", "", text.lower())
 
@@ -598,10 +608,10 @@ def page(title, body, prefix="", description="A local library of psychology conc
   <div class="masthead-inner">
     <a class="wordmark" href="{prefix}index.html">The Concept Library</a>
     <nav>
-      <a href="{prefix}index.html">Library</a>
+      <a href="{prefix}library.html">Library</a>
       <a href="{prefix}topics.html">Topics</a>
       <a href="{prefix}catalog.html">Videos</a>
-      <a href="{prefix}guides/index.html">Guides</a>
+      <a href="{prefix}index.html">Guides</a>
       <a href="{prefix}grammar.html">Grammar</a>
     </nav>
   </div>
@@ -693,7 +703,7 @@ def build_index(channels, concepts, stats):
     <h2>Browse every video</h2>
     <p>Here are all {stats['saved']} saved transcripts, grouped by subject. If I have not read a video yet, the page says so.</p>
   </a>
-  <a class="entry-card" href="guides/index.html">
+  <a class="entry-card" href="index.html">
     <span class="entry-kicker">Long reads</span>
     <h2>Practical guides</h2>
     <p>These pages are longer: getting a girl, making friends, manners, and how to study. I built each one from the library.</p>
@@ -933,12 +943,15 @@ def build_guide_page(g, guides):
         f'<li><a href="{escape(o["slug"])}.html">{escape(o["title"])}</a></li>'
         for o in guides if o.get("slug") != g.get("slug")
     )
+    cover = cover_for(g.get("slug", ""), "../")
+    cover_img = f'<img class="guide-hero-cover" src="{cover}" alt="">' if cover else ""
     body = f"""
 <section class="hero">
   <p class="eyebrow"><a href="index.html">Guides</a> &middot; {escape(g.get("kicker", ""))}</p>
   <h1>{escape(g.get("title", ""))}</h1>
   <p class="lede">{escape(g.get("subtitle", ""))}</p>
   <p class="lede">{escape(g.get("intro", ""))}</p>
+  {cover_img}
 </section>
 <nav class="toc"><h2>Contents</h2><ol>{''.join(toc_items)}</ol></nav>
 {''.join(sections)}
@@ -947,24 +960,44 @@ def build_guide_page(g, guides):
     return page(f'{g.get("title", "Guide")} - The Concept Library', body, prefix="../")
 
 
-def build_guides_index(guides):
-    cards = "".join(
-        f"""<a class="guide-card" href="{escape(g["slug"])}.html">
+def build_guides_index(guides, at_root=False):
+    prefix = "" if at_root else "../"
+    href = (lambda g: f'guides/{g["slug"]}.html') if at_root else (lambda g: f'{g["slug"]}.html')
+    cards = ""
+    for g in guides:
+        cover = cover_for(g["slug"], prefix)
+        img = f'<img class="cover" src="{cover}" alt="" loading="lazy">' if cover else ""
+        cards += f"""<a class="guide-card" href="{href(g)}">
+  {img}
   <h2>{escape(g.get("title", ""))}</h2>
   <p>{escape(g.get("subtitle", ""))}</p>
   <span class="theme-chip">{len(g.get("sections", []))} chapters</span>
-</a>""" for g in guides
-    )
+</a>"""
+    sections = ""
+    if at_root:
+        tiles = ""
+        for slug, label, url in (
+            ("library", "Library", "library.html"),
+            ("topics", "Topics", "topics.html"),
+            ("videos", "Videos", "catalog.html"),
+            ("guides", "Guides", "index.html"),
+            ("grammar", "Grammar", "grammar.html"),
+        ):
+            cover = cover_for(slug, "")
+            img = f'<img src="{cover}" alt="" loading="lazy">' if cover else ""
+            tiles += f'<a class="section-tile" href="{url}">{img}<span>{escape(label)}</span></a>'
+        sections = f'<div class="section-tiles">{tiles}</div>'
     body = f"""
 <section class="hero">
   <p class="eyebrow">Long-form guides</p>
   <h1>Guides</h1>
   <p class="lede">These pages are longer. I assembled them from the library. Quotes are the channels&rsquo; verbatim wording.
   The connecting text is mine, and I never put it in a channel&rsquo;s mouth.</p>
+  {sections}
 </section>
 <div class="guide-grid">{cards}</div>
 """
-    return page("Guides - The Concept Library", body, prefix="")
+    return page("Guides - The Concept Library", body, prefix=prefix)
 
 
 # ----------------------------------------------------------------- grammar book
@@ -1203,7 +1236,7 @@ def main():
         "concepts": len(concepts),
         "saved": sum(ch["saved"] for ch in channels),
     }
-    (SITE / "index.html").write_text(build_index(channels, concepts, stats))
+    (SITE / "library.html").write_text(build_index(channels, concepts, stats))
     (SITE / "catalog.html").write_text(build_catalog(channels, concepts))
     (SITE / "topics.html").write_text(build_topics(channels, concepts))
     (SITE / "grammar.html").write_text(build_grammar())
@@ -1217,6 +1250,7 @@ def main():
         for g in guides:
             (SITE / "guides" / f'{g["slug"]}.html').write_text(build_guide_page(g, guides))
         (SITE / "guides" / "index.html").write_text(build_guides_index(guides))
+        (SITE / "index.html").write_text(build_guides_index(guides, at_root=True))
     for ch in channels:
         (SITE / "channels" / f"{ch['slug']}.html").write_text(
             build_channel_page(ch, concepts, ch["transcripts"]))
@@ -1428,6 +1462,13 @@ main { max-width: 1120px; margin: 0 auto; padding: 0 24px 72px; }
   font-family: var(--serif); font-style: italic; font-size: 17px; line-height: 1.55;
 }
 .guide-quote footer { display: flex; align-items: center; gap: 8px; margin-top: 10px; font-family: var(--sans); font-style: normal; font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); }
+.guide-card .cover { display: block; width: calc(100% + 48px); margin: -22px -24px 16px; aspect-ratio: 16 / 9; object-fit: cover; border-bottom: 1px solid var(--line); filter: saturate(0.85); }
+.guide-hero-cover { margin: 26px 0 0; max-width: 560px; width: 100%; border: 1px solid var(--line); box-shadow: 4px 4px 0 var(--faint); filter: saturate(0.85); }
+.section-tiles { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 14px; margin-top: 28px; }
+.section-tile { display: block; text-decoration: none; background: var(--card); border: 1px solid var(--line); border-radius: 3px; overflow: hidden; box-shadow: 3px 3px 0 var(--faint); }
+.section-tile:hover { border-color: var(--ink); }
+.section-tile img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-bottom: 1px solid var(--line); filter: saturate(0.85); }
+.section-tile span { display: block; padding: 10px 14px; font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted); }
 
 /* front page entry cards + topics index */
 .entry-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 16px; padding: 28px 0 8px; }

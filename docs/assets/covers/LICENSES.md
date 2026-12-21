@@ -1,0 +1,11 @@
+# Cover image licenses (Wikimedia Commons)
+
+- `getting-a-girl.jpg` - File:Young couple sitting apart on park bench.jpg - CC BY 2.0 - by Elizabeth Ashley Jerman - https://commons.wikimedia.org/wiki/File:Young_couple_sitting_apart_on_park_bench.jpg
+- `getting-friends.png` - File:Guillermo Rebollo (1922-1986) in the Valley Morning Star of Harlingen, Texas on April 22, 1961.png - Public domain - by AnonymousUnknown author - https://commons.wikimedia.org/wiki/File:Guillermo_Rebollo_(1922-1986)_in_the_Valley_Morning_Star_of_Harlingen,_Texas_on_April_22,_1961.png
+- `manners.jpg` - File:Frances (Appleton) Longfellow to Emmeline (Austin) Wadsworth, 7 February 1840 (320ff96e-fc60-42e6-992f-187c6970974e).jpg - Public domain - by Fanny (Appleton) Longfellow (1817-1861) - https://commons.wikimedia.org/wiki/File:Frances_(Appleton)_Longfellow_to_Emmeline_(Austin)_Wadsworth,_7_February_1840_(320ff96e-fc60-42e6-992f-187c6970974e).jpg
+- `study-perfectly.jpg` - File:Students study in the Montana State College library, 1905.jpg - CC BY-SA 3.0 - by Unknown authorUnknown author - https://commons.wikimedia.org/wiki/File:Students_study_in_the_Montana_State_College_library,_1905.jpg
+- `topics.jpg` - File:Orlando-Ferguson-flat-earth-map edit.jpg - Public domain - by Orlando Ferguson - https://commons.wikimedia.org/wiki/File:Orlando-Ferguson-flat-earth-map_edit.jpg
+- `videos.jpg` - File:Nikon D200 front (aka).jpg - CC BY-SA 2.5 - by André Karwath aka Aka - https://commons.wikimedia.org/wiki/File:Nikon_D200_front_(aka).jpg
+- `guides.jpg` - File:Open Book Tahquitz.JPG - Public domain - by OMCV - https://commons.wikimedia.org/wiki/File:Open_Book_Tahquitz.JPG
+- `grammar.jpg` - File:Day 185 - West Midlands Police - Letter (9207104075).jpg - CC BY-SA 2.0 - by West Midlands Police from West Midlands, United Kingdom - https://commons.wikimedia.org/wiki/File:Day_185_-_West_Midlands_Police_-_Letter_(9207104075).jpg
+- `library.jpg` - File:Bookshelf Prunksaal OeNB Vienna AT matl00786ch.jpg - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Bookshelf_Prunksaal_OeNB_Vienna_AT_matl00786ch.jpg
