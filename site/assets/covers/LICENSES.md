@@ -13,3 +13,6 @@
 - `talking-casually.jpg` - File:Wikimania 2009 - Attendees talking (1).jpg - CC BY 3.0 - https://commons.wikimedia.org/wiki/File:Wikimania_2009_-_Attendees_talking_(1).jpg
 - `reading-people.jpg` - File:Palaestra conversation MAR Palermo NI2052.jpg - CC BY 2.5 - https://commons.wikimedia.org/wiki/File:Palaestra_conversation_MAR_Palermo_NI2052.jpg
 - `attracting-girls.jpg` - File:Lesbian Couple love in bed 01.jpg - CC BY 2.0 - https://commons.wikimedia.org/wiki/File:Lesbian_Couple_love_in_bed_01.jpg
+- `attracting-girls.jpg` - File:SOUTH SIDE AREA, SHOWS A YOUNG COUPLE WALKING IN A WELL-MAINTAINED, ETHNIC NEIGHBORHOOD. THE URBAN RENEWAL... - NARA - 557285.jpg - Public domain - https://commons.wikimedia.org/wiki/File:SOUTH_SIDE_AREA,_SHOWS_A_YOUNG_COUPLE_WALKING_IN_A_WELL-MAINTAINED,_ETHNIC_NEIGHBORHOOD._THE_URBAN_RENEWAL..._-_NARA_-_557285.jpg
+- `appearing-handsome.jpg` - File:Africanus.jpg - Public domain - https://commons.wikimedia.org/wiki/File:Africanus.jpg
+- `guides.jpg` - File:Book of Hours (Use of Metz) Fol. 27r, Decorated Initials.tif - Public domain - https://commons.wikimedia.org/wiki/File:Book_of_Hours_(Use_of_Metz)_Fol._27r,_Decorated_Initials.tif
