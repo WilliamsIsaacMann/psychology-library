@@ -1,0 +1,15 @@
+[
+  {
+    "channel": "Doc Snipes",
+    "videoId": "-LINmQQ7j9w",
+    "theme": "communication",
+    "title": "Relationship saboteurs are protecting themselves",
+    "quote": "most saboteurs are protecting themselves from their basic fears",
+    "more": [
+      "People don't just get into a relationship and go hey I really want to screw this up",
+      "We don't choose behaviors unless the behavior we're choosing, the benefits of that, outweigh the other benefits"
+    ],
+    "tags": ["relationships", "fear", "counseling"],
+    "diagram": {"kind": "cycle", "labels": ["Basic fear", "Protective behavior", "Relationship sabotage"], "caption": "The loop the channel describes"}
+  }
+]

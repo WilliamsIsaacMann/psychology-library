@@ -1,0 +1,14 @@
+[
+  {
+    "channel": "Phoenix Trauma Center & Dr Scott Giacomucci",
+    "videoId": "KabR6O-DBCM",
+    "title": "Transference and countertransference",
+    "quote": "transference is when we transfer thoughts, feelings, emotions, relationships, expectations from a past relationship onto a present relationship.",
+    "more": [
+      "It's not something that we do consciously or intentionally. It's something that our mind does automatically.",
+      "It's a distortion of the relationship. It results in an individual responding in a here and now relationship based on what happened in a different relationship in the past."
+    ],
+    "tags": ["psychotherapy", "transference", "relationships"],
+    "diagram": {"kind": "flow", "labels": ["Past relationship", "Transfer", "Present relationship"], "caption": "The channel's definition"}
+  }
+]

@@ -1,0 +1,28 @@
+[
+  {
+    "channel": "The Hungry Psychologist",
+    "videoId": "bYTwScVGSUE",
+    "theme": "strength",
+    "title": "Strength is how much you can love",
+    "quote": "I've learned that strength has nothing to do with how much you can lift - and as cheesy as it might sound - everything to do with how much you can love.",
+    "more": [
+      "People who can express kindness, vulnerability and empathy actually handle stress better, recover faster, and build stronger relationships.",
+      "The strongest among us aren't the ones who never cry - they're the ones who cry and still move forward."
+    ],
+    "tags": ["strength", "masculinity", "compassion"],
+    "diagram": {"kind": "triangle", "labels": ["Discipline", "Integrity", "Heart"], "caption": "What the channel says strength is really made of"}
+  },
+  {
+    "channel": "Apex Psychology",
+    "videoId": "3rJavRglfsE",
+    "theme": "strength",
+    "title": "Rest is a skill",
+    "quote": "the activity itself doesn't decide whether you recover. What decides it is what's going on psychologically inside your brain while you're doing that activity.",
+    "more": [
+      "The best performers aren't the ones grinding non-stop. They're the ones who rest the most on purpose.",
+      "Two people can have the exact same weekend, same number of free hours, neither one touches work. But one comes back full of energy while the other one drags through the day like a zombie."
+    ],
+    "tags": ["rest", "recovery", "performance"],
+    "diagram": {"kind": "flow", "labels": ["Activity", "Psychological experience", "Recovery"], "caption": "Where recovery actually comes from"}
+  }
+]

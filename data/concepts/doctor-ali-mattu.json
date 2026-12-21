@@ -1,0 +1,14 @@
+[
+  {
+    "channel": "Doctor Ali Mattu",
+    "videoId": "0DUQax-Mfyw",
+    "title": "Variable ratio reinforcement in the inbox",
+    "quote": "It's this thing called variable ratio reinforcement. It's the same principle that casinos and gambling work under.",
+    "more": [
+      "If every now and then you get a reward, but you don't know when you're going to get a reward... Those tend to be some of the most habit-forming, addictive ways of getting reinforced.",
+      "So often throughout the day, I'm like refreshing my email inbox... But then, I'm not like actually processing my email."
+    ],
+    "tags": ["avoidance", "reinforcement", "habits"],
+    "diagram": {"kind": "cycle", "labels": ["Check inbox", "Occasional reward", "Check more"], "caption": "The casino loop in an inbox"}
+  }
+]

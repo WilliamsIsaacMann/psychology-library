@@ -1,0 +1,15 @@
+[
+  {
+    "channel": "HealthyGamerGG",
+    "videoId": "GvEfH2UAo44",
+    "theme": "strength",
+    "title": "Willpower is not the problem",
+    "quote": "We think that they're like very weak from a willpower perspective. It's actually the opposite. They're incredibly strong because the amount of stuff that they have to overcome in order to do something is astronomical.",
+    "more": [
+      "And this could absolutely result in a sense of physical pain because your mind, this is what's really interesting, your willpower is so strong that you are overriding all of your other negative emotions that are telling you to stop.",
+      "It is your body's evolutionary job to anticipate what is going to come and to try to react to protect you."
+    ],
+    "tags": ["ADHD", "willpower", "pain"],
+    "diagram": {"kind": "flow", "labels": ["Forced task", "Brain resists harder", "Physical pain"], "caption": "How the channel describes the ADHD loop"}
+  }
+]

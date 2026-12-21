@@ -1,0 +1,20 @@
+[
+  {
+    "channel": "5-Minute Psych",
+    "videoId": "Etj_nQ1uCIo",
+    "sections": [
+      {"heading": "Proximity", "paras": ["From a practical perspective, we can mention physical proximity as a factor because people who are close to us, our neighbors, students who sit near us in class, or the barista at the coffee shop, these are the best predictors of whom we'll meet."]},
+      {"heading": "Similarity", "paras": ["And when it comes to romance, opposites do not attract. We much prefer partners who have similar attitudes, beliefs, and values as us."]},
+      {"heading": "Looks", "paras": ["But even though we're attracted to beautiful people, we tend to end up with a partner that matches our own level of attraction."]}
+    ],
+    "theme": "attractiveness",
+    "title": "Proximity and the mere exposure effect",
+    "quote": "when we see them repeatedly, our liking for them will increase, according to the mere exposure effect.",
+    "more": [
+      "Another important factor that determines attraction is similarity. And when it comes to romance, opposites do not attract.",
+      "We're attracted to faces that are symmetrical."
+    ],
+    "tags": ["attraction", "social psychology"],
+    "diagram": {"kind": "cycle", "labels": ["Proximity", "Repeated exposure", "Liking"], "caption": "The loop the channel describes"}
+  }
+]

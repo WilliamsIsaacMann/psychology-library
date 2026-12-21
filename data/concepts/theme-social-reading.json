@@ -1,0 +1,33 @@
+[
+  {
+    "channel": "Lisa Feldman Barrett",
+    "videoId": "Y4L1otBX3fI",
+    "sections": [
+      {"heading": "The question", "paras": ["How good do you think you are at detecting emotion?"]},
+      {"heading": "Why it's hard", "paras": ["One challenge comes from the fact that the same exact face can be used in different emotions", "Another challenge is that the same emotion can have many faces"]},
+      {"heading": "The conclusion", "paras": ["The emotions we think we detect in others are just our brains guessing automatically and naturally"]}
+    ],
+    "theme": "social-reading",
+    "title": "No one detects emotions in anyone else",
+    "quote": "The truth is that no one detects emotion in anyone else. Not you, not me, not judges or juries, not AI algorithms, not polygraph machines.",
+    "more": [
+      "The same exact face can be used in different emotions... same face, different emotions",
+      "The emotions we think we detect in others are just our brains guessing automatically and naturally"
+    ],
+    "tags": ["emotion perception", "guessing", "brain"],
+    "diagram": {"kind": "flow", "labels": ["Face, body, situation", "Brain's guess", "Matched or missed"], "caption": "How emotion perception works, per the channel"}
+  },
+  {
+    "channel": "5-Minute Psych",
+    "videoId": "dOpLfwiAbWw",
+    "theme": "social-reading",
+    "title": "Theories of emotion",
+    "quote": "our emotional experience depends on both our physiological arousal and our cognitive appraisal of that arousal.",
+    "more": [
+      "Intuitively, you'd think that emotions are responses to eliciting stimuli, and the emotions then trigger the physiological arousal.",
+      "Not one theory of emotion explains it like this"
+    ],
+    "tags": ["emotion", "arousal", "appraisal"],
+    "diagram": {"kind": "flow", "labels": ["Stimulus (bear)", "Arousal", "Appraisal", "Emotion"], "caption": "The two-factor theory, in four steps"}
+  }
+]

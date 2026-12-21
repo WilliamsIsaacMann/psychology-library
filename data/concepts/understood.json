@@ -1,0 +1,14 @@
+[
+  {
+    "channel": "Understood",
+    "videoId": "qOBn1YXpD3c",
+    "title": "The ADHD 'aha' moment",
+    "quote": "I just thought, this is just what I'm like. This is who I am. The core of my being is failure.",
+    "more": [
+      "She said, you're upset? And I said, I'm relieved. My life was one thing and then it was something completely different.",
+      "It's the show where people share the moment when it finally clicked that they have ADHD."
+    ],
+    "tags": ["ADHD", "diagnosis", "narrative"],
+    "diagram": {"kind": "flow", "labels": ["Years of try harder", "Diagnosis", "Relief"], "caption": "The arc of the aha moment"}
+  }
+]

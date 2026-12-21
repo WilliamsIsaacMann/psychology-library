@@ -1,0 +1,20 @@
+[
+  {
+    "channel": "Dr Thomas Smithyman",
+    "videoId": "HBSnQSVdTic",
+    "sections": [
+      {"heading": "What confidence looks like from outside", "paras": ["So he was and still is the most confident person I've ever met. Things like that just do not seem to rattle him."]},
+      {"heading": "The research clue", "paras": ["People who handle setbacks tend to think about them differently. They're less likely to assume it means there's something wrong with them or that it's going to keep happening. Basically, they don't personalize or generalize it."]},
+      {"heading": "Self-fidelity", "paras": ["When we own who we are and we put it out there, we tend to focus on the vulnerability of what we're revealing to like the loud singing. But what other people might see is the courage and the authenticity behind that expression, you know, what she shows as confidence."]}
+    ],
+    "theme": "confidence",
+    "title": "Self-fidelity: owning who you are",
+    "quote": "What I mean by self-fidelity is faithfulness with the self. So knowing who I am and owning it no matter how people respond.",
+    "more": [
+      "Those who please broadly don't please deeply.",
+      "People who handle setbacks tend to think about them differently. They're less likely to assume it means there's something wrong with them or that it's going to keep happening. Basically, they don't personalize or generalize it."
+    ],
+    "tags": ["confidence", "authenticity", "resilience"],
+    "diagram": {"kind": "cycle", "labels": ["Own who you are", "Risk disapproval", "Deeper connection"], "caption": "The loop the channel describes"}
+  }
+]

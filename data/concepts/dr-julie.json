@@ -1,0 +1,14 @@
+[
+  {
+    "channel": "Dr Julie",
+    "videoId": "hbITGBznBh8",
+    "title": "Panic: the misinterpretation loop",
+    "quote": "the key factor that seems to turn that anxiety into panic is the misinterpretation of those symptoms as dangerous.",
+    "more": [
+      "So a moment of anxiety can result in a full-blown panic attack and the new fear of dying has no real relation to the original trigger that sparked the anxiety.",
+      "when you get that instant relief, here's what your brain learns. Wow, something about that situation is not safe, and I survived because I escaped."
+    ],
+    "tags": ["panic attacks", "anxiety", "CBT"],
+    "diagram": {"kind": "cycle", "labels": ["Anxiety symptoms", "Misread as danger", "More threat response", "Panic"], "caption": "The loop the channel describes"}
+  }
+]

@@ -1,0 +1,20 @@
+[
+  {
+    "channel": "Dr Thomas Smithyman",
+    "videoId": "MR_X75FOY0w",
+    "sections": [
+      {"heading": "Looks are one piece", "paras": ["A lot of times people talk about attractiveness as though it is the same thing as how we look. And yes, looks matter in attraction, but they are just one piece of the pie."]},
+      {"heading": "Warmth is safety", "paras": ["So, the reason that kindness is literally attractive is because it makes us feel safe to be vulnerable with somebody."]},
+      {"heading": "Self-disclosure", "paras": ["The more that we reveal of who we are, the more potential connection points we give people."]}
+    ],
+    "theme": "attractiveness",
+    "title": "Attraction is a process, not a look",
+    "quote": "really attraction is the continuously updating process of moving closer to somebody else physically, emotionally, and in conversation. The more connected we become to somebody, the more attractive we think they are.",
+    "more": [
+      "Kindness is literally attractive because it makes us feel safe to be vulnerable with somebody",
+      "If we are being warm in a way that is giving up ourselves, where we are losing our own boundaries or we're giving too much, then that can be problematic."
+    ],
+    "tags": ["attraction", "warmth", "self-disclosure"],
+    "diagram": {"kind": "flow", "labels": ["Warmth", "Safety", "Self-disclosure", "Attraction"], "caption": "The sequence the channel describes"}
+  }
+]

@@ -1,0 +1,14 @@
+[
+  {
+    "channel": "Lisa Feldman Barrett",
+    "videoId": "9yEPHUKyBOM",
+    "title": "The theory of constructed emotion",
+    "quote": "The emotional information is not in the signal itself.",
+    "more": [
+      "Affect is your brain's best guess about the state of your body budget.",
+      "Interoception is the origin of feeling."
+    ],
+    "tags": ["emotion", "constructed emotion", "interoception"],
+    "diagram": {"kind": "layers", "labels": ["Body budget (interoception)", "Affect (valence + arousal)", "Emotion concepts (learned)"], "caption": "The summary of constructed emotion theory laid out in the video (quotes from How Emotions Are Made)"}
+  }
+]

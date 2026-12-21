@@ -1,0 +1,14 @@
+[
+  {
+    "channel": "The Cognitive Psychologist",
+    "videoId": "-QGUXuwSzFs",
+    "title": "The replication crisis",
+    "quote": "The replication crisis is basically the finding when we start to look at a bunch of research across a variety of scientific fields. The finding that a lot of the time that research doesn't hold up when we go back and check it a second time or a third time",
+    "more": [
+      "Replication is just defined as repeating a study.",
+      "This is what makes science so powerful compared to other ways of knowing in the world is this is something that theoretically anyone should be able to go and check your work and find the same thing."
+    ],
+    "tags": ["replication", "methodology", "science"],
+    "diagram": {"kind": "cycle", "labels": ["Single study", "Replication", "Trust"], "caption": "How the channel says science earns trust"}
+  }
+]

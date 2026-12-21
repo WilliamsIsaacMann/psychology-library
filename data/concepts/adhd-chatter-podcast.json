@@ -1,0 +1,14 @@
+[
+  {
+    "channel": "ADHD Chatter Podcast",
+    "videoId": "vGPIbqwmbOM",
+    "title": "The ADHD-autism tug of war",
+    "quote": "ADHD and autism are tremendously similar in so many ways but there are these two, in some cases, very opposing forces going on in your head.",
+    "more": [
+      "I am always desperately keen to go to new places... But then on the flip side I also want a steady routine, total familiarity and predictability at all times.",
+      "So how do those two things come together? Well, I mean they don't. They're like opposite ends of magnets or a tug of war."
+    ],
+    "tags": ["ADHD", "autism", "dual diagnosis"],
+    "diagram": {"kind": "spectrum", "labels": ["novelty (ADHD)", "routine (autism)", "tug of war"], "caption": "The opposing pulls the channel describes"}
+  }
+]

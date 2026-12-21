@@ -1,0 +1,14 @@
+[
+  {
+    "channel": "Practical Psychology",
+    "videoId": "mQKhAue2Js0",
+    "title": "What a double-blind study is for",
+    "quote": "a double blind study is an experiment where both researchers and the participants are blind to the crucial aspects of the study such as the hypothesis the expectations or the allocations of subjects to different groups",
+    "more": [
+      "the main purpose of a double blind study is to minimize the effects of the experimenter bias",
+      "these types of studies are the very foundation of modern evidence-based medicine. they're often referred to as the gold standard for testing medications"
+    ],
+    "tags": ["research methods", "bias", "placebo"],
+    "diagram": {"kind": "triangle", "labels": ["Researchers", "Participants", "Third party"], "caption": "Who is blind to what"}
+  }
+]

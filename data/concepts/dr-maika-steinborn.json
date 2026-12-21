@@ -1,0 +1,14 @@
+[
+  {
+    "channel": "Dr. Maika Steinborn",
+    "videoId": "1fkR0GIH2Uk",
+    "title": "Avoidants don't trust their own feelings",
+    "quote": "One of the most detrimental avoidant attachment beliefs is believing that you can't trust your own feelings.",
+    "more": [
+      "If deep down you don't believe that you can trust your feelings, you'll be afraid that they will lead you astray.",
+      "Your emotions are important because they give you direct feedback. They're like a signal or a compass on whether or not your needs are being met."
+    ],
+    "tags": ["attachment", "avoidant", "emotions"],
+    "diagram": {"kind": "cycle", "labels": ["Distrust feelings", "Analyze instead of feel", "Commitment doubts"], "caption": "The avoidant loop the channel describes"}
+  }
+]

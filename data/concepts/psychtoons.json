@@ -1,0 +1,21 @@
+[
+  {
+    "channel": "PsychToons",
+    "videoId": "ywGZGVcV32I",
+    "sections": [
+      {"heading": "Why shortcuts exist", "paras": ["Your mind has pins like that, shortcuts that save you from thinking through every single decision from scratch.", "These shortcuts are not flaws. Without them, you could not get through a single afternoon."]},
+      {"heading": "The lock-pick model", "paras": ["Think about how a lock pick works. It does not smash the lock. It does not use force at all. A lock is built to open, so it has small pins inside that move when they are pushed in the right order. A lock pick simply pushes those same pins. The lock opens exactly the way it was designed to open. It just opens for the wrong hand."]},
+      {"heading": "Proximity", "paras": ["The closer the person stands to you, the less the trick looks like a trick."]}
+    ],
+    "theme": "power",
+    "title": "Dark psychology works on good instincts",
+    "quote": "Dark psychology tricks work best on good people, not on the gullible, not on the lonely, not on people who never finished school, on good people.",
+    "more": [
+      "Your mind has pins like that, shortcuts that save you from thinking through every single decision from scratch.",
+      "These shortcuts are not flaws. Without them, you could not get through a single afternoon.",
+      "The closer the person stands to you, the less the trick looks like a trick."
+    ],
+    "tags": ["manipulation", "social psychology", "persuasion"],
+    "diagram": {"kind": "flow", "labels": ["Good instinct", "Exploited shortcut", "Manipulation"], "caption": "The mechanism the channel describes"}
+  }
+]

@@ -1,0 +1,15 @@
+[
+  {
+    "channel": "Pursuit of Wonder",
+    "videoId": "sK79oJtZAFs",
+    "title": "The brain as the efficient machine",
+    "quote": "The human brain stores an estimated equivalent of 2.5 million gigabytes of information and yet operates on only about 12 to 20 W of power.",
+    "more": [
+      "By comparison, storing the equivalent of digital data on conventional 10 TB hard drives would require approximately 250 hard drives and consume thousands of watts of power.",
+      "Put simply, the human brain is extremely powerful and extremely efficient.",
+      "For better or for worse, what is known as bio computing is now here."
+    ],
+    "tags": ["biocomputing", "energy", "brain efficiency"],
+    "diagram": {"kind": "flow", "labels": ["Rising compute", "Rising energy cost", "Borrow biology"], "caption": "The argument arc of the video, in three steps"}
+  }
+]

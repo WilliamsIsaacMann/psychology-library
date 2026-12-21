@@ -1,0 +1,15 @@
+[
+  {
+    "channel": "Dr Judith Johnson",
+    "videoId": "_wRJydtq-ls",
+    "theme": "confidence",
+    "title": "Feel the fear and do it anyway",
+    "quote": "if you want to be a successful clinical academic, you need to feel the fear and do it anyway.",
+    "more": [
+      "To some extent feeling like an imposter I think is something that we all have to live with. And I think feeling like an imposter is something that comes up when you're stretching yourself.",
+      "If you don't feel like that sometimes, if you always feel comfortable, it suggests you're not doing the new things, the challenging things that are going to bring you on."
+    ],
+    "tags": ["clinical academia", "imposter syndrome", "career"],
+    "diagram": {"kind": "cycle", "labels": ["Stretch task", "Imposter feeling", "Do it anyway"], "caption": "The loop the hosts describe"}
+  }
+]

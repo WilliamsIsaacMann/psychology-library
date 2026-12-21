@@ -1,0 +1,14 @@
+[
+  {
+    "channel": "The Netflix Psychologist",
+    "videoId": "GSgyVDSfEoA",
+    "title": "Grief through Stranger Things",
+    "quote": "What better show on Netflix to use to talk about the concept of grief than Stranger Things.",
+    "more": [
+      "My name is Sabrina and I'm a clinical psychologist. And on this channel, I talk about psychology as we see it in various Netflix TV series and films.",
+      "If that doesn't interest you, if you are just here for a true recap, feel free to skip those portions on the chapters below."
+    ],
+    "tags": ["grief", "media psychology"],
+    "diagram": {"kind": "flow", "labels": ["Netflix series", "Season recap", "Grief discussion"], "caption": "The format of the video"}
+  }
+]

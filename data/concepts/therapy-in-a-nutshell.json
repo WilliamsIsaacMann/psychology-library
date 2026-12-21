@@ -1,0 +1,14 @@
+[
+  {
+    "channel": "Therapy in a Nutshell",
+    "videoId": "MD84ct2_2Uo",
+    "title": "Rejection sensitive dysphoria",
+    "quote": "Rejection sensitive dysphoria is a syndrome that was named by Dr. William Dodson after seeing this pattern in his patients with ADHD.",
+    "more": [
+      "And it's a physical experience. So there's like this experience where the elevator drops.",
+      "With RSD, it takes it to a whole another level. And what happens is that there's a great fear of rejection."
+    ],
+    "tags": ["ADHD", "rejection sensitivity", "emotional regulation"],
+    "diagram": {"kind": "layers", "labels": ["Social anxiety", "Rejection sensitive dysphoria", "Perfectionism", "Impostor syndrome"], "caption": "The family the channel places RSD in"}
+  }
+]

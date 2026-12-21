@@ -1,0 +1,14 @@
+[
+  {
+    "channel": "Psychology Simplified",
+    "videoId": "TBDyntAqSsQ",
+    "title": "Habits are set off by context, not intention",
+    "quote": "one of their central findings is that habits are set off by context, not by intention. A behavior repeated in the same setting after the same signal gets linked to that signal.",
+    "more": [
+      "Eventually the signal alone starts the behavior, and the original reason can disappear completely without the habit noticing.",
+      "That's the cookout. Dusk is the cue. Heading home is the behavior."
+    ],
+    "tags": ["habits", "childhood", "context"],
+    "diagram": {"kind": "cycle", "labels": ["Signal", "Repeated behavior", "Habit"], "caption": "How the cue outlives its reason"}
+  }
+]

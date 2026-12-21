@@ -1,0 +1,15 @@
+[
+  {
+    "channel": "Kati Morton",
+    "videoId": "mn19VNoav-M",
+    "title": "Depersonalization vs. derealization",
+    "quote": "With depersonalization, we feel disconnected from ourselves. With derealization, we feel disconnected from our environment or the world around us.",
+    "more": [
+      "You can experience one without the other, although they usually occur together.",
+      "Dissociation involves like a disruption in that connection.",
+      "One way of understanding dissociation is that it can create some psychological distance between us and an experience that's distressing or overwhelming."
+    ],
+    "tags": ["dissociation", "DPDR", "anxiety"],
+    "diagram": {"kind": "triangle", "labels": ["Self", "World", "Dissociation"], "caption": "The two directions of dissociation"}
+  }
+]

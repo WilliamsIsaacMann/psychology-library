@@ -1,0 +1,14 @@
+[
+  {
+    "channel": "Dr. Tracey Marks",
+    "videoId": "jXqzu6h3Vzs",
+    "title": "The cognitive load of a daily medication routine",
+    "quote": "In brain terms, that's part of your cognitive load, the total amount of mental effort your brain is using to juggle tasks at any given moment.",
+    "more": [
+      "You have to remember the time, find the bottle, decide whether to take it now or later, or actually take it, and then confirm to yourself that you did, and you repeat that sequence every single day.",
+      "Difficulty staying on treatment isn't a reflection of someone's character or motivation. Sometimes the treatment routine itself creates obstacles."
+    ],
+    "tags": ["medication", "adherence", "cognitive load"],
+    "diagram": {"kind": "flow", "labels": ["Remember", "Find bottle", "Take it", "Confirm you took it"], "caption": "The daily sequence the channel unpacks"}
+  }
+]

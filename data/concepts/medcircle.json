@@ -1,0 +1,14 @@
+[
+  {
+    "channel": "MedCircle",
+    "videoId": "nSE7RV-xyCs",
+    "title": "Borderline personality disorder: instability at the core",
+    "quote": "Borderline personality disorder is a disorder of instability and impulsivity, if you want to look at it that way. By instability, we mean instability in their relationships, instability in their moods, instability in their behavior, and instability in their sense of self.",
+    "more": [
+      "Finally, there's also a tremendous fear of abandonment that always cuts through this disorder.",
+      "For a person with borderline personality, that's constantly shifting sand."
+    ],
+    "tags": ["BPD", "personality disorders", "Dr. Ramani"],
+    "diagram": {"kind": "cycle", "labels": ["Relationships", "Moods", "Behavior", "Sense of self"], "caption": "The four instabilities Dr. Ramani describes"}
+  }
+]

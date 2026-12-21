@@ -1,0 +1,28 @@
+[
+  {
+    "channel": "5-Minute Psych",
+    "videoId": "1KxoakGUuTk",
+    "theme": "smart",
+    "title": "What intelligence actually is",
+    "quote": "even today we still don't agree about what constitutes this thing we call intelligence.",
+    "more": [
+      "Crystallized intelligence depends on your ability to use previously learned knowledge and strategies, whereas fluid intelligence is your ability to reason, manage information, and problem solve in novel situations.",
+      "Crystallized intelligence increases with age, but fluid intelligence tends to decrease after early adulthood"
+    ],
+    "tags": ["intelligence", "IQ", "measurement"],
+    "diagram": {"kind": "spectrum", "labels": ["crystallized (grows with age)", "fluid (peaks early)"], "caption": "The two intelligences Cattell and Horn split off from G"}
+  },
+  {
+    "channel": "Apex Psychology",
+    "videoId": "8hZfKRYcu_M",
+    "theme": "smart",
+    "title": "Pattern intelligence",
+    "quote": "what if those hunches come from an ability to recognize patterns that you've never really noticed? We'll call that ability pattern intelligence.",
+    "more": [
+      "Psychologists call this implicit learning. The brain keeps track of what tends to happen together even when we aren't trying to pay attention.",
+      "Neuroscientist Antonio Damasio calls signals like these somatic markers, body signals that show up and steer our judgment often before we can name what we're feeling."
+    ],
+    "tags": ["pattern recognition", "intuition", "implicit learning"],
+    "diagram": {"kind": "flow", "labels": ["Repetition", "Implicit learning", "Hunch"], "caption": "Where the hunch comes from"}
+  }
+]

@@ -1,0 +1,20 @@
+[
+  {
+    "channel": "Thynksee",
+    "videoId": "rgflGXTQxQ0",
+    "sections": [
+      {"heading": "Freud's claim", "paras": ["Sigmund Freud spent his life listening to people who said one thing and felt another.", "Freud got plenty wrong. And research doesn't back every reading he made. But his core idea holds up. A hidden feeling doesn't stay hidden. It finds a side door."]},
+      {"heading": "The slip", "paras": ["Freud's point was simple. A slip is two feelings fighting for the same sentence. The polite one usually wins. When it loses, you hear the other one."]},
+      {"heading": "Watch the pattern", "paras": ["One slip is noise. Mouths trip all the time. But if a second sign shows up with the same person, you've got a thread."]}
+    ],
+    "theme": "social-reading",
+    "title": "Freud's slips: the truth finds a side door",
+    "quote": "A hidden feeling doesn't stay hidden. It finds a side door.",
+    "more": [
+      "No mortal can keep a secret. If his lips are silent, he chatters with his fingertips.",
+      "A slip is two feelings fighting for the same sentence. The polite one usually wins. When it loses, you hear the other one."
+    ],
+    "tags": ["Freud", "slips", "body language"],
+    "diagram": {"kind": "flow", "labels": ["Hidden feeling", "Side door", "Slip"], "caption": "The channel's model of parapraxes"}
+  }
+]

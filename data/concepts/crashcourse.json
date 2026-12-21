@@ -1,0 +1,14 @@
+[
+  {
+    "channel": "CrashCourse",
+    "videoId": "XoTx7Rt4dig",
+    "title": "The Robbers Cave experiment",
+    "quote": "He hypothesized that conflict happens when you combine negative prejudices with competition over resources, and the boys at Robber's Cave were well on their way to proving him right.",
+    "more": [
+      "While isolation and competition made enemies of the strangers, shared goals and cooperation turned enemies into friends.",
+      "In psychology, aggression is defined as behavior intended to hurt or destroy someone, something, or even yourself."
+    ],
+    "tags": ["social psychology", "conflict", "cooperation"],
+    "diagram": {"kind": "flow", "labels": ["Competition", "Conflict", "Shared goals", "Cooperation"], "caption": "The arc of the experiment"}
+  }
+]

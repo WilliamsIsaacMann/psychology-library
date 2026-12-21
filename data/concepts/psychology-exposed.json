@@ -1,0 +1,14 @@
+[
+  {
+    "channel": "Psychology Exposed",
+    "videoId": "CmUfLiDWe1A",
+    "title": "Schemas in children's play",
+    "quote": "In this study, the word schema does not mean a mental framework from cognitive psychology. Instead, it means a repeated pattern of action in play.",
+    "more": [
+      "Hewitt's main idea was that these repeated actions are not random. They may reveal what children are thinking about before they can fully explain it in words.",
+      "When adults matched language to the child's schematic interest, vocabulary development appeared more meaningful and effective."
+    ],
+    "tags": ["child development", "language", "schemas"],
+    "diagram": {"kind": "flow", "labels": ["Repeated play", "Schema", "Words matched by adults"], "caption": "The channel's summary of the study's main loop"}
+  }
+]

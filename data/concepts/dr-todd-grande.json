@@ -1,0 +1,11 @@
+[
+  {
+    "channel": "Dr. Todd Grande",
+    "videoId": "p66h-Raf4g0",
+    "title": "How a case analysis is structured",
+    "quote": "Today, I will analyze the case of Peter Morgan. First, I will look at the background of this case, move to the timeline of the crime, then offer my analysis.",
+    "more": [],
+    "tags": ["case analysis", "forensic psychology"],
+    "diagram": {"kind": "flow", "labels": ["Background", "Timeline", "Analysis"], "caption": "The method the channel follows in each case video"}
+  }
+]

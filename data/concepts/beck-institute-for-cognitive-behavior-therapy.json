@@ -1,0 +1,14 @@
+[
+  {
+    "channel": "Beck Institute for Cognitive Behavior Therapy",
+    "videoId": "q_dKDerbVqI",
+    "title": "How CBT began: believing the data",
+    "quote": "he was very surprised when not only did the research not validate the psychoanalytic concepts but it actually, the results were actually opposite to what he had expected.",
+    "more": [
+      "People often have two streams of thoughts that might be going on simultaneously. One might be the kinds of things that they're trying to think about and maybe express out loud, and the other is an internal communication system that he later called automatic thoughts",
+      "When he was able to help people identify their automatic thoughts and evaluate them to see how accurate they were, how helpful they were... they very quickly started to feel better."
+    ],
+    "tags": ["CBT", "history", "automatic thoughts"],
+    "diagram": {"kind": "flow", "labels": ["Psychoanalysis", "Research test", "Cognitive therapy"], "caption": "The transition the institute describes"}
+  }
+]

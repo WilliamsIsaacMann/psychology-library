@@ -1,0 +1,14 @@
+[
+  {
+    "channel": "YaleCourses",
+    "videoId": "v0mycV8ovGQ",
+    "title": "Expand the pie before you split it",
+    "quote": "let's expand the pie before we fight and and maybe even better, let's expand the pie before we split it.",
+    "more": [
+      "If you don't reveal what it is that you want, then it's hard for the other side to give you what you want because they don't know it.",
+      "I'm not going to propose any trade until I know what he wants, why, in what order."
+    ],
+    "tags": ["negotiation", "psychology of negotiation"],
+    "diagram": {"kind": "cycle", "labels": ["Expand the pie", "Elegant trades", "Split it"], "caption": "The order the channel recommends"}
+  }
+]

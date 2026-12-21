@@ -1,0 +1,14 @@
+[
+  {
+    "channel": "The Hungry Psychologist",
+    "videoId": "53UuJraVttE",
+    "title": "Not every difference is a diagnosis",
+    "quote": "not every difference is a diagnosis",
+    "more": [
+      "We need to distinguish between three critical lenses: neurotype, personality and diagnosis. These are not the same thing.",
+      "If your neurotype is the blueprint and your personality is the interior design... then diagnosis is the code that the building inspector uses to decide when a structure meets certain criteria"
+    ],
+    "tags": ["neurodiversity", "diagnosis", "ADHD"],
+    "diagram": {"kind": "layers", "labels": ["Neurotype (blueprint)", "Personality (interior design)", "Diagnosis (building code)"], "caption": "The architecture metaphor the channel uses"}
+  }
+]

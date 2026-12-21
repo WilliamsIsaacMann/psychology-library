@@ -1,0 +1,14 @@
+[
+  {
+    "channel": "MIT OpenCourseWare",
+    "videoId": "LIRI_8hjgm8",
+    "title": "Social impact theory",
+    "quote": "social impact is a function of strength, immediacy and number",
+    "more": [
+      "If the guy's saying please continue the experiment must go on is Stanley Milgram white jacketed scientist Professor from Yale you got 63 percent of people going through all the way to 450 volts in that experiment but if you made a small change in the experiment and the person running it was just some guy... compliance dropped to 20 percent",
+      "Who gives you the order makes a difference."
+    ],
+    "tags": ["social psychology", "Milgram", "conformity"],
+    "diagram": {"kind": "triangle", "labels": ["Strength", "Immediacy", "Number"], "caption": "The three factors in Latané's theory"}
+  }
+]

@@ -1,0 +1,14 @@
+[
+  {
+    "channel": "Dr Thomas Smithyman",
+    "videoId": "BauKaB8Nd3I",
+    "title": "First impressions are better than you think",
+    "quote": "Research suggests we make a better impression than we think we do. And after even just a few minutes of interacting and engaging, people's impressions of us can shift in a more positive direction.",
+    "more": [
+      "From almost 900 dates, almost 70% of first impressions reported were positive. Only a very small fraction were negative.",
+      "The most common topics were reassuringly ordinary. Travel, work, food, family, music, hobbies. Just the basics of human life"
+    ],
+    "tags": ["dating", "first impressions", "data"],
+    "diagram": {"kind": "flow", "labels": ["First impression", "A few minutes of talk", "More positive impression"], "caption": "What the dataset and research suggest"}
+  }
+]

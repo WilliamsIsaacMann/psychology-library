@@ -1,0 +1,1175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Concept Library</title>
+<meta name="description" content="A local library of psychology concepts. The channels that teach them speak in their own words.">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="masthead">
+  <div class="masthead-inner">
+    <a class="wordmark" href="index.html">The Concept Library</a>
+    <nav>
+      <a href="index.html">Library</a>
+      <a href="topics.html">Topics</a>
+      <a href="catalog.html">Videos</a>
+      <a href="guides/index.html">Guides</a>
+      <a href="grammar.html">Grammar</a>
+    </nav>
+  </div>
+</header>
+<main>
+
+<section class="hero">
+  <p class="eyebrow">Psychology, in the channels' own words</p>
+  <h1>The Concept Library</h1>
+  <p class="lede">I collected notes from <strong>50 psychology channels</strong>. There are 64 concepts so far.
+  Each one is quoted from <strong>865 saved transcripts</strong>, and the channel is named next to it.</p>
+</section>
+
+<div class="entry-cards">
+  <a class="entry-card" href="topics.html">
+    <span class="entry-kicker">Start here</span>
+    <h2>Read by topic</h2>
+    <p>There are 34 subjects, from confidence to trauma. Open one, and it reads like a chapter with a table of contents.</p>
+  </a>
+  <a class="entry-card" href="catalog.html">
+    <span class="entry-kicker">Everything</span>
+    <h2>Browse every video</h2>
+    <p>Here are all 865 saved transcripts, grouped by subject. If I have not read a video yet, the page says so.</p>
+  </a>
+  <a class="entry-card" href="guides/index.html">
+    <span class="entry-kicker">Long reads</span>
+    <h2>Practical guides</h2>
+    <p>These pages are longer: getting a girl, making friends, manners, and how to study. I built each one from the library.</p>
+  </a>
+</div>
+
+<section id="library" class="library">
+  <div class="toolbar">
+    <label class="search">
+      <span class="sr">Search concepts</span>
+      <input id="q" type="search" placeholder="Search concepts, channels, tags&hellip;" autocomplete="off">
+    </label>
+    <label class="chan-filter">
+      <span class="sr">Filter by channel</span>
+      <select id="chan"><option value="">All channels</option><option value="Zoomology">Zoomology</option>
+<option value="Psych2Go">Psych2Go</option>
+<option value="The School of Life">The School of Life</option>
+<option value="Pursuit of Wonder">Pursuit of Wonder</option>
+<option value="Academy of Ideas">Academy of Ideas</option>
+<option value="HealthyGamerGG">HealthyGamerGG</option>
+<option value="Therapy in a Nutshell">Therapy in a Nutshell</option>
+<option value="Dr. Tracey Marks">Dr. Tracey Marks</option>
+<option value="MedCircle">MedCircle</option>
+<option value="Kati Morton">Kati Morton</option>
+<option value="Patrick Teahan">Patrick Teahan</option>
+<option value="DoctorRamani">DoctorRamani</option>
+<option value="Dr Julie">Dr Julie</option>
+<option value="Dr. Scott Eilers">Dr. Scott Eilers</option>
+<option value="Doctor Ali Mattu">Doctor Ali Mattu</option>
+<option value="Forrest Hanson">Forrest Hanson</option>
+<option value="Psychology with Dr. Ana">Psychology with Dr. Ana</option>
+<option value="Dr. G Explains">Dr. G Explains</option>
+<option value="The Netflix Psychologist">The Netflix Psychologist</option>
+<option value="Dr. Todd Grande">Dr. Todd Grande</option>
+<option value="Doc Snipes">Doc Snipes</option>
+<option value="Understood">Understood</option>
+<option value="CrashCourse">CrashCourse</option>
+<option value="Practical Psychology">Practical Psychology</option>
+<option value="Psychology Unlocked">Psychology Unlocked</option>
+<option value="The Cognitive Psychologist">The Cognitive Psychologist</option>
+<option value="Psych Boost">Psych Boost</option>
+<option value="PsychToons">PsychToons</option>
+<option value="Apex Psychology">Apex Psychology</option>
+<option value="5-Minute Psych">5-Minute Psych</option>
+<option value="Psychology Exposed">Psychology Exposed</option>
+<option value="Jung at Night">Jung at Night</option>
+<option value="This Jungian Life">This Jungian Life</option>
+<option value="Dr Thomas Smithyman">Dr Thomas Smithyman</option>
+<option value="Psychology Simplified">Psychology Simplified</option>
+<option value="Thynksee">Thynksee</option>
+<option value="Dr. Maika Steinborn">Dr. Maika Steinborn</option>
+<option value="The Hungry Psychologist">The Hungry Psychologist</option>
+<option value="Dr. Josef">Dr. Josef</option>
+<option value="Jimmy on Relationships">Jimmy on Relationships</option>
+<option value="ADHD Chatter Podcast">ADHD Chatter Podcast</option>
+<option value="Dr Judith Johnson">Dr Judith Johnson</option>
+<option value="Beck Institute for Cognitive Behavior Therapy">Beck Institute for Cognitive Behavior Therapy</option>
+<option value="Phoenix Trauma Center &amp; Dr Scott Giacomucci">Phoenix Trauma Center &amp; Dr Scott Giacomucci</option>
+<option value="Normalize therapy.">Normalize therapy.</option>
+<option value="Inspire and Thrive">Inspire and Thrive</option>
+<option value="Dr Abigail Pamich">Dr Abigail Pamich</option>
+<option value="MIT OpenCourseWare">MIT OpenCourseWare</option>
+<option value="YaleCourses">YaleCourses</option>
+<option value="Lisa Feldman Barrett">Lisa Feldman Barrett</option></select>
+    </label>
+    <label class="chan-filter">
+      <span class="sr">Filter by category</span>
+      <select id="cat"><option value="">All categories</option><option value="intelligence">Intelligence &amp; Thinking</option>
+<option value="learning">Learning &amp; Memory</option>
+<option value="focus">Attention &amp; Focus</option>
+<option value="decisions">Decisions &amp; Judgment</option>
+<option value="biases">Cognitive Biases</option>
+<option value="confidence">Confidence &amp; Self-Esteem</option>
+<option value="discipline">Discipline &amp; Self-Control</option>
+<option value="habits">Habits &amp; Growth</option>
+<option value="motivation">Motivation &amp; Ambition</option>
+<option value="identity">Identity &amp; Self-Understanding</option>
+<option value="resilience">Resilience &amp; Mental Toughness</option>
+<option value="strength">Physical Strength &amp; Performance</option>
+<option value="emotions">Emotional Intelligence</option>
+<option value="regulation">Emotional Regulation</option>
+<option value="reading-people">Reading People &amp; Emotions</option>
+<option value="mental-health">Mental Health &amp; Wellbeing</option>
+<option value="self-awareness">Self-Awareness &amp; Mindfulness</option>
+<option value="communication">Communication Skills</option>
+<option value="charisma">Social Skills &amp; Charisma</option>
+<option value="body-language">Body Language &amp; Nonverbal</option>
+<option value="relationships">Relationships &amp; Dating</option>
+<option value="friendship">Friendship &amp; Connection</option>
+<option value="boundaries">Conflict &amp; Boundaries</option>
+<option value="persuasion">Persuasion &amp; Influence</option>
+<option value="leadership">Leadership &amp; Authority</option>
+<option value="power">Power &amp; Social Dynamics</option>
+<option value="presence">Presence &amp; Impact</option>
+<option value="attractiveness">Attractiveness &amp; Appearance</option>
+<option value="human-nature">Human Nature &amp; Psychology</option>
+<option value="therapy">Therapy &amp; Healing</option>
+<option value="trauma">Trauma &amp; Recovery</option>
+<option value="adhd">ADHD &amp; Neurodiversity</option>
+<option value="narcissism">Narcissism &amp; Toxic Relationships</option>
+<option value="parenting">Parenting &amp; Childhood</option></select>
+    </label>
+    <span id="count" class="count">64 concepts</span>
+  </div>
+  <div class="concept-grid" id="concept-grid">
+<article class="concept-card" data-channel="5-Minute Psych" data-cats="attractiveness"
+  data-hay="proximity and the mere exposure effect when we see them repeatedly, our liking for them will increase, according to the mere exposure effect. 5-minute psych attraction social psychology attractiveness &amp; appearance">
+  <a class="card-link" href="concepts/Etj_nQ1uCIo-1.html">
+    <img class="thumb" src="assets/thumbs/Etj_nQ1uCIo.jpg" alt="Prosocial Relations" loading="lazy">
+    <div class="card-body">
+      <h3>Proximity and the mere exposure effect</h3>
+      <blockquote>&ldquo;when we see them repeatedly, our liking for them will increase, according to the mere exposure effect.&rdquo;</blockquote>
+      <div class="card-meta"><span class="badge" style="--badge:#3d5166">5P</span><span>5-Minute Psych</span><span class="theme-chip">Attractiveness &amp; Appearance</span></div>
+    </div>
+  </a>
+</article>
+<article class="concept-card" data-channel="Academy of Ideas" data-cats=""
+  data-hay="archetypes as forces of history according to carl jung, the primary forces which shape history are not cultural, economic, or political, but psychological. academy of ideas jung archetypes history ">
+  <a class="card-link" href="concepts/-i_Q27WtMMM-1.html">
+    <img class="thumb" src="assets/thumbs/-i_Q27WtMMM.jpg" alt="Is the Terrible Mother Archetype Possessing Modern Man?" loading="lazy">
+    <div class="card-body">
+      <h3>Archetypes as forces of history</h3>
+      <blockquote>&ldquo;According to Carl Jung, the primary forces which shape history are not cultural, economic, or political, but psychological.&rdquo;</blockquote>
+      <div class="card-meta"><span class="badge" style="--badge:#3d5166">AO</span><span>Academy of Ideas</span></div>
+    </div>
+  </a>
+</article>
+<article class="concept-card" data-channel="ADHD Chatter Podcast" data-cats=""
+  data-hay="the adhd-autism tug of war adhd and autism are tremendously similar in so many ways but there are these two, in some cases, very opposing forces going on in your head. adhd chatter podcast adhd autism dual diagnosis ">
+  <a class="card-link" href="concepts/vGPIbqwmbOM-1.html">
+    <img class="thumb" src="assets/thumbs/vGPIbqwmbOM.jpg" alt="Why ADHD and Autism Are So Easily Missed When You Have Both" loading="lazy">
+    <div class="card-body">
+      <h3>The ADHD-autism tug of war</h3>
+      <blockquote>&ldquo;ADHD and autism are tremendously similar in so many ways but there are these two, in some cases, very opposing forces going on in your head.&rdquo;</blockquote>
+      <div class="card-meta"><span class="badge" style="--badge:#7d2e20">AC</span><span>ADHD Chatter Podcast</span></div>
+    </div>
+  </a>
+</article>
+<article class="concept-card" data-channel="Apex Psychology" data-cats=""
+  data-hay="the rat king a rat king is an extremely rare, extremely gross phenomenon where a group of rats, usually black rats, end up with their tails tightly knotted together into one tangled ball. apex psychology folklore phenomena ">
+  <a class="card-link" href="concepts/3W_6Jn7TReQ-1.html">
+    <img class="thumb" src="assets/thumbs/3W_6Jn7TReQ.jpg" alt="Every Real-Life Glitch Explained in 18 Minutes" loading="lazy">
+    <div class="card-body">
+      <h3>The rat king</h3>
+      <blockquote>&ldquo;a rat king is an extremely rare, extremely gross phenomenon where a group of rats, usually black rats, end up with their tails tightly knotted…&rdquo;</blockquote>
+      <div class="card-meta"><span class="badge" style="--badge:#3d5166">AP</span><span>Apex Psychology</span></div>
+    </div>
+  </a>
+</article>
+<article class="concept-card" data-channel="Beck Institute for Cognitive Behavior Therapy" data-cats=""
+  data-hay="how cbt began: believing the data he was very surprised when not only did the research not validate the psychoanalytic concepts but it actually, the results were actually opposite to what he had expected. beck institute for cognitive behavior therapy cbt history automatic thoughts ">
+  <a class="card-link" href="concepts/q_dKDerbVqI-1.html">
+    <img class="thumb" src="assets/thumbs/q_dKDerbVqI.jpg" alt="Virtual Q&amp;A with Dr. Judith Beck" loading="lazy">
+    <div class="card-body">
+      <h3>How CBT began: believing the data</h3>
+      <blockquote>&ldquo;he was very surprised when not only did the research not validate the psychoanalytic concepts but it actually, the results were actually opposite to…&rdquo;</blockquote>
+      <div class="card-meta"><span class="badge" style="--badge:#7d2e20">BI</span><span>Beck Institute for Cognitive Behavior Therapy</span></div>
+    </div>
+  </a>
+</article>
+<article class="concept-card" data-channel="CrashCourse" data-cats=""
+  data-hay="the robbers cave experiment he hypothesized that conflict happens when you combine negative prejudices with competition over resources, and the boys at robber&#x27;s cave were well on their way to proving him right. crashcourse social psychology conflict cooperation ">
+  <a class="card-link" href="concepts/XoTx7Rt4dig-1.html">
+    <img class="thumb" src="assets/thumbs/XoTx7Rt4dig.jpg" alt="Aggression vs. Altruism: Crash Course Psychology #40" loading="lazy">
+    <div class="card-body">
+      <h3>The Robbers Cave experiment</h3>
+      <blockquote>&ldquo;He hypothesized that conflict happens when you combine negative prejudices with competition over resources, and the boys at Robber&#x27;s Cave were well…&rdquo;</blockquote>
+      <div class="card-meta"><span class="badge" style="--badge:#7d2e20">C</span><span>CrashCourse</span></div>
+    </div>
+  </a>
+</article>
+<article class="concept-card" data-channel="Doc Snipes" data-cats="communication"
+  data-hay="relationship saboteurs are protecting themselves most saboteurs are protecting themselves from their basic fears doc snipes relationships fear counseling communication skills">
+  <a class="card-link" href="concepts/-LINmQQ7j9w-1.html">
+    <img class="thumb" src="assets/thumbs/-LINmQQ7j9w.jpg" alt="How to Stop Sabotaging Your Relationships" loading="lazy">
+    <div class="card-body">
+      <h3>Relationship saboteurs are protecting themselves</h3>
+      <blockquote>&ldquo;most saboteurs are protecting themselves from their basic fears&rdquo;</blockquote>
+      <div class="card-meta"><span class="badge" style="--badge:#7d2e20">DS</span><span>Doc Snipes</span><span class="theme-chip">Communication Skills</span></div>
+    </div>
+  </a>
+</article>
+<article class="concept-card" data-channel="Doctor Ali Mattu" data-cats=""
+  data-hay="variable ratio reinforcement in the inbox it&#x27;s this thing called variable ratio reinforcement. it&#x27;s the same principle that casinos and gambling work under. doctor ali mattu avoidance reinforcement habits ">
+  <a class="card-link" href="concepts/0DUQax-Mfyw-1.html">
+    <img class="thumb" src="assets/thumbs/0DUQax-Mfyw.jpg" alt="Relax As a Psychologist Replies to Overdue Emails" loading="lazy">
+    <div class="card-body">
+      <h3>Variable ratio reinforcement in the inbox</h3>
+      <blockquote>&ldquo;It&#x27;s this thing called variable ratio reinforcement. It&#x27;s the same principle that casinos and gambling work under.&rdquo;</blockquote>
+      <div class="card-meta"><span class="badge" style="--badge:#b98a2e">DA</span><span>Doctor Ali Mattu</span></div>
+    </div>
+  </a>
+</article>
+<article class="concept-card" data-channel="DoctorRamani" data-cats=""
+  data-hay="self-compassion after narcissistic abuse we show far more grace to other people than we show to ourselves doctorramani narcissistic abuse self-compassion healing ">
+  <a class="card-link" href="concepts/m5Yc28zCBGE-1.html">
+    <img class="thumb" src="assets/thumbs/m5Yc28zCBGE.jpg" alt="How to Rebuild Self-Compassion After a Narcissistic Relationship" loading="lazy">
+    <div class="card-body">
+      <h3>Self-compassion after narcissistic abuse</h3>
+      <blockquote>&ldquo;we show far more grace to other people than we show to ourselves&rdquo;</blockquote>
+      <div class="card-meta"><span class="badge" style="--badge:#3c5647">D</span><span>DoctorRamani</span></div>
+    </div>
+  </a>
+</article>
+<article class="concept-card" data-channel="Dr Abigail Pamich" data-cats=""
+  data-hay="recognizing an underlying trauma wound it&#x27;s like if we had a wound in our body, a leg, and somebody poked it, it would react with pain, and it&#x27;s the same with the trauma. when it gets poked, when it gets touched, we can react with pain. dr abigail pamich trauma symptoms healing ">
+  <a class="card-link" href="concepts/BtnwhEfbtps-1.html">
+    <img class="thumb" src="assets/thumbs/BtnwhEfbtps.jpg" alt="Signs of Underlying Trauma" loading="lazy">
+    <div class="card-body">
+      <h3>Recognizing an underlying trauma wound</h3>
+      <blockquote>&ldquo;it&#x27;s like if we had a wound in our body, a leg, and somebody poked it, it would react with pain, and it&#x27;s the same with the trauma. When it gets…&rdquo;</blockquote>
+      <div class="card-meta"><span class="badge" style="--badge:#3d5166">DA</span><span>Dr Abigail Pamich</span></div>
+    </div>
+  </a>
+</article>
+<article class="concept-card" data-channel="Dr. G Explains" data-cats="reading-people"
+  data-hay="blink rate as a stress signal one thing we&#x27;re already seeing in terms of body language, and you&#x27;re going to see this throughout the hearing, is that jensen huang does tend to blink a lot, and that suggests stress. dr. g explains body language stress analysis reading people &amp; emotions">
+  <a class="card-link" href="concepts/VXkl3i0hhjE-1.html">
+    <img class="thumb" src="assets/thumbs/VXkl3i0hhjE.jpg" alt="Jensen Huang Testimony RED FLAGS &amp; Trump&#x27;s Reaction: Body Language Analysis" loading="lazy">
+    <div class="card-body">
+      <h3>Blink rate as a stress signal</h3>
+      <blockquote>&ldquo;one thing we&#x27;re already seeing in terms of body language, and you&#x27;re going to see this throughout the hearing, is that Jensen Huang does tend to…&rdquo;</blockquote>
+      <div class="card-meta"><span class="badge" style="--badge:#8a4b2a">DG</span><span>Dr. G Explains</span><span class="theme-chip">Reading People &amp; Emotions</span></div>
+    </div>
+  </a>
+</article>
+<article class="concept-card" data-channel="Dr. Josef" data-cats=""
+  data-hay="protracted withdrawal is not just &#x27;coping skills&#x27; nothing&#x27;s going on, but your body&#x27;s still telling you that there&#x27;s something going on or there&#x27;s something wrong it makes it extremely difficult to even do that. dr. josef benzodiazepines withdrawal taper clinic ">
+  <a class="card-link" href="concepts/LiFZevxsbCA-1.html">
+    <img class="thumb" src="assets/thumbs/LiFZevxsbCA.jpg" alt="8 Years on Klonopin. Off in 7 Days." loading="lazy">
+    <div class="card-body">
+      <h3>Protracted withdrawal is not just &#x27;coping skills&#x27;</h3>
+      <blockquote>&ldquo;nothing&#x27;s going on, but your body&#x27;s still telling you that there&#x27;s something going on or there&#x27;s something wrong it makes it extremely difficult to…&rdquo;</blockquote>
+      <div class="card-meta"><span class="badge" style="--badge:#3c5647">DJ</span><span>Dr. Josef</span></div>
+    </div>
+  </a>
+</article>
+<article class="concept-card" data-channel="Dr Judith Johnson" data-cats="confidence"
+  data-hay="feel the fear and do it anyway if you want to be a successful clinical academic, you need to feel the fear and do it anyway. dr judith johnson clinical academia imposter syndrome career confidence &amp; self-esteem">
+  <a class="card-link" href="concepts/_wRJydtq-ls-1.html">
+    <img class="thumb" src="assets/thumbs/_wRJydtq-ls.jpg" alt="How to Build a Career in Clinical Research: 7 Lessons for Clinicians" loading="lazy">
+    <div class="card-body">
+      <h3>Feel the fear and do it anyway</h3>
+      <blockquote>&ldquo;if you want to be a successful clinical academic, you need to feel the fear and do it anyway.&rdquo;</blockquote>
+      <div class="card-meta"><span class="badge" style="--badge:#3c5647">DJ</span><span>Dr Judith Johnson</span><span class="theme-chip">Confidence &amp; Self-Esteem</span></div>
+    </div>
+  </a>
+</article>
+<article class="concept-card" data-channel="Dr Julie" data-cats=""
+  data-hay="panic: the misinterpretation loop the key factor that seems to turn that anxiety into panic is the misinterpretation of those symptoms as dangerous. dr julie panic attacks anxiety cbt ">
+  <a class="card-link" href="concepts/hbITGBznBh8-1.html">
+    <img class="thumb" src="assets/thumbs/hbITGBznBh8.jpg" alt="If you don’t understand fear you don’t understand how to live panic free." loading="lazy">
+    <div class="card-body">
+      <h3>Panic: the misinterpretation loop</h3>
+      <blockquote>&ldquo;the key factor that seems to turn that anxiety into panic is the misinterpretation of those symptoms as dangerous.&rdquo;</blockquote>
+      <div class="card-meta"><span class="badge" style="--badge:#8a4b2a">DJ</span><span>Dr Julie</span></div>
+    </div>
+  </a>
+</article>
+<article class="concept-card" data-channel="Dr. Maika Steinborn" data-cats=""
+  data-hay="avoidants don&#x27;t trust their own feelings one of the most detrimental avoidant attachment beliefs is believing that you can&#x27;t trust your own feelings. dr. maika steinborn attachment avoidant emotions ">
+  <a class="card-link" href="concepts/1fkR0GIH2Uk-1.html">
+    <img class="thumb" src="assets/thumbs/1fkR0GIH2Uk.jpg" alt="Psychologist Explains Avoidant Attachment" loading="lazy">
+    <div class="card-body">
+      <h3>Avoidants don&#x27;t trust their own feelings</h3>
+      <blockquote>&ldquo;One of the most detrimental avoidant attachment beliefs is believing that you can&#x27;t trust your own feelings.&rdquo;</blockquote>
+      <div class="card-meta"><span class="badge" style="--badge:#3c5647">DM</span><span>Dr. Maika Steinborn</span></div>
+    </div>
+  </a>
+</article>
+<article class="concept-card" data-channel="Dr. Scott Eilers" data-cats=""
+  data-hay="the healing-first myth you don&#x27;t need to heal first dr. scott eilers healing connection shame ">
+  <a class="card-link" href="concepts/mPTBYZboiUw-1.html">
+    <img class="thumb" src="assets/thumbs/mPTBYZboiUw.jpg" alt="Building a meaningful life after a brutal start - with Rick Jordan" loading="lazy">
+    <div class="card-body">
+      <h3>The healing-first myth</h3>
+      <blockquote>&ldquo;you don&#x27;t need to heal first&rdquo;</blockquote>
+      <div class="card-meta"><span class="badge" style="--badge:#3c5647">DS</span><span>Dr. Scott Eilers</span></div>
+    </div>
+  </a>
+</article>
+<article class="concept-card" data-channel="Dr Thomas Smithyman" data-cats=""
+  data-hay="first impressions are better than you think research suggests we make a better impression than we think we do. and after even just a few minutes of interacting and engaging, people&#x27;s impressions of us can shift in a more positive direction. dr thomas smithyman dating first impressions data ">
+  <a class="card-link" href="concepts/BauKaB8Nd3I-1.html">
+    <img class="thumb" src="assets/thumbs/BauKaB8Nd3I.jpg" alt="The Psychology of First Dates" loading="lazy">
+    <div class="card-body">
+      <h3>First impressions are better than you think</h3>
+      <blockquote>&ldquo;Research suggests we make a better impression than we think we do. And after even just a few minutes of interacting and engaging, people&#x27;s…&rdquo;</blockquote>
+      <div class="card-meta"><span class="badge" style="--badge:#b98a2e">DT</span><span>Dr Thomas Smithyman</span></div>
+    </div>
+  </a>
+</article>
+<article class="concept-card" data-channel="Dr. Todd Grande" data-cats=""
+  data-hay="how a case analysis is structured today, i will analyze the case of peter morgan. first, i will look at the background of this case, move to the timeline of the crime, then offer my analysis. dr. todd grande case analysis forensic psychology ">
+  <a class="card-link" href="concepts/p66h-Raf4g0-1.html">
+    <img class="thumb" src="assets/thumbs/p66h-Raf4g0.jpg" alt="Castle-Owning Chicken House Multimillionaire Confuses Sugar Daddy Arrangement With True Love" loading="lazy">
+    <div class="card-body">
+      <h3>How a case analysis is structured</h3>
+      <blockquote>&ldquo;Today, I will analyze the case of Peter Morgan. First, I will look at the background of this case, move to the timeline of the crime, then offer my…&rdquo;</blockquote>
+      <div class="card-meta"><span class="badge" style="--badge:#b98a2e">DT</span><span>Dr. Todd Grande</span></div>
+    </div>
+  </a>
+</article>
+<article class="concept-card" data-channel="Dr. Tracey Marks" data-cats=""
+  data-hay="the cognitive load of a daily medication routine in brain terms, that&#x27;s part of your cognitive load, the total amount of mental effort your brain is using to juggle tasks at any given moment. dr. tracey marks medication adherence cognitive load ">
+  <a class="card-link" href="concepts/jXqzu6h3Vzs-1.html">
+    <img class="thumb" src="assets/thumbs/jXqzu6h3Vzs.jpg" alt="Long-Acting Injectable Antipsychotics: A Different Approach to the Daily Medication Routine" loading="lazy">
+    <div class="card-body">
+      <h3>The cognitive load of a daily medication routine</h3>
+      <blockquote>&ldquo;In brain terms, that&#x27;s part of your cognitive load, the total amount of mental effort your brain is using to juggle tasks at any given moment.&rdquo;</blockquote>
+      <div class="card-meta"><span class="badge" style="--badge:#b98a2e">DT</span><span>Dr. Tracey Marks</span></div>
+    </div>
+  </a>
+</article>
+<article class="concept-card" data-channel="Forrest Hanson" data-cats=""
+  data-hay="antidepressants as a tool, not a cure we should think of the antidepressant as a tool that is available to us, and it&#x27;s a tool that comes with certain risks. we should not be scared of medication, but we should also not take it casually. forrest hanson antidepressants depression medication ">
+  <a class="card-link" href="concepts/5v4b53RGv0E-1.html">
+    <img class="thumb" src="assets/thumbs/5v4b53RGv0E.jpg" alt="Before You Start (or Stop) an Antidepressant, Watch This | Dr. Awais Aftab, Being Well" loading="lazy">
+    <div class="card-body">
+      <h3>Antidepressants as a tool, not a cure</h3>
+      <blockquote>&ldquo;We should think of the antidepressant as a tool that is available to us, and it&#x27;s a tool that comes with certain risks. We should not be scared of…&rdquo;</blockquote>
+      <div class="card-meta"><span class="badge" style="--badge:#b98a2e">FH</span><span>Forrest Hanson</span></div>
+    </div>
+  </a>
+</article>
+<article class="concept-card" data-channel="HealthyGamerGG" data-cats="resilience"
+  data-hay="willpower is not the problem we think that they&#x27;re like very weak from a willpower perspective. it&#x27;s actually the opposite. they&#x27;re incredibly strong because the amount of stuff that they have to overcome in order to do something is astronomical. healthygamergg adhd willpower pain resilience &amp; mental toughness">
+  <a class="card-link" href="concepts/GvEfH2UAo44-1.html">
+    <img class="thumb" src="assets/thumbs/GvEfH2UAo44.jpg" alt="Why Your Motivation Only Runs On Feeling Bad" loading="lazy">
+    <div class="card-body">
+      <h3>Willpower is not the problem</h3>
+      <blockquote>&ldquo;We think that they&#x27;re like very weak from a willpower perspective. It&#x27;s actually the opposite. They&#x27;re incredibly strong because the amount of stuff…&rdquo;</blockquote>
+      <div class="card-meta"><span class="badge" style="--badge:#3d5166">H</span><span>HealthyGamerGG</span><span class="theme-chip">Resilience &amp; Mental Toughness</span></div>
+    </div>
+  </a>
+</article>
+<article class="concept-card" data-channel="Inspire and Thrive" data-cats=""
+  data-hay="when the empath stops explaining a fed up empath can become the one person a manipulative individual struggles to control. inspire and thrive empathy narcissism boundaries ">
+  <a class="card-link" href="concepts/U23O-rqAuuc-1.html">
+    <img class="thumb" src="assets/thumbs/U23O-rqAuuc.jpg" alt="A Fed-Up Empath Is More Dangerous Than the Narcissist - Here&#x27;s Why" loading="lazy">
+    <div class="card-body">
+      <h3>When the empath stops explaining</h3>
+      <blockquote>&ldquo;a fed up empath can become the one person a manipulative individual struggles to control.&rdquo;</blockquote>
+      <div class="card-meta"><span class="badge" style="--badge:#8a4b2a">IA</span><span>Inspire and Thrive</span></div>
+    </div>
+  </a>
+</article>
+<article class="concept-card" data-channel="Jimmy on Relationships" data-cats="communication"
+  data-hay="two things that block healing after cheating there&#x27;s two things that will completely block healing right off the bat. number one, the betrayer is stuck in their shame. jimmy on relationships infidelity repair accountability communication skills">
+  <a class="card-link" href="concepts/P3yRgaLl4SU-1.html">
+    <img class="thumb" src="assets/thumbs/P3yRgaLl4SU.jpg" alt="The ONLY way a Relationship can Survive Cheating" loading="lazy">
+    <div class="card-body">
+      <h3>Two things that block healing after cheating</h3>
+      <blockquote>&ldquo;there&#x27;s two things that will completely block healing right off the bat. Number one, the betrayer is stuck in their shame.&rdquo;</blockquote>
+      <div class="card-meta"><span class="badge" style="--badge:#7d2e20">JO</span><span>Jimmy on Relationships</span><span class="theme-chip">Communication Skills</span></div>
+    </div>
+  </a>
+</article>
+<article class="concept-card" data-channel="Jung at Night" data-cats=""
+  data-hay="the persona swallowing the self when the persona becomes everything, when the role you play becomes so total, so all-consuming, that there is no longer any space between the mask and the face beneath it, something goes quiet inside. jung at night jung persona individuation ">
+  <a class="card-link" href="concepts/ofSRaezPPw0-1.html">
+    <img class="thumb" src="assets/thumbs/ofSRaezPPw0.jpg" alt="The Woman Who Forgot She Was Also a Person | Carl Jung" loading="lazy">
+    <div class="card-body">
+      <h3>The persona swallowing the self</h3>
+      <blockquote>&ldquo;when the persona becomes everything, when the role you play becomes so total, so all-consuming, that there is no longer any space between the mask…&rdquo;</blockquote>
+      <div class="card-meta"><span class="badge" style="--badge:#8a4b2a">JA</span><span>Jung at Night</span></div>
+    </div>
+  </a>
+</article>
+<article class="concept-card" data-channel="Kati Morton" data-cats=""
+  data-hay="depersonalization vs. derealization with depersonalization, we feel disconnected from ourselves. with derealization, we feel disconnected from our environment or the world around us. kati morton dissociation dpdr anxiety ">
+  <a class="card-link" href="concepts/mn19VNoav-M-1.html">
+    <img class="thumb" src="assets/thumbs/mn19VNoav-M.jpg" alt="Dissociation: Why Nothing Feels Real" loading="lazy">
+    <div class="card-body">
+      <h3>Depersonalization vs. derealization</h3>
+      <blockquote>&ldquo;With depersonalization, we feel disconnected from ourselves. With derealization, we feel disconnected from our environment or the world around us.&rdquo;</blockquote>
+      <div class="card-meta"><span class="badge" style="--badge:#b98a2e">KM</span><span>Kati Morton</span></div>
+    </div>
+  </a>
+</article>
+<article class="concept-card" data-channel="Lisa Feldman Barrett" data-cats=""
+  data-hay="the theory of constructed emotion the emotional information is not in the signal itself. lisa feldman barrett emotion constructed emotion interoception ">
+  <a class="card-link" href="concepts/9yEPHUKyBOM-1.html">
+    <img class="thumb" src="assets/thumbs/9yEPHUKyBOM.jpg" alt="Discussion between Lisa Feldman Barrett and Mark Solms on the nature of emotion (Part 1)" loading="lazy">
+    <div class="card-body">
+      <h3>The theory of constructed emotion</h3>
+      <blockquote>&ldquo;The emotional information is not in the signal itself.&rdquo;</blockquote>
+      <div class="card-meta"><span class="badge" style="--badge:#5c3a5e">LF</span><span>Lisa Feldman Barrett</span></div>
+    </div>
+  </a>
+</article>
+<article class="concept-card" data-channel="MedCircle" data-cats=""
+  data-hay="borderline personality disorder: instability at the core borderline personality disorder is a disorder of instability and impulsivity, if you want to look at it that way. by instability, we mean instability in their relationships, instability in their moods, instability in their behavior, and instability in their sense of self. medcircle bpd personality disorders dr. ramani ">
+  <a class="card-link" href="concepts/nSE7RV-xyCs-1.html">
+    <img class="thumb" src="assets/thumbs/nSE7RV-xyCs.jpg" alt="Borderline Personality Disorder Explained: 9 Traits, Real Story &amp; How to Heal" loading="lazy">
+    <div class="card-body">
+      <h3>Borderline personality disorder: instability at the core</h3>
+      <blockquote>&ldquo;Borderline personality disorder is a disorder of instability and impulsivity, if you want to look at it that way. By instability, we mean…&rdquo;</blockquote>
+      <div class="card-meta"><span class="badge" style="--badge:#b98a2e">M</span><span>MedCircle</span></div>
+    </div>
+  </a>
+</article>
+<article class="concept-card" data-channel="MIT OpenCourseWare" data-cats=""
+  data-hay="social impact theory social impact is a function of strength, immediacy and number mit opencourseware social psychology milgram conformity ">
+  <a class="card-link" href="concepts/LIRI_8hjgm8-1.html">
+    <img class="thumb" src="assets/thumbs/LIRI_8hjgm8.jpg" alt="16. Who Are you? The Psychology of the Self (audio only)" loading="lazy">
+    <div class="card-body">
+      <h3>Social impact theory</h3>
+      <blockquote>&ldquo;social impact is a function of strength, immediacy and number&rdquo;</blockquote>
+      <div class="card-meta"><span class="badge" style="--badge:#7d2e20">MO</span><span>MIT OpenCourseWare</span></div>
+    </div>
+  </a>
+</article>
+<article class="concept-card" data-channel="Normalize therapy." data-cats=""
+  data-hay="emotional illiteracy: never given the words you are emotional. you were just never given the words. normalize therapy. alexithymia emotions recovery ">
+  <a class="card-link" href="concepts/5Tj3m5qn-oU-1.html">
+    <img class="thumb" src="assets/thumbs/5Tj3m5qn-oU.jpg" alt="Emotionally Numb in Recovery? How to Find the Words for What You Feel" loading="lazy">
+    <div class="card-body">
+      <h3>Emotional illiteracy: never given the words</h3>
+      <blockquote>&ldquo;You are emotional. You were just never given the words.&rdquo;</blockquote>
+      <div class="card-meta"><span class="badge" style="--badge:#7d2e20">NT</span><span>Normalize therapy.</span></div>
+    </div>
+  </a>
+</article>
+<article class="concept-card" data-channel="Patrick Teahan" data-cats="communication"
+  data-hay="a good therapist is like a good mechanic it&#x27;s sort of finding one is a lot like the experience of finding a good mechanic. patrick teahan therapy therapeutic relationship communication skills">
+  <a class="card-link" href="concepts/xzGG9F3FMfw-1.html">
+    <img class="thumb" src="assets/thumbs/xzGG9F3FMfw.jpg" alt="When therapy is actually GOOD" loading="lazy">
+    <div class="card-body">
+      <h3>A good therapist is like a good mechanic</h3>
+      <blockquote>&ldquo;it&#x27;s sort of finding one is a lot like the experience of finding a good mechanic.&rdquo;</blockquote>
+      <div class="card-meta"><span class="badge" style="--badge:#8a4b2a">PT</span><span>Patrick Teahan</span><span class="theme-chip">Communication Skills</span></div>
+    </div>
+  </a>
+</article>
+<article class="concept-card" data-channel="Phoenix Trauma Center &amp; Dr Scott Giacomucci" data-cats=""
+  data-hay="transference and countertransference transference is when we transfer thoughts, feelings, emotions, relationships, expectations from a past relationship onto a present relationship. phoenix trauma center &amp; dr scott giacomucci psychotherapy transference relationships ">
+  <a class="card-link" href="concepts/KabR6O-DBCM-1.html">
+    <img class="thumb" src="assets/thumbs/KabR6O-DBCM.jpg" alt="Transference: When the Past Shows Up in Present Relationships" loading="lazy">
+    <div class="card-body">
+      <h3>Transference and countertransference</h3>
+      <blockquote>&ldquo;transference is when we transfer thoughts, feelings, emotions, relationships, expectations from a past relationship onto a present relationship.&rdquo;</blockquote>
+      <div class="card-meta"><span class="badge" style="--badge:#3c5647">PT</span><span>Phoenix Trauma Center &amp; Dr Scott Giacomucci</span></div>
+    </div>
+  </a>
+</article>
+<article class="concept-card" data-channel="Practical Psychology" data-cats=""
+  data-hay="what a double-blind study is for a double blind study is an experiment where both researchers and the participants are blind to the crucial aspects of the study such as the hypothesis the expectations or the allocations of subjects to different groups practical psychology research methods bias placebo ">
+  <a class="card-link" href="concepts/mQKhAue2Js0-1.html">
+    <img class="thumb" src="assets/thumbs/mQKhAue2Js0.jpg" alt="What is a Double Blind Study? (Definition + Examples)" loading="lazy">
+    <div class="card-body">
+      <h3>What a double-blind study is for</h3>
+      <blockquote>&ldquo;a double blind study is an experiment where both researchers and the participants are blind to the crucial aspects of the study such as the…&rdquo;</blockquote>
+      <div class="card-meta"><span class="badge" style="--badge:#5c3a5e">PP</span><span>Practical Psychology</span></div>
+    </div>
+  </a>
+</article>
+<article class="concept-card" data-channel="Psych Boost" data-cats=""
+  data-hay="fear of failure in the classroom how does a fear of failure show itself in students? so i think it&#x27;s generally their behaviors and what you see in the classroom. psych boost education failure resilience ">
+  <a class="card-link" href="concepts/J0-QrMXCmQ8-1.html">
+    <img class="thumb" src="assets/thumbs/J0-QrMXCmQ8.jpg" alt="Helping students deal with failure: Psych Boost CPD" loading="lazy">
+    <div class="card-body">
+      <h3>Fear of failure in the classroom</h3>
+      <blockquote>&ldquo;how does a fear of failure show itself in students? So I think it&#x27;s generally their behaviors and what you see in the classroom.&rdquo;</blockquote>
+      <div class="card-meta"><span class="badge" style="--badge:#b98a2e">PB</span><span>Psych Boost</span></div>
+    </div>
+  </a>
+</article>
+<article class="concept-card" data-channel="Psych2Go" data-cats=""
+  data-hay="the triangle of love sternberg proposed the triangular theory of love, which describes three important components, intimacy, passion, and commitment. psych2go love relationships sternberg ">
+  <a class="card-link" href="concepts/zv6pH7-RcYE-1.html">
+    <img class="thumb" src="assets/thumbs/zv6pH7-RcYE.jpg" alt="Is it Friendship or Something Else?" loading="lazy">
+    <div class="card-body">
+      <h3>The triangle of love</h3>
+      <blockquote>&ldquo;Sternberg proposed the triangular theory of love, which describes three important components, intimacy, passion, and commitment.&rdquo;</blockquote>
+      <div class="card-meta"><span class="badge" style="--badge:#3c5647">P</span><span>Psych2Go</span></div>
+    </div>
+  </a>
+</article>
+<article class="concept-card" data-channel="Psychology Exposed" data-cats=""
+  data-hay="schemas in children&#x27;s play in this study, the word schema does not mean a mental framework from cognitive psychology. instead, it means a repeated pattern of action in play. psychology exposed child development language schemas ">
+  <a class="card-link" href="concepts/CmUfLiDWe1A-1.html">
+    <img class="thumb" src="assets/thumbs/CmUfLiDWe1A.jpg" alt="Schemas and Language Study | Hewitt (2022)" loading="lazy">
+    <div class="card-body">
+      <h3>Schemas in children&#x27;s play</h3>
+      <blockquote>&ldquo;In this study, the word schema does not mean a mental framework from cognitive psychology. Instead, it means a repeated pattern of action in play.&rdquo;</blockquote>
+      <div class="card-meta"><span class="badge" style="--badge:#3d5166">PE</span><span>Psychology Exposed</span></div>
+    </div>
+  </a>
+</article>
+<article class="concept-card" data-channel="Psychology Simplified" data-cats=""
+  data-hay="habits are set off by context, not intention one of their central findings is that habits are set off by context, not by intention. a behavior repeated in the same setting after the same signal gets linked to that signal. psychology simplified habits childhood context ">
+  <a class="card-link" href="concepts/TBDyntAqSsQ-1.html">
+    <img class="thumb" src="assets/thumbs/TBDyntAqSsQ.jpg" alt="7 Unwritten Rules 1980s Kids Still Follow as Adults" loading="lazy">
+    <div class="card-body">
+      <h3>Habits are set off by context, not intention</h3>
+      <blockquote>&ldquo;one of their central findings is that habits are set off by context, not by intention. A behavior repeated in the same setting after the same signal…&rdquo;</blockquote>
+      <div class="card-meta"><span class="badge" style="--badge:#8a4b2a">PS</span><span>Psychology Simplified</span></div>
+    </div>
+  </a>
+</article>
+<article class="concept-card" data-channel="Psychology Unlocked" data-cats=""
+  data-hay="make the personal statement personal one of the things that i think is really important when you&#x27;re applying for psychology courses is to make it personal to you psychology unlocked studying psychology university application ">
+  <a class="card-link" href="concepts/ma6j4aIp4OE-1.html">
+    <img class="thumb" src="assets/thumbs/ma6j4aIp4OE.jpg" alt="MY CAMBRIDGE UNIVERSITY PERSONAL STATEMENT - Top Tops For Students" loading="lazy">
+    <div class="card-body">
+      <h3>Make the personal statement personal</h3>
+      <blockquote>&ldquo;one of the things that i think is really important when you&#x27;re applying for psychology courses is to make it personal to you&rdquo;</blockquote>
+      <div class="card-meta"><span class="badge" style="--badge:#7d2e20">PU</span><span>Psychology Unlocked</span></div>
+    </div>
+  </a>
+</article>
+<article class="concept-card" data-channel="Psychology with Dr. Ana" data-cats=""
+  data-hay="antisocial personality disorder, in a patient&#x27;s words i guess i see people as not really people. i see them as what they can offer. psychology with dr. ana aspd psychopathy interview ">
+  <a class="card-link" href="concepts/wV7hSnv7RX0-1.html">
+    <img class="thumb" src="assets/thumbs/wV7hSnv7RX0.jpg" alt="Interview with a Diagnosed Psychopath &amp; Narcissist (feat. Kanika Batra)" loading="lazy">
+    <div class="card-body">
+      <h3>Antisocial personality disorder, in a patient&#x27;s words</h3>
+      <blockquote>&ldquo;I guess I see people as not really people. I see them as what they can offer.&rdquo;</blockquote>
+      <div class="card-meta"><span class="badge" style="--badge:#3c5647">PW</span><span>Psychology with Dr. Ana</span></div>
+    </div>
+  </a>
+</article>
+<article class="concept-card" data-channel="PsychToons" data-cats="power"
+  data-hay="dark psychology works on good instincts dark psychology tricks work best on good people, not on the gullible, not on the lonely, not on people who never finished school, on good people. psychtoons manipulation social psychology persuasion power &amp; social dynamics">
+  <a class="card-link" href="concepts/ywGZGVcV32I-1.html">
+    <img class="thumb" src="assets/thumbs/ywGZGVcV32I.jpg" alt="2 Hours of Dark Psychology Tricks That Will Change How You See the World" loading="lazy">
+    <div class="card-body">
+      <h3>Dark psychology works on good instincts</h3>
+      <blockquote>&ldquo;Dark psychology tricks work best on good people, not on the gullible, not on the lonely, not on people who never finished school, on good people.&rdquo;</blockquote>
+      <div class="card-meta"><span class="badge" style="--badge:#7d2e20">P</span><span>PsychToons</span><span class="theme-chip">Power &amp; Social Dynamics</span></div>
+    </div>
+  </a>
+</article>
+<article class="concept-card" data-channel="Pursuit of Wonder" data-cats=""
+  data-hay="the brain as the efficient machine the human brain stores an estimated equivalent of 2.5 million gigabytes of information and yet operates on only about 12 to 20 w of power. pursuit of wonder biocomputing energy brain efficiency ">
+  <a class="card-link" href="concepts/sK79oJtZAFs-1.html">
+    <img class="thumb" src="assets/thumbs/sK79oJtZAFs.jpg" alt="It Begins: A Human Brain Was Put on a Computer, and It’s Suffering" loading="lazy">
+    <div class="card-body">
+      <h3>The brain as the efficient machine</h3>
+      <blockquote>&ldquo;The human brain stores an estimated equivalent of 2.5 million gigabytes of information and yet operates on only about 12 to 20 W of power.&rdquo;</blockquote>
+      <div class="card-meta"><span class="badge" style="--badge:#b98a2e">PO</span><span>Pursuit of Wonder</span></div>
+    </div>
+  </a>
+</article>
+<article class="concept-card" data-channel="The Cognitive Psychologist" data-cats=""
+  data-hay="the replication crisis the replication crisis is basically the finding when we start to look at a bunch of research across a variety of scientific fields. the finding that a lot of the time that research doesn&#x27;t hold up when we go back and check it a second time or a third time the cognitive psychologist replication methodology science ">
+  <a class="card-link" href="concepts/-QGUXuwSzFs-1.html">
+    <img class="thumb" src="assets/thumbs/-QGUXuwSzFs.jpg" alt="Research Methods - The Replication Crisis Pt1 - False Positives, p-values, File Drawers, and More" loading="lazy">
+    <div class="card-body">
+      <h3>The replication crisis</h3>
+      <blockquote>&ldquo;The replication crisis is basically the finding when we start to look at a bunch of research across a variety of scientific fields. The finding that…&rdquo;</blockquote>
+      <div class="card-meta"><span class="badge" style="--badge:#3d5166">TC</span><span>The Cognitive Psychologist</span></div>
+    </div>
+  </a>
+</article>
+<article class="concept-card" data-channel="The Hungry Psychologist" data-cats=""
+  data-hay="not every difference is a diagnosis not every difference is a diagnosis the hungry psychologist neurodiversity diagnosis adhd ">
+  <a class="card-link" href="concepts/53UuJraVttE-1.html">
+    <img class="thumb" src="assets/thumbs/53UuJraVttE.jpg" alt="Does Being Introverted Mean You’re Neurodivergent? (Neurotype vs Diagnosis Explained)" loading="lazy">
+    <div class="card-body">
+      <h3>Not every difference is a diagnosis</h3>
+      <blockquote>&ldquo;not every difference is a diagnosis&rdquo;</blockquote>
+      <div class="card-meta"><span class="badge" style="--badge:#5c3a5e">TH</span><span>The Hungry Psychologist</span></div>
+    </div>
+  </a>
+</article>
+<article class="concept-card" data-channel="The Netflix Psychologist" data-cats=""
+  data-hay="grief through stranger things what better show on netflix to use to talk about the concept of grief than stranger things. the netflix psychologist grief media psychology ">
+  <a class="card-link" href="concepts/GSgyVDSfEoA-1.html">
+    <img class="thumb" src="assets/thumbs/GSgyVDSfEoA.jpg" alt="Stranger Things Seasons 1-4 Detailed Recap + Psychologist Explains Grief" loading="lazy">
+    <div class="card-body">
+      <h3>Grief through Stranger Things</h3>
+      <blockquote>&ldquo;What better show on Netflix to use to talk about the concept of grief than Stranger Things.&rdquo;</blockquote>
+      <div class="card-meta"><span class="badge" style="--badge:#3c5647">TN</span><span>The Netflix Psychologist</span></div>
+    </div>
+  </a>
+</article>
+<article class="concept-card" data-channel="The School of Life" data-cats=""
+  data-hay="the gap between face and self to be human is to suffer from an unbridgeable gap between what&#x27;s going on inside us and what our faces make apparent to others. the school of life identity appearance self-perception ">
+  <a class="card-link" href="concepts/2KHOHfz6W5Y-1.html">
+    <img class="thumb" src="assets/thumbs/2KHOHfz6W5Y.jpg" alt="The Weirdness and Unfairness of our Faces" loading="lazy">
+    <div class="card-body">
+      <h3>The gap between face and self</h3>
+      <blockquote>&ldquo;To be human is to suffer from an unbridgeable gap between what&#x27;s going on inside us and what our faces make apparent to others.&rdquo;</blockquote>
+      <div class="card-meta"><span class="badge" style="--badge:#b98a2e">TS</span><span>The School of Life</span></div>
+    </div>
+  </a>
+</article>
+<article class="concept-card" data-channel="Dr Thomas Smithyman" data-cats="attractiveness"
+  data-hay="attraction is a process, not a look really attraction is the continuously updating process of moving closer to somebody else physically, emotionally, and in conversation. the more connected we become to somebody, the more attractive we think they are. dr thomas smithyman attraction warmth self-disclosure attractiveness &amp; appearance">
+  <a class="card-link" href="concepts/MR_X75FOY0w-1.html">
+    <img class="thumb" src="assets/thumbs/MR_X75FOY0w.jpg" alt="What Actually Drives Attraction (According to Psychology)" loading="lazy">
+    <div class="card-body">
+      <h3>Attraction is a process, not a look</h3>
+      <blockquote>&ldquo;really attraction is the continuously updating process of moving closer to somebody else physically, emotionally, and in conversation. The more…&rdquo;</blockquote>
+      <div class="card-meta"><span class="badge" style="--badge:#b98a2e">DT</span><span>Dr Thomas Smithyman</span><span class="theme-chip">Attractiveness &amp; Appearance</span></div>
+    </div>
+  </a>
+</article>
+<article class="concept-card" data-channel="Forrest Hanson" data-cats="communication"
+  data-hay="say what you want, directly so much of what we&#x27;re working toward here is being able to say what you want. directly. forrest hanson needs conflict relationships communication skills">
+  <a class="card-link" href="concepts/KCYM9J7QKMg-1.html">
+    <img class="thumb" src="assets/thumbs/KCYM9J7QKMg.jpg" alt="How to Break Relationship Patterns: Resolving Conflict and Communicating Your Needs | Being Well" loading="lazy">
+    <div class="card-body">
+      <h3>Say what you want, directly</h3>
+      <blockquote>&ldquo;So much of what we&#x27;re working toward here is being able to say what you want. Directly.&rdquo;</blockquote>
+      <div class="card-meta"><span class="badge" style="--badge:#b98a2e">FH</span><span>Forrest Hanson</span><span class="theme-chip">Communication Skills</span></div>
+    </div>
+  </a>
+</article>
+<article class="concept-card" data-channel="Doc Snipes" data-cats="communication"
+  data-hay="assertiveness: cards on the table assertiveness means stating your feelings, wants, and needs clearly, with ownership, and with conviction. doc snipes assertiveness boundaries communication communication skills">
+  <a class="card-link" href="concepts/cwgRdKY8dbg-1.html">
+    <img class="thumb" src="assets/thumbs/cwgRdKY8dbg.jpg" alt="Developing Assertiveness Skills &amp; Improving Communication" loading="lazy">
+    <div class="card-body">
+      <h3>Assertiveness: cards on the table</h3>
+      <blockquote>&ldquo;Assertiveness means stating your feelings, wants, and needs clearly, with ownership, and with conviction.&rdquo;</blockquote>
+      <div class="card-meta"><span class="badge" style="--badge:#7d2e20">DS</span><span>Doc Snipes</span><span class="theme-chip">Communication Skills</span></div>
+    </div>
+  </a>
+</article>
+<article class="concept-card" data-channel="Dr Thomas Smithyman" data-cats="confidence"
+  data-hay="self-fidelity: owning who you are what i mean by self-fidelity is faithfulness with the self. so knowing who i am and owning it no matter how people respond. dr thomas smithyman confidence authenticity resilience confidence &amp; self-esteem">
+  <a class="card-link" href="concepts/HBSnQSVdTic-1.html">
+    <img class="thumb" src="assets/thumbs/HBSnQSVdTic.jpg" alt="How to Stay Confident (Even When People Judge You)" loading="lazy">
+    <div class="card-body">
+      <h3>Self-fidelity: owning who you are</h3>
+      <blockquote>&ldquo;What I mean by self-fidelity is faithfulness with the self. So knowing who I am and owning it no matter how people respond.&rdquo;</blockquote>
+      <div class="card-meta"><span class="badge" style="--badge:#b98a2e">DT</span><span>Dr Thomas Smithyman</span><span class="theme-chip">Confidence &amp; Self-Esteem</span></div>
+    </div>
+  </a>
+</article>
+<article class="concept-card" data-channel="Academy of Ideas" data-cats="power"
+  data-hay="the cardinal rule of conversation don&#x27;t try to impress people. let them impress you, and they will love you for it. academy of ideas charisma conversation social power power &amp; social dynamics">
+  <a class="card-link" href="concepts/wioN1ApaFIY-1.html">
+    <img class="thumb" src="assets/thumbs/wioN1ApaFIY.jpg" alt="How to Cultivate Charisma – Become Socially Powerful" loading="lazy">
+    <div class="card-body">
+      <h3>The cardinal rule of conversation</h3>
+      <blockquote>&ldquo;Don&#x27;t try to impress people. Let them impress you, and they will love you for it.&rdquo;</blockquote>
+      <div class="card-meta"><span class="badge" style="--badge:#3d5166">AO</span><span>Academy of Ideas</span><span class="theme-chip">Power &amp; Social Dynamics</span></div>
+    </div>
+  </a>
+</article>
+<article class="concept-card" data-channel="Academy of Ideas" data-cats="power"
+  data-hay="conceal wisdom behind the mask of mediocrity i have always observed that to succeed in the world one should appear like a fool but be wise. academy of ideas wisdom strategy social power power &amp; social dynamics">
+  <a class="card-link" href="concepts/lTbOCgA4Nyg-1.html">
+    <img class="thumb" src="assets/thumbs/lTbOCgA4Nyg.jpg" alt="Why You Should Pretend to Be Less Intelligent than You Are" loading="lazy">
+    <div class="card-body">
+      <h3>Conceal wisdom behind the mask of mediocrity</h3>
+      <blockquote>&ldquo;I have always observed that to succeed in the world one should appear like a fool but be wise.&rdquo;</blockquote>
+      <div class="card-meta"><span class="badge" style="--badge:#3d5166">AO</span><span>Academy of Ideas</span><span class="theme-chip">Power &amp; Social Dynamics</span></div>
+    </div>
+  </a>
+</article>
+<article class="concept-card" data-channel="5-Minute Psych" data-cats="power"
+  data-hay="conformity and obedience the power of others to influence us is even more obvious with conformity when we adjust what we do or think to line up with what the group is doing or thinking. 5-minute psych conformity obedience milgram power &amp; social dynamics">
+  <a class="card-link" href="concepts/k8_E14YK-bk-1.html">
+    <img class="thumb" src="assets/thumbs/k8_E14YK-bk.jpg" alt="How Others Influence Us" loading="lazy">
+    <div class="card-body">
+      <h3>Conformity and obedience</h3>
+      <blockquote>&ldquo;The power of others to influence us is even more obvious with conformity when we adjust what we do or think to line up with what the group is doing…&rdquo;</blockquote>
+      <div class="card-meta"><span class="badge" style="--badge:#3d5166">5P</span><span>5-Minute Psych</span><span class="theme-chip">Power &amp; Social Dynamics</span></div>
+    </div>
+  </a>
+</article>
+<article class="concept-card" data-channel="DoctorRamani" data-cats="power"
+  data-hay="being tactical with a narcissist i could get tactical and be very clear about what do i need and i laid it all out and then be very clear on what these folks could do for me and what they could not doctorramani narcissism strategy boundaries power &amp; social dynamics">
+  <a class="card-link" href="concepts/-D6CiNFoS6w-1.html">
+    <img class="thumb" src="assets/thumbs/-D6CiNFoS6w.jpg" alt="How to BE TACTICAL with the narcissist" loading="lazy">
+    <div class="card-body">
+      <h3>Being tactical with a narcissist</h3>
+      <blockquote>&ldquo;I could get tactical and be very clear about what do I need and I laid it all out and then be very clear on what these folks could do for me and…&rdquo;</blockquote>
+      <div class="card-meta"><span class="badge" style="--badge:#3c5647">D</span><span>DoctorRamani</span><span class="theme-chip">Power &amp; Social Dynamics</span></div>
+    </div>
+  </a>
+</article>
+<article class="concept-card" data-channel="5-Minute Psych" data-cats="intelligence"
+  data-hay="what intelligence actually is even today we still don&#x27;t agree about what constitutes this thing we call intelligence. 5-minute psych intelligence iq measurement intelligence &amp; thinking">
+  <a class="card-link" href="concepts/1KxoakGUuTk-1.html">
+    <img class="thumb" src="assets/thumbs/1KxoakGUuTk.jpg" alt="What is Intelligence?" loading="lazy">
+    <div class="card-body">
+      <h3>What intelligence actually is</h3>
+      <blockquote>&ldquo;even today we still don&#x27;t agree about what constitutes this thing we call intelligence.&rdquo;</blockquote>
+      <div class="card-meta"><span class="badge" style="--badge:#3d5166">5P</span><span>5-Minute Psych</span><span class="theme-chip">Intelligence &amp; Thinking</span></div>
+    </div>
+  </a>
+</article>
+<article class="concept-card" data-channel="Apex Psychology" data-cats="intelligence"
+  data-hay="pattern intelligence what if those hunches come from an ability to recognize patterns that you&#x27;ve never really noticed? we&#x27;ll call that ability pattern intelligence. apex psychology pattern recognition intuition implicit learning intelligence &amp; thinking">
+  <a class="card-link" href="concepts/8hZfKRYcu_M-1.html">
+    <img class="thumb" src="assets/thumbs/8hZfKRYcu_M.jpg" alt="11 Signs You Have Pattern Intelligence (Most People Don&#x27;t Have This)" loading="lazy">
+    <div class="card-body">
+      <h3>Pattern intelligence</h3>
+      <blockquote>&ldquo;what if those hunches come from an ability to recognize patterns that you&#x27;ve never really noticed? We&#x27;ll call that ability pattern intelligence.&rdquo;</blockquote>
+      <div class="card-meta"><span class="badge" style="--badge:#3d5166">AP</span><span>Apex Psychology</span><span class="theme-chip">Intelligence &amp; Thinking</span></div>
+    </div>
+  </a>
+</article>
+<article class="concept-card" data-channel="Lisa Feldman Barrett" data-cats="reading-people"
+  data-hay="no one detects emotions in anyone else the truth is that no one detects emotion in anyone else. not you, not me, not judges or juries, not ai algorithms, not polygraph machines. lisa feldman barrett emotion perception guessing brain reading people &amp; emotions">
+  <a class="card-link" href="concepts/Y4L1otBX3fI-1.html">
+    <img class="thumb" src="assets/thumbs/Y4L1otBX3fI.jpg" alt="Can you detect other people&#x27;s emotions?" loading="lazy">
+    <div class="card-body">
+      <h3>No one detects emotions in anyone else</h3>
+      <blockquote>&ldquo;The truth is that no one detects emotion in anyone else. Not you, not me, not judges or juries, not AI algorithms, not polygraph machines.&rdquo;</blockquote>
+      <div class="card-meta"><span class="badge" style="--badge:#5c3a5e">LF</span><span>Lisa Feldman Barrett</span><span class="theme-chip">Reading People &amp; Emotions</span></div>
+    </div>
+  </a>
+</article>
+<article class="concept-card" data-channel="5-Minute Psych" data-cats="reading-people"
+  data-hay="theories of emotion our emotional experience depends on both our physiological arousal and our cognitive appraisal of that arousal. 5-minute psych emotion arousal appraisal reading people &amp; emotions">
+  <a class="card-link" href="concepts/dOpLfwiAbWw-1.html">
+    <img class="thumb" src="assets/thumbs/dOpLfwiAbWw.jpg" alt="Theories of Emotion" loading="lazy">
+    <div class="card-body">
+      <h3>Theories of emotion</h3>
+      <blockquote>&ldquo;our emotional experience depends on both our physiological arousal and our cognitive appraisal of that arousal.&rdquo;</blockquote>
+      <div class="card-meta"><span class="badge" style="--badge:#3d5166">5P</span><span>5-Minute Psych</span><span class="theme-chip">Reading People &amp; Emotions</span></div>
+    </div>
+  </a>
+</article>
+<article class="concept-card" data-channel="The Hungry Psychologist" data-cats="resilience"
+  data-hay="strength is how much you can love i&#x27;ve learned that strength has nothing to do with how much you can lift - and as cheesy as it might sound - everything to do with how much you can love. the hungry psychologist strength masculinity compassion resilience &amp; mental toughness">
+  <a class="card-link" href="concepts/bYTwScVGSUE-1.html">
+    <img class="thumb" src="assets/thumbs/bYTwScVGSUE.jpg" alt="What Makes a Man Strong? #truestrength #healthylifestyle #pastasalad #understandingmen #strongman" loading="lazy">
+    <div class="card-body">
+      <h3>Strength is how much you can love</h3>
+      <blockquote>&ldquo;I&#x27;ve learned that strength has nothing to do with how much you can lift - and as cheesy as it might sound - everything to do with how much you can…&rdquo;</blockquote>
+      <div class="card-meta"><span class="badge" style="--badge:#5c3a5e">TH</span><span>The Hungry Psychologist</span><span class="theme-chip">Resilience &amp; Mental Toughness</span></div>
+    </div>
+  </a>
+</article>
+<article class="concept-card" data-channel="Apex Psychology" data-cats="resilience"
+  data-hay="rest is a skill the activity itself doesn&#x27;t decide whether you recover. what decides it is what&#x27;s going on psychologically inside your brain while you&#x27;re doing that activity. apex psychology rest recovery performance resilience &amp; mental toughness">
+  <a class="card-link" href="concepts/3rJavRglfsE-1.html">
+    <img class="thumb" src="assets/thumbs/3rJavRglfsE.jpg" alt="Psychology of Rest: Recover So Well It Makes You Dangerous" loading="lazy">
+    <div class="card-body">
+      <h3>Rest is a skill</h3>
+      <blockquote>&ldquo;the activity itself doesn&#x27;t decide whether you recover. What decides it is what&#x27;s going on psychologically inside your brain while you&#x27;re doing that…&rdquo;</blockquote>
+      <div class="card-meta"><span class="badge" style="--badge:#3d5166">AP</span><span>Apex Psychology</span><span class="theme-chip">Resilience &amp; Mental Toughness</span></div>
+    </div>
+  </a>
+</article>
+<article class="concept-card" data-channel="Therapy in a Nutshell" data-cats=""
+  data-hay="rejection sensitive dysphoria rejection sensitive dysphoria is a syndrome that was named by dr. william dodson after seeing this pattern in his patients with adhd. therapy in a nutshell adhd rejection sensitivity emotional regulation ">
+  <a class="card-link" href="concepts/MD84ct2_2Uo-1.html">
+    <img class="thumb" src="assets/thumbs/MD84ct2_2Uo.jpg" alt="Rejection Sensitivity and Social Anxiety w/ADHD Expert Dr. Sharon Saline" loading="lazy">
+    <div class="card-body">
+      <h3>Rejection sensitive dysphoria</h3>
+      <blockquote>&ldquo;Rejection sensitive dysphoria is a syndrome that was named by Dr. William Dodson after seeing this pattern in his patients with ADHD.&rdquo;</blockquote>
+      <div class="card-meta"><span class="badge" style="--badge:#b98a2e">TI</span><span>Therapy in a Nutshell</span></div>
+    </div>
+  </a>
+</article>
+<article class="concept-card" data-channel="This Jungian Life" data-cats=""
+  data-hay="individuation as faithful detours jung says the right way to wholeness is via faithful detours and wrong turnings. this jungian life jung individuation podcast ">
+  <a class="card-link" href="concepts/OR6TC_Jeo1U-1.html">
+    <img class="thumb" src="assets/thumbs/OR6TC_Jeo1U.jpg" alt="The Search for Meaning with Gary Lachman" loading="lazy">
+    <div class="card-body">
+      <h3>Individuation as faithful detours</h3>
+      <blockquote>&ldquo;Jung says the right way to wholeness is via faithful detours and wrong turnings.&rdquo;</blockquote>
+      <div class="card-meta"><span class="badge" style="--badge:#7d2e20">TJ</span><span>This Jungian Life</span></div>
+    </div>
+  </a>
+</article>
+<article class="concept-card" data-channel="Thynksee" data-cats="reading-people"
+  data-hay="freud&#x27;s slips: the truth finds a side door a hidden feeling doesn&#x27;t stay hidden. it finds a side door. thynksee freud slips body language reading people &amp; emotions">
+  <a class="card-link" href="concepts/rgflGXTQxQ0-1.html">
+    <img class="thumb" src="assets/thumbs/rgflGXTQxQ0.jpg" alt="After This, No One Can Lie to You Again – Freud" loading="lazy">
+    <div class="card-body">
+      <h3>Freud&#x27;s slips: the truth finds a side door</h3>
+      <blockquote>&ldquo;A hidden feeling doesn&#x27;t stay hidden. It finds a side door.&rdquo;</blockquote>
+      <div class="card-meta"><span class="badge" style="--badge:#3d5166">T</span><span>Thynksee</span><span class="theme-chip">Reading People &amp; Emotions</span></div>
+    </div>
+  </a>
+</article>
+<article class="concept-card" data-channel="Understood" data-cats=""
+  data-hay="the adhd &#x27;aha&#x27; moment i just thought, this is just what i&#x27;m like. this is who i am. the core of my being is failure. understood adhd diagnosis narrative ">
+  <a class="card-link" href="concepts/qOBn1YXpD3c-1.html">
+    <img class="thumb" src="assets/thumbs/qOBn1YXpD3c.jpg" alt="Her ADHD diagnosis was a huge relief. Why wasn’t it enough? | ADHD Aha!" loading="lazy">
+    <div class="card-body">
+      <h3>The ADHD &#x27;aha&#x27; moment</h3>
+      <blockquote>&ldquo;I just thought, this is just what I&#x27;m like. This is who I am. The core of my being is failure.&rdquo;</blockquote>
+      <div class="card-meta"><span class="badge" style="--badge:#3c5647">U</span><span>Understood</span></div>
+    </div>
+  </a>
+</article>
+<article class="concept-card" data-channel="YaleCourses" data-cats=""
+  data-hay="expand the pie before you split it let&#x27;s expand the pie before we fight and and maybe even better, let&#x27;s expand the pie before we split it. yalecourses negotiation psychology of negotiation ">
+  <a class="card-link" href="concepts/v0mycV8ovGQ-1.html">
+    <img class="thumb" src="assets/thumbs/v0mycV8ovGQ.jpg" alt="The Psychology of Negotiation: Q&amp;A with Barry Nalebuff and Daylian Cain" loading="lazy">
+    <div class="card-body">
+      <h3>Expand the pie before you split it</h3>
+      <blockquote>&ldquo;let&#x27;s expand the pie before we fight and and maybe even better, let&#x27;s expand the pie before we split it.&rdquo;</blockquote>
+      <div class="card-meta"><span class="badge" style="--badge:#3c5647">Y</span><span>YaleCourses</span></div>
+    </div>
+  </a>
+</article>
+<article class="concept-card" data-channel="Zoomology" data-cats="attractiveness"
+  data-hay="proportion beats size it doesn&#x27;t matter how big your muscles are. what matters is how big they are compared to your bone structure. zoomology attractiveness body proportions evolutionary psychology attractiveness &amp; appearance">
+  <a class="card-link" href="concepts/JCjw1v2xuhY-1.html">
+    <img class="thumb" src="assets/thumbs/JCjw1v2xuhY.jpg" alt="The Science Behind Your &quot;Size&quot;" loading="lazy">
+    <div class="card-body">
+      <h3>Proportion beats size</h3>
+      <blockquote>&ldquo;it doesn&#x27;t matter how big your muscles are. What matters is how big they are compared to your bone structure.&rdquo;</blockquote>
+      <div class="card-meta"><span class="badge" style="--badge:#3d5166">Z</span><span>Zoomology</span><span class="theme-chip">Attractiveness &amp; Appearance</span></div>
+    </div>
+  </a>
+</article>
+  </div>
+  <p id="empty" class="empty" hidden>Nothing matches &mdash; try another word.</p>
+</section>
+
+<section id="channels" class="directory">
+  <h2>Channel directory</h2>
+  <p class="section-note">These are the 50 channels. Each one has a folder in <code>research/</code>. Click a tile, and you see its transcripts and concepts.</p>
+  <div class="channel-grid">
+<a class="channel-tile" href="channels/zoomology.html">
+  <span class="badge" style="--badge:#3d5166">Z</span>
+  <span class="tile-name">Zoomology</span>
+  <span class="tile-cat">popular psychology</span>
+  <span class="tile-stats">120 transcripts &middot; 1 concept</span>
+</a>
+<a class="channel-tile" href="channels/psych2go.html">
+  <span class="badge" style="--badge:#3c5647">P</span>
+  <span class="tile-name">Psych2Go</span>
+  <span class="tile-cat">popular psychology</span>
+  <span class="tile-stats">66 transcripts &middot; 1 concept</span>
+</a>
+<a class="channel-tile" href="channels/the-school-of-life.html">
+  <span class="badge" style="--badge:#b98a2e">TS</span>
+  <span class="tile-name">The School of Life</span>
+  <span class="tile-cat">psychology &amp; philosophy</span>
+  <span class="tile-stats">12 transcripts &middot; 1 concept</span>
+</a>
+<a class="channel-tile" href="channels/pursuit-of-wonder.html">
+  <span class="badge" style="--badge:#b98a2e">PO</span>
+  <span class="tile-name">Pursuit of Wonder</span>
+  <span class="tile-cat">psychology essays</span>
+  <span class="tile-stats">10 transcripts &middot; 1 concept</span>
+</a>
+<a class="channel-tile" href="channels/academy-of-ideas.html">
+  <span class="badge" style="--badge:#3d5166">AO</span>
+  <span class="tile-name">Academy of Ideas</span>
+  <span class="tile-cat">psychology &amp; philosophy</span>
+  <span class="tile-stats">21 transcripts &middot; 3 concepts</span>
+</a>
+<a class="channel-tile" href="channels/healthygamergg.html">
+  <span class="badge" style="--badge:#3d5166">H</span>
+  <span class="tile-name">HealthyGamerGG</span>
+  <span class="tile-cat">psychiatry</span>
+  <span class="tile-stats">10 transcripts &middot; 1 concept</span>
+</a>
+<a class="channel-tile" href="channels/therapy-in-a-nutshell.html">
+  <span class="badge" style="--badge:#b98a2e">TI</span>
+  <span class="tile-name">Therapy in a Nutshell</span>
+  <span class="tile-cat">therapy</span>
+  <span class="tile-stats">9 transcripts &middot; 1 concept</span>
+</a>
+<a class="channel-tile" href="channels/dr-tracey-marks.html">
+  <span class="badge" style="--badge:#b98a2e">DT</span>
+  <span class="tile-name">Dr. Tracey Marks</span>
+  <span class="tile-cat">psychiatry</span>
+  <span class="tile-stats">10 transcripts &middot; 1 concept</span>
+</a>
+<a class="channel-tile" href="channels/medcircle.html">
+  <span class="badge" style="--badge:#b98a2e">M</span>
+  <span class="tile-name">MedCircle</span>
+  <span class="tile-cat">clinical psychology</span>
+  <span class="tile-stats">10 transcripts &middot; 1 concept</span>
+</a>
+<a class="channel-tile" href="channels/kati-morton.html">
+  <span class="badge" style="--badge:#b98a2e">KM</span>
+  <span class="tile-name">Kati Morton</span>
+  <span class="tile-cat">therapy</span>
+  <span class="tile-stats">10 transcripts &middot; 1 concept</span>
+</a>
+<a class="channel-tile" href="channels/patrick-teahan.html">
+  <span class="badge" style="--badge:#8a4b2a">PT</span>
+  <span class="tile-name">Patrick Teahan</span>
+  <span class="tile-cat">trauma therapy</span>
+  <span class="tile-stats">10 transcripts &middot; 1 concept</span>
+</a>
+<a class="channel-tile" href="channels/doctorramani.html">
+  <span class="badge" style="--badge:#3c5647">D</span>
+  <span class="tile-name">DoctorRamani</span>
+  <span class="tile-cat">clinical psychology</span>
+  <span class="tile-stats">19 transcripts &middot; 2 concepts</span>
+</a>
+<a class="channel-tile" href="channels/dr-julie.html">
+  <span class="badge" style="--badge:#8a4b2a">DJ</span>
+  <span class="tile-name">Dr Julie</span>
+  <span class="tile-cat">clinical psychology</span>
+  <span class="tile-stats">10 transcripts &middot; 1 concept</span>
+</a>
+<a class="channel-tile" href="channels/dr-scott-eilers.html">
+  <span class="badge" style="--badge:#3c5647">DS</span>
+  <span class="tile-name">Dr. Scott Eilers</span>
+  <span class="tile-cat">clinical psychology</span>
+  <span class="tile-stats">20 transcripts &middot; 1 concept</span>
+</a>
+<a class="channel-tile" href="channels/doctor-ali-mattu.html">
+  <span class="badge" style="--badge:#b98a2e">DA</span>
+  <span class="tile-name">Doctor Ali Mattu</span>
+  <span class="tile-cat">clinical psychology</span>
+  <span class="tile-stats">10 transcripts &middot; 1 concept</span>
+</a>
+<a class="channel-tile" href="channels/forrest-hanson.html">
+  <span class="badge" style="--badge:#b98a2e">FH</span>
+  <span class="tile-name">Forrest Hanson</span>
+  <span class="tile-cat">psychology podcast</span>
+  <span class="tile-stats">10 transcripts &middot; 2 concepts</span>
+</a>
+<a class="channel-tile" href="channels/psychology-with-dr-ana.html">
+  <span class="badge" style="--badge:#3c5647">PW</span>
+  <span class="tile-name">Psychology with Dr. Ana</span>
+  <span class="tile-cat">psychology</span>
+  <span class="tile-stats">10 transcripts &middot; 1 concept</span>
+</a>
+<a class="channel-tile" href="channels/dr-g-explains.html">
+  <span class="badge" style="--badge:#8a4b2a">DG</span>
+  <span class="tile-name">Dr. G Explains</span>
+  <span class="tile-cat">psychology</span>
+  <span class="tile-stats">10 transcripts &middot; 1 concept</span>
+</a>
+<a class="channel-tile" href="channels/the-netflix-psychologist.html">
+  <span class="badge" style="--badge:#3c5647">TN</span>
+  <span class="tile-name">The Netflix Psychologist</span>
+  <span class="tile-cat">clinical psychology</span>
+  <span class="tile-stats">36 transcripts &middot; 1 concept</span>
+</a>
+<a class="channel-tile" href="channels/dr-todd-grande.html">
+  <span class="badge" style="--badge:#b98a2e">DT</span>
+  <span class="tile-name">Dr. Todd Grande</span>
+  <span class="tile-cat">mental health</span>
+  <span class="tile-stats">10 transcripts &middot; 1 concept</span>
+</a>
+<a class="channel-tile" href="channels/doc-snipes.html">
+  <span class="badge" style="--badge:#7d2e20">DS</span>
+  <span class="tile-name">Doc Snipes</span>
+  <span class="tile-cat">counseling</span>
+  <span class="tile-stats">22 transcripts &middot; 2 concepts</span>
+</a>
+<a class="channel-tile" href="channels/understood.html">
+  <span class="badge" style="--badge:#3c5647">U</span>
+  <span class="tile-name">Understood</span>
+  <span class="tile-cat">learning differences</span>
+  <span class="tile-stats">10 transcripts &middot; 1 concept</span>
+</a>
+<a class="channel-tile" href="channels/crashcourse.html">
+  <span class="badge" style="--badge:#7d2e20">C</span>
+  <span class="tile-name">CrashCourse</span>
+  <span class="tile-cat">psychology course</span>
+  <span class="tile-stats">23 transcripts &middot; 1 concept</span>
+</a>
+<a class="channel-tile" href="channels/practical-psychology.html">
+  <span class="badge" style="--badge:#5c3a5e">PP</span>
+  <span class="tile-name">Practical Psychology</span>
+  <span class="tile-cat">psychology</span>
+  <span class="tile-stats">8 transcripts &middot; 1 concept</span>
+</a>
+<a class="channel-tile" href="channels/psychology-unlocked.html">
+  <span class="badge" style="--badge:#7d2e20">PU</span>
+  <span class="tile-name">Psychology Unlocked</span>
+  <span class="tile-cat">psychology education</span>
+  <span class="tile-stats">28 transcripts &middot; 1 concept</span>
+</a>
+<a class="channel-tile" href="channels/the-cognitive-psychologist.html">
+  <span class="badge" style="--badge:#3d5166">TC</span>
+  <span class="tile-name">The Cognitive Psychologist</span>
+  <span class="tile-cat">cognitive psychology</span>
+  <span class="tile-stats">9 transcripts &middot; 1 concept</span>
+</a>
+<a class="channel-tile" href="channels/psych-boost.html">
+  <span class="badge" style="--badge:#b98a2e">PB</span>
+  <span class="tile-name">Psych Boost</span>
+  <span class="tile-cat">psychology education</span>
+  <span class="tile-stats">10 transcripts &middot; 1 concept</span>
+</a>
+<a class="channel-tile" href="channels/psychtoons.html">
+  <span class="badge" style="--badge:#7d2e20">P</span>
+  <span class="tile-name">PsychToons</span>
+  <span class="tile-cat">popular psychology</span>
+  <span class="tile-stats">10 transcripts &middot; 1 concept</span>
+</a>
+<a class="channel-tile" href="channels/apex-psychology.html">
+  <span class="badge" style="--badge:#3d5166">AP</span>
+  <span class="tile-name">Apex Psychology</span>
+  <span class="tile-cat">popular psychology</span>
+  <span class="tile-stats">20 transcripts &middot; 3 concepts</span>
+</a>
+<a class="channel-tile" href="channels/5-minute-psych.html">
+  <span class="badge" style="--badge:#3d5166">5P</span>
+  <span class="tile-name">5-Minute Psych</span>
+  <span class="tile-cat">psychology education</span>
+  <span class="tile-stats">23 transcripts &middot; 4 concepts</span>
+</a>
+<a class="channel-tile" href="channels/psychology-exposed.html">
+  <span class="badge" style="--badge:#3d5166">PE</span>
+  <span class="tile-name">Psychology Exposed</span>
+  <span class="tile-cat">psychology education</span>
+  <span class="tile-stats">10 transcripts &middot; 1 concept</span>
+</a>
+<a class="channel-tile" href="channels/jung-at-night.html">
+  <span class="badge" style="--badge:#8a4b2a">JA</span>
+  <span class="tile-name">Jung at Night</span>
+  <span class="tile-cat">Jungian psychology</span>
+  <span class="tile-stats">44 transcripts &middot; 1 concept</span>
+</a>
+<a class="channel-tile" href="channels/this-jungian-life.html">
+  <span class="badge" style="--badge:#7d2e20">TJ</span>
+  <span class="tile-name">This Jungian Life</span>
+  <span class="tile-cat">Jungian psychology</span>
+  <span class="tile-stats">10 transcripts &middot; 1 concept</span>
+</a>
+<a class="channel-tile" href="channels/dr-thomas-smithyman.html">
+  <span class="badge" style="--badge:#b98a2e">DT</span>
+  <span class="tile-name">Dr Thomas Smithyman</span>
+  <span class="tile-cat">psychology</span>
+  <span class="tile-stats">10 transcripts &middot; 3 concepts</span>
+</a>
+<a class="channel-tile" href="channels/psychology-simplified.html">
+  <span class="badge" style="--badge:#8a4b2a">PS</span>
+  <span class="tile-name">Psychology Simplified</span>
+  <span class="tile-cat">popular psychology</span>
+  <span class="tile-stats">10 transcripts &middot; 1 concept</span>
+</a>
+<a class="channel-tile" href="channels/thynksee.html">
+  <span class="badge" style="--badge:#3d5166">T</span>
+  <span class="tile-name">Thynksee</span>
+  <span class="tile-cat">popular psychology</span>
+  <span class="tile-stats">10 transcripts &middot; 1 concept</span>
+</a>
+<a class="channel-tile" href="channels/dr-maika-steinborn.html">
+  <span class="badge" style="--badge:#3c5647">DM</span>
+  <span class="tile-name">Dr. Maika Steinborn</span>
+  <span class="tile-cat">psychology</span>
+  <span class="tile-stats">10 transcripts &middot; 1 concept</span>
+</a>
+<a class="channel-tile" href="channels/the-hungry-psychologist.html">
+  <span class="badge" style="--badge:#5c3a5e">TH</span>
+  <span class="tile-name">The Hungry Psychologist</span>
+  <span class="tile-cat">psychology</span>
+  <span class="tile-stats">10 transcripts &middot; 2 concepts</span>
+</a>
+<a class="channel-tile" href="channels/dr-josef.html">
+  <span class="badge" style="--badge:#3c5647">DJ</span>
+  <span class="tile-name">Dr. Josef</span>
+  <span class="tile-cat">psychiatry</span>
+  <span class="tile-stats">10 transcripts &middot; 1 concept</span>
+</a>
+<a class="channel-tile" href="channels/jimmy-on-relationships.html">
+  <span class="badge" style="--badge:#7d2e20">JO</span>
+  <span class="tile-name">Jimmy on Relationships</span>
+  <span class="tile-cat">relationship psychology</span>
+  <span class="tile-stats">10 transcripts &middot; 1 concept</span>
+</a>
+<a class="channel-tile" href="channels/adhd-chatter-podcast.html">
+  <span class="badge" style="--badge:#7d2e20">AC</span>
+  <span class="tile-name">ADHD Chatter Podcast</span>
+  <span class="tile-cat">ADHD</span>
+  <span class="tile-stats">20 transcripts &middot; 1 concept</span>
+</a>
+<a class="channel-tile" href="channels/dr-judith-johnson.html">
+  <span class="badge" style="--badge:#3c5647">DJ</span>
+  <span class="tile-name">Dr Judith Johnson</span>
+  <span class="tile-cat">clinical psychology</span>
+  <span class="tile-stats">10 transcripts &middot; 1 concept</span>
+</a>
+<a class="channel-tile" href="channels/beck-institute-for-cognitive-behavior-therapy.html">
+  <span class="badge" style="--badge:#7d2e20">BI</span>
+  <span class="tile-name">Beck Institute for Cognitive Behavior Therapy</span>
+  <span class="tile-cat">CBT</span>
+  <span class="tile-stats">20 transcripts &middot; 1 concept</span>
+</a>
+<a class="channel-tile" href="channels/phoenix-trauma-center-dr-scott-giacomucci.html">
+  <span class="badge" style="--badge:#3c5647">PT</span>
+  <span class="tile-name">Phoenix Trauma Center &amp; Dr Scott Giacomucci</span>
+  <span class="tile-cat">trauma therapy</span>
+  <span class="tile-stats">10 transcripts &middot; 1 concept</span>
+</a>
+<a class="channel-tile" href="channels/normalize-therapy.html">
+  <span class="badge" style="--badge:#7d2e20">NT</span>
+  <span class="tile-name">Normalize therapy.</span>
+  <span class="tile-cat">therapy</span>
+  <span class="tile-stats">10 transcripts &middot; 1 concept</span>
+</a>
+<a class="channel-tile" href="channels/inspire-and-thrive.html">
+  <span class="badge" style="--badge:#8a4b2a">IA</span>
+  <span class="tile-name">Inspire and Thrive</span>
+  <span class="tile-cat">popular psychology</span>
+  <span class="tile-stats">10 transcripts &middot; 1 concept</span>
+</a>
+<a class="channel-tile" href="channels/dr-abigail-pamich.html">
+  <span class="badge" style="--badge:#3d5166">DA</span>
+  <span class="tile-name">Dr Abigail Pamich</span>
+  <span class="tile-cat">clinical psychology</span>
+  <span class="tile-stats">10 transcripts &middot; 1 concept</span>
+</a>
+<a class="channel-tile" href="channels/mit-opencourseware.html">
+  <span class="badge" style="--badge:#7d2e20">MO</span>
+  <span class="tile-name">MIT OpenCourseWare</span>
+  <span class="tile-cat">academic (psych lectures only)</span>
+  <span class="tile-stats">7 transcripts &middot; 1 concept</span>
+</a>
+<a class="channel-tile" href="channels/yalecourses.html">
+  <span class="badge" style="--badge:#3c5647">Y</span>
+  <span class="tile-name">YaleCourses</span>
+  <span class="tile-cat">academic (psych lectures only)</span>
+  <span class="tile-stats">10 transcripts &middot; 1 concept</span>
+</a>
+<a class="channel-tile" href="channels/lisa-feldman-barrett.html">
+  <span class="badge" style="--badge:#5c3a5e">LF</span>
+  <span class="tile-name">Lisa Feldman Barrett</span>
+  <span class="tile-cat">affective science</span>
+  <span class="tile-stats">38 transcripts &middot; 2 concepts</span>
+</a>
+  </div>
+</section>
+
+</main>
+<footer class="colophon">
+  <p>Transcripts were collected with the IDE's <code>youtube</code> tool.
+  Quotes are verbatim from the channels' captions. I cleaned punctuation, nothing else. Auto-captions may contain errors.
+  Every sentence in a concept entry names its channel. If a claim has no channel, it is mine, and I say so.</p>
+  <p><strong>This is education, not therapy.</strong> Nothing here replaces a licensed professional.
+  If you own this content and want it corrected or removed, open an issue at
+  <a href="https://github.com/WilliamsIsaacMann/psychology-library/issues">github.com/WilliamsIsaacMann/psychology-library</a> and it will be handled promptly.</p>
+</footer>
+<script src="assets/app.js"></script>
+</body>
+</html>

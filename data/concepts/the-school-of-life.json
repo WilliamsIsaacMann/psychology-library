@@ -1,0 +1,15 @@
+[
+  {
+    "channel": "The School of Life",
+    "videoId": "2KHOHfz6W5Y",
+    "title": "The gap between face and self",
+    "quote": "To be human is to suffer from an unbridgeable gap between what's going on inside us and what our faces make apparent to others.",
+    "more": [
+      "We often don't feel that our face accurately represents who we are.",
+      "If we know from the inside just how far we are from how we look, we can extend similar leeway to other people.",
+      "Love often begins with someone liking our face... but the more we're close to someone, the less we care about what they actually look like."
+    ],
+    "tags": ["identity", "appearance", "self-perception"],
+    "diagram": {"kind": "spectrum", "labels": ["how we look", "who we are", "the unbridgeable gap"], "caption": "The disjuncture the channel describes"}
+  }
+]

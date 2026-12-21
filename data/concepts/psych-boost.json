@@ -1,0 +1,14 @@
+[
+  {
+    "channel": "Psych Boost",
+    "videoId": "J0-QrMXCmQ8",
+    "title": "Fear of failure in the classroom",
+    "quote": "how does a fear of failure show itself in students? So I think it's generally their behaviors and what you see in the classroom.",
+    "more": [
+      "The most obvious one will be that if you're having a class discussion, they just won't participate in the discussion. So, they won't put their hand up.",
+      "Sometimes just the getting started. So, you know, you can sit you give them a task and they sit there and they just don't do the task even if it's a really low stakes"
+    ],
+    "tags": ["education", "failure", "resilience"],
+    "diagram": {"kind": "flow", "labels": ["Fear of failure", "Avoidance", "Less learning"], "caption": "The pattern the channel describes"}
+  }
+]

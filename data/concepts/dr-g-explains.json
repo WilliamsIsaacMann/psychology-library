@@ -1,0 +1,20 @@
+[
+  {
+    "channel": "Dr. G Explains",
+    "videoId": "VXkl3i0hhjE",
+    "sections": [
+      {"heading": "Blink rate", "paras": ["One thing we're already seeing in terms of body language, and you're going to see this throughout the hearing, is that Jensen Huang does tend to blink a lot, and that suggests stress."]},
+      {"heading": "Hands", "paras": ["When people are feeling really open, when they're feeling really emphatic, we do tend to see both hands come up. When someone is speaking with one hand, we tend to think of that as being more prepared."]},
+      {"heading": "Eyebrows", "paras": ["When somebody really wants you to hear something, we raise our eyebrows."]}
+    ],
+    "theme": "social-reading",
+    "title": "Blink rate as a stress signal",
+    "quote": "one thing we're already seeing in terms of body language, and you're going to see this throughout the hearing, is that Jensen Huang does tend to blink a lot, and that suggests stress.",
+    "more": [
+      "When people are feeling really open, when they're feeling really emphatic, we do tend to see both hands come up. When someone is speaking with one hand, we tend to think of that as being more prepared.",
+      "When somebody really wants you to hear something, we raise our eyebrows."
+    ],
+    "tags": ["body language", "stress", "analysis"],
+    "diagram": {"kind": "triangle", "labels": ["Blink rate", "Hand use", "Eyebrows"], "caption": "Signals the channel reads in the hearing"}
+  }
+]

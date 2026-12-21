@@ -1,0 +1,15 @@
+[
+  {
+    "channel": "Academy of Ideas",
+    "videoId": "-i_Q27WtMMM",
+    "title": "Archetypes as forces of history",
+    "quote": "According to Carl Jung, the primary forces which shape history are not cultural, economic, or political, but psychological.",
+    "more": [
+      "Specifically, he believed that the archetypes, the unconscious forces that organize the psyche of man and pattern his behavior, are the key factors that shape the rise and fall, vitality and decay, of civilizations.",
+      "\"The archetypes are the great decisive forces, they bring about the real events.\" Carl Jung, Tavistock Lectures",
+      "under certain social and environmental conditions, specifically, periods of mass insecurity, confusion, anxiety, or fear, dormant archetypes can become activated in the unconscious"
+    ],
+    "tags": ["Jung", "archetypes", "history"],
+    "diagram": {"kind": "layers", "labels": ["Conscious", "Personal unconscious", "Collective unconscious"], "caption": "Layers of the psyche as Jung described them (per the channel)"}
+  }
+]

@@ -1,0 +1,14 @@
+[
+  {
+    "channel": "Apex Psychology",
+    "videoId": "3W_6Jn7TReQ",
+    "title": "The rat king",
+    "quote": "a rat king is an extremely rare, extremely gross phenomenon where a group of rats, usually black rats, end up with their tails tightly knotted together into one tangled ball.",
+    "more": [
+      "The more they panic, the tighter the knot gets pulled.",
+      "Back in 17th and 18th century Europe, a rat king was seen as a truly terrible omen."
+    ],
+    "tags": ["folklore", "phenomena"],
+    "diagram": {"kind": "cycle", "labels": ["Rats huddle for warmth", "Tails stick together", "Panic tightens the knot"], "caption": "The tangle loop"}
+  }
+]

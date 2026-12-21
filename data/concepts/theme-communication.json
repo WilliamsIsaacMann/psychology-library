@@ -1,0 +1,33 @@
+[
+  {
+    "channel": "Forrest Hanson",
+    "videoId": "KCYM9J7QKMg",
+    "theme": "communication",
+    "title": "Say what you want, directly",
+    "quote": "So much of what we're working toward here is being able to say what you want. Directly.",
+    "more": [
+      "When I see you in distress, a really easy way to move you out of distress is to provide the solution to your problem.",
+      "People lose touch with the being behind the eyes in the other person."
+    ],
+    "tags": ["needs", "conflict", "relationships"],
+    "diagram": {"kind": "spectrum", "labels": ["fixing", "feeling", "what actually helps"], "caption": "The distinction the episode draws"}
+  },
+  {
+    "channel": "Doc Snipes",
+    "videoId": "cwgRdKY8dbg",
+    "sections": [
+      {"heading": "What assertiveness is", "paras": ["Assertiveness means stating your feelings, wants, and needs clearly, with ownership, and with conviction.", "I'm putting my cards on the table."]},
+      {"heading": "Why it matters", "paras": ["It increases our self-esteem, how we feel about ourselves.", "If we don't let people know what our goals are, they can't support us in moving toward those goals."]},
+      {"heading": "The fine line", "paras": ["Assertive behavior may not be appropriate in all workplaces or situations.", "Some organizational and national cultures may view assertive behavior as rude or even offensive."]}
+    ],
+    "theme": "communication",
+    "title": "Assertiveness: cards on the table",
+    "quote": "Assertiveness means stating your feelings, wants, and needs clearly, with ownership, and with conviction.",
+    "more": [
+      "I'm putting my cards on the table.",
+      "If we don't let people know what our goals are, they can't support us in moving toward those goals."
+    ],
+    "tags": ["assertiveness", "boundaries", "communication"],
+    "diagram": {"kind": "spectrum", "labels": ["passive", "assertive", "aggressive"], "caption": "Where assertiveness sits"}
+  }
+]

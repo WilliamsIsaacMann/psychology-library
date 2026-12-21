@@ -1,0 +1,64 @@
+[
+  {
+    "channel": "Academy of Ideas",
+    "videoId": "wioN1ApaFIY",
+    "sections": [
+      {"heading": "The misconception", "paras": ["A common misconception is that charismatic people are extroverted and always the life of the party."]},
+      {"heading": "The rule", "paras": ["Most people like to talk about themselves.", "Talk to a man about himself and he will listen for hours."]},
+      {"heading": "The practice", "paras": ["In following this rule and asking people questions about their past, their experiences, their hobbies, their goals, and their likes, people will perceive us as warm and likable."]}
+    ],
+    "theme": "power",
+    "title": "The cardinal rule of conversation",
+    "quote": "Don't try to impress people. Let them impress you, and they will love you for it.",
+    "more": [
+      "Most people like to talk about themselves.",
+      "What matters more to our charisma is not whether we are extroverted or introverted, but whether we follow the cardinal rule of conversation."
+    ],
+    "tags": ["charisma", "conversation", "social power"],
+    "diagram": {"kind": "cycle", "labels": ["Ask about them", "They feel warmth", "They like you"], "caption": "The loop behind the rule"}
+  },
+  {
+    "channel": "Academy of Ideas",
+    "videoId": "lTbOCgA4Nyg",
+    "theme": "power",
+    "title": "Conceal wisdom behind the mask of mediocrity",
+    "quote": "I have always observed that to succeed in the world one should appear like a fool but be wise.",
+    "more": [
+      "Every profound spirit needs a mask: moreover, around every profound spirit a mask is continually growing",
+      "Mediocrity is the happiest mask which the superior mind can wear, because it does not lead the great majority - that is, the mediocre - to think that there is any disguise."
+    ],
+    "tags": ["wisdom", "strategy", "social power"],
+    "diagram": {"kind": "layers", "labels": ["Mask (foolishness, modesty, humor)", "Wisdom beneath"], "caption": "The strategy the channel examines"}
+  },
+  {
+    "channel": "5-Minute Psych",
+    "videoId": "k8_E14YK-bk",
+    "theme": "power",
+    "title": "Conformity and obedience",
+    "quote": "The power of others to influence us is even more obvious with conformity when we adjust what we do or think to line up with what the group is doing or thinking.",
+    "more": [
+      "When experts were asked to predict this, they said less than 1% would do that, but surprisingly, 65% of people obeyed to the highest level.",
+      "Normative social influence or they didn't want to go against the group. They knew the group said the wrong thing, but they cared more about the group than being right."
+    ],
+    "tags": ["conformity", "obedience", "Milgram"],
+    "diagram": {"kind": "triangle", "labels": ["Normative influence", "Informational influence", "Conformity"], "caption": "The two reasons people conform"}
+  },
+  {
+    "channel": "DoctorRamani",
+    "videoId": "-D6CiNFoS6w",
+    "sections": [
+      {"heading": "The situation", "paras": ["I was also tired so I was vulnerable with them and boy did that backfire"]},
+      {"heading": "Radical acceptance", "paras": ["The word should is a very dangerous word in this landscape"]},
+      {"heading": "The payoff", "paras": ["I left that relief and lightness that comes from truly understanding what someone is about and then living in that reality."]}
+    ],
+    "theme": "power",
+    "title": "Being tactical with a narcissist",
+    "quote": "I could get tactical and be very clear about what do I need and I laid it all out and then be very clear on what these folks could do for me and what they could not",
+    "more": [
+      "Radical acceptance right and it's so uncomfortable",
+      "The word should is a very dangerous word in this landscape"
+    ],
+    "tags": ["narcissism", "strategy", "boundaries"],
+    "diagram": {"kind": "flow", "labels": ["What I need", "What they can give", "Radical acceptance"], "caption": "The tactical sequence the channel describes"}
+  }
+]

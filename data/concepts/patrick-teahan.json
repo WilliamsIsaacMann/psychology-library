@@ -1,0 +1,15 @@
+[
+  {
+    "channel": "Patrick Teahan",
+    "videoId": "xzGG9F3FMfw",
+    "theme": "communication",
+    "title": "A good therapist is like a good mechanic",
+    "quote": "it's sort of finding one is a lot like the experience of finding a good mechanic.",
+    "more": [
+      "a good mechanic, sort of like a therapist, knows how to manage your emotions and knows how to be honest with you and also knows how to be compassionate",
+      "what I'm getting at is you can't go to every therapist and experience the same kind of hopefully general good enough treatment."
+    ],
+    "tags": ["therapy", "therapeutic relationship"],
+    "diagram": {"kind": "triangle", "labels": ["Trust", "Honesty", "Compassion"], "caption": "What the channel says a good therapist, like a good mechanic, provides"}
+  }
+]

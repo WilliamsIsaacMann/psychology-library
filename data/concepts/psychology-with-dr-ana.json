@@ -1,0 +1,14 @@
+[
+  {
+    "channel": "Psychology with Dr. Ana",
+    "videoId": "wV7hSnv7RX0",
+    "title": "Antisocial personality disorder, in a patient's words",
+    "quote": "I guess I see people as not really people. I see them as what they can offer.",
+    "more": [
+      "I just thought people around me were really stupid. I didn't think that the problem was me.",
+      "Never trust people's words, trust their actions."
+    ],
+    "tags": ["ASPD", "psychopathy", "interview"],
+    "diagram": {"kind": "triangle", "labels": ["Callousness", "Manipulation", "Impulsivity"], "caption": "Traits discussed in the interview"}
+  }
+]

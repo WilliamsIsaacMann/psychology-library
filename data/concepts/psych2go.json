@@ -1,0 +1,15 @@
+[
+  {
+    "channel": "Psych2Go",
+    "videoId": "zv6pH7-RcYE",
+    "title": "The triangle of love",
+    "quote": "Sternberg proposed the triangular theory of love, which describes three important components, intimacy, passion, and commitment.",
+    "more": [
+      "Intimacy is emotional closeness. It's when you feel comfortable opening up and sharing personal experiences with someone.",
+      "Passion involves romantic attraction, physical desire, and excitement. And commitment is the decision to maintain a relationship over time.",
+      "Remember, emotional closeness doesn't automatically mean romantic attraction. You can care deeply about someone without wanting to date them."
+    ],
+    "tags": ["love", "relationships", "Sternberg"],
+    "diagram": {"kind": "triangle", "labels": ["Intimacy", "Passion", "Commitment"], "caption": "Sternberg's three components, as summarized by Psych2Go"}
+  }
+]

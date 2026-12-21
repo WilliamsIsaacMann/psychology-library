@@ -1,0 +1,14 @@
+[
+  {
+    "channel": "Forrest Hanson",
+    "videoId": "5v4b53RGv0E",
+    "title": "Antidepressants as a tool, not a cure",
+    "quote": "We should think of the antidepressant as a tool that is available to us, and it's a tool that comes with certain risks. We should not be scared of medication, but we should also not take it casually.",
+    "more": [
+      "We should not think of it as a benign, harmless substance, and we should treat it with respect.",
+      "You have to look at what's going on in my life, what's going on in terms of my behaviors, and try to address and fix those areas that are deficient or lacking."
+    ],
+    "tags": ["antidepressants", "depression", "medication"],
+    "diagram": {"kind": "spectrum", "labels": ["scared of it", "casual about it", "respect"], "caption": "The stance the channel recommends"}
+  }
+]
