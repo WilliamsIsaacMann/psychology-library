@@ -594,6 +594,18 @@ STYLE_LINK = '<link rel="stylesheet" href="{prefix}assets/style.css">'
 
 SITE_URL = "https://williamsisaacmann.github.io/psychology-library/"
 
+# Set once a GoatCounter account exists (30-second signup at goatcounter.com), e.g. "conceptlibrary".
+GOATCOUNTER_CODE = ""
+
+
+def analytics_tag():
+    if not GOATCOUNTER_CODE:
+        return ""
+    return (
+        f'<script data-goatcounter="https://{GOATCOUNTER_CODE}.goatcounter.com/count" '
+        'async src="//gc.zgo.at/count.js"></script>'
+    )
+
 
 def page(title, body, prefix="", description="A local library of psychology concepts. The channels that teach them speak in their own words.",
          url_path="", og_image="assets/covers/library.jpg"):
@@ -640,6 +652,7 @@ def page(title, body, prefix="", description="A local library of psychology conc
   <a href="https://github.com/WilliamsIsaacMann/psychology-library/issues">github.com/WilliamsIsaacMann/psychology-library</a> and it will be handled promptly.</p>
 </footer>
 <script src="{prefix}assets/app.js"></script>
+{analytics_tag()}
 </body>
 </html>
 """
