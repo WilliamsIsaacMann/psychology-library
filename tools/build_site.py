@@ -594,8 +594,8 @@ STYLE_LINK = '<link rel="stylesheet" href="{prefix}assets/style.css">'
 
 SITE_URL = "https://williamsisaacmann.github.io/psychology-library/"
 
-# Set once a GoatCounter account exists (30-second signup at goatcounter.com), e.g. "conceptlibrary".
-GOATCOUNTER_CODE = ""
+# GoatCounter site code (account: asd1281yss.goatcounter.com, owner itamioa743@gmail.com).
+GOATCOUNTER_CODE = "asd1281yss"
 
 
 def analytics_tag():
