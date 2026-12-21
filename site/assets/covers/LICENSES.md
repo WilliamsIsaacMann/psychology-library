@@ -17,3 +17,4 @@
 - `appearing-handsome.jpg` - File:Africanus.jpg - Public domain - https://commons.wikimedia.org/wiki/File:Africanus.jpg
 - `guides.jpg` - File:Book of Hours (Use of Metz) Fol. 27r, Decorated Initials.tif - Public domain - https://commons.wikimedia.org/wiki/File:Book_of_Hours_(Use_of_Metz)_Fol._27r,_Decorated_Initials.tif
 - attracting-boys.jpg, gifting.jpg, steering-conversations.jpg - re-encoded copies of the section images of the same names (see site/assets/sections/LICENSES.md)
+- `getting-friends.jpg` - REPLACED newspaper scan -> File:Fun, Family and Friends; 22nd Marine Expeditionary Unit Hosts Family Day DVIDS165786.jpg - Public domain - https://commons.wikimedia.org/wiki/File:Fun,_Family_and_Friends;_22nd_Marine_Expeditionary_Unit_Hosts_Family_Day_DVIDS165786.jpg
