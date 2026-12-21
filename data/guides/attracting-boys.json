@@ -26,7 +26,14 @@
     "The process test: after talking to you, does the other person know one true thing about you and feel one thing was heard from them?",
     "What attraction is not: a scoreboard of compliments. What it is: they choose to keep talking when they could leave."
    ],
-   "cover": "assets/sections/attracting-boys-1.jpg"
+   "cover": "assets/sections/attracting-boys-1.jpg",
+   "videos": [
+    {
+     "videoId": "MR_X75FOY0w",
+     "channel": "Dr Thomas Smithyman",
+     "title": ""
+    }
+   ]
   },
   {
    "heading": "Where you meet matters more than your opening line",
@@ -53,7 +60,14 @@
     "One month of hellos beats one perfect night of cold approaches.",
     "The similarity test: can you name three things you both genuinely care about? If not, you are just physically near, not actually meeting."
    ],
-   "cover": "assets/sections/attracting-boys-2.jpg"
+   "cover": "assets/sections/attracting-boys-2.jpg",
+   "videos": [
+    {
+     "videoId": "Etj_nQ1uCIo",
+     "channel": "5-Minute Psych",
+     "title": ""
+    }
+   ]
   },
   {
    "heading": "Signals and approachability",
@@ -76,7 +90,14 @@
     "Give a hook: wear or carry something that invites a question - a book, a sticker, a terrible hat.",
     "Ask about something they chose (their jacket, their dog, their playlist), not something they cannot change."
    ],
-   "cover": "assets/sections/attracting-boys-3.jpg"
+   "cover": "assets/sections/attracting-boys-3.jpg",
+   "videos": [
+    {
+     "videoId": "How to Cultivate Charisma – Become Socially Powerful",
+     "channel": "Academy of Ideas",
+     "title": ""
+    }
+   ]
   },
   {
    "heading": "Making the first move",
@@ -105,7 +126,19 @@
     "If the answer is no, say 'no problem, enjoy your evening' and mean it. That is the whole move.",
     "The practice drill: make 20 small low-stakes asks, and notice you are still alive after each one."
    ],
-   "cover": "assets/sections/attracting-boys-4.jpg"
+   "cover": "assets/sections/attracting-boys-4.jpg",
+   "videos": [
+    {
+     "videoId": "BauKaB8Nd3I",
+     "channel": "Dr Thomas Smithyman",
+     "title": ""
+    },
+    {
+     "videoId": "MD84ct2_2Uo",
+     "channel": "Therapy in a Nutshell",
+     "title": ""
+    }
+   ]
   },
   {
    "heading": "Conversation chemistry",
@@ -134,7 +167,24 @@
     "Ratio: they talk, you talk, they talk - not four minutes of you.",
     "End on a high point with a concrete next step, not when the conversation dies."
    ],
-   "cover": "assets/sections/attracting-boys-5.jpg"
+   "cover": "assets/sections/attracting-boys-5.jpg",
+   "videos": [
+    {
+     "videoId": "How to Cultivate Charisma – Become Socially Powerful",
+     "channel": "Academy of Ideas",
+     "title": ""
+    },
+    {
+     "videoId": "MR_X75FOY0w",
+     "channel": "Dr Thomas Smithyman",
+     "title": ""
+    },
+    {
+     "videoId": "KCYM9J7QKMg",
+     "channel": "Forrest Hanson",
+     "title": ""
+    }
+   ]
   },
   {
    "heading": "What turns people off",
@@ -163,7 +213,19 @@
     "Turn-off: a persona that never breaks. Turn-on: one honest admission, such as 'I was nervous' - said once, not as a plea.",
     "Turn-off: treating them as a prize to be won. Turn-on: treating them as a person you are getting to know."
    ],
-   "cover": "assets/sections/attracting-boys-6.jpg"
+   "cover": "assets/sections/attracting-boys-6.jpg",
+   "videos": [
+    {
+     "videoId": "MR_X75FOY0w",
+     "channel": "Dr Thomas Smithyman",
+     "title": ""
+    },
+    {
+     "videoId": "HBSnQSVdTic",
+     "channel": "Dr Thomas Smithyman",
+     "title": ""
+    }
+   ]
   },
   {
    "heading": "Consent and reading no",
@@ -192,7 +254,19 @@
     "If they say no: 'Thanks for being straight with me.' Then actually leave.",
     "Check your own consent too: do you want this, or do you want to be wanted?"
    ],
-   "cover": "assets/sections/attracting-boys-7.jpg"
+   "cover": "assets/sections/attracting-boys-7.jpg",
+   "videos": [
+    {
+     "videoId": "1fkR0GIH2Uk",
+     "channel": "Dr. Maika Steinborn",
+     "title": ""
+    },
+    {
+     "videoId": "zv6pH7-RcYE",
+     "channel": "Psych2Go",
+     "title": ""
+    }
+   ]
   },
   {
    "heading": "Confidence vs performance",
@@ -220,7 +294,19 @@
     "Drill ladder: ask a stranger the time; compliment someone wanting nothing back; invite someone for coffee.",
     "Say one true sentence about yourself in each new conversation, and survive it ten times."
    ],
-   "cover": "assets/sections/attracting-boys-8.jpg"
+   "cover": "assets/sections/attracting-boys-8.jpg",
+   "videos": [
+    {
+     "videoId": "HBSnQSVdTic",
+     "channel": "Dr Thomas Smithyman",
+     "title": ""
+    },
+    {
+     "videoId": "How to Cultivate Charisma – Become Socially Powerful",
+     "channel": "Academy of Ideas",
+     "title": ""
+    }
+   ]
   },
   {
    "heading": "Looks: a smaller piece than the internet says",
@@ -247,7 +333,19 @@
     "A cheap tee that fits beats a designer shirt that does not.",
     "Photos that show what you actually do beat a mirror selfie - same reason a real conversation beats a line."
    ],
-   "cover": "assets/sections/attracting-boys-9.jpg"
+   "cover": "assets/sections/attracting-boys-9.jpg",
+   "videos": [
+    {
+     "videoId": "JCjw1v2xuhY",
+     "channel": "Zoomology",
+     "title": ""
+    },
+    {
+     "videoId": "Etj_nQ1uCIo",
+     "channel": "5-Minute Psych",
+     "title": ""
+    }
+   ]
   }
  ]
 }

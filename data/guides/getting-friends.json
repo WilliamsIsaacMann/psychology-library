@@ -24,7 +24,14 @@
     "The formula: notice something shared, say it out loud, hand the ball back ('what brought you here?'), share something small of yours.",
     "On the 70% number: it is SECONDARY (Zoomology). The mechanism behind it is well supported - mere exposure and liking-from-proximity are classic findings."
    ],
-   "cover": "assets/sections/getting-friends-1.jpg"
+   "cover": "assets/sections/getting-friends-1.jpg",
+   "videos": [
+    {
+     "videoId": "How To Talk To Anyone Using Science",
+     "channel": "Zoomology",
+     "title": ""
+    }
+   ]
   },
   {
    "heading": "Win people one at a time",
@@ -43,7 +50,14 @@
     "At a party: instead of entertaining the circle, find the quiet one at the edge. One 20-minute conversation beats ten shallow ones.",
     "Follow up one-on-one: 'great meeting you all' versus 'you mentioned your thesis - how did the defense go?'"
    ],
-   "cover": "assets/sections/getting-friends-2.jpg"
+   "cover": "assets/sections/getting-friends-2.jpg",
+   "videos": [
+    {
+     "videoId": "How To Make Friends Using Science",
+     "channel": "Zoomology",
+     "title": ""
+    }
+   ]
   },
   {
    "heading": "Vibe: body first",
@@ -69,7 +83,14 @@
     "Mirroring gently: same energy level, same pace of speech - not copying gestures.",
     "The smile that reaches the eyes reads real; a mouth-only smile reads as a mask."
    ],
-   "cover": "assets/sections/getting-friends-3.jpg"
+   "cover": "assets/sections/getting-friends-3.jpg",
+   "videos": [
+    {
+     "videoId": "How To Make Friends Using Science",
+     "channel": "Zoomology",
+     "title": ""
+    }
+   ]
   },
   {
    "heading": "Never run out of things to say",
@@ -87,7 +108,14 @@
     "The answer-plus rule: never answer with one word. 'Work is good - I chased a bug all day and it was a missing comma. What do you do?'",
     "When stuck, ask for a story: 'what is the weirdest thing that happened to you this week?'"
    ],
-   "cover": "assets/sections/getting-friends-4.jpg"
+   "cover": "assets/sections/getting-friends-4.jpg",
+   "videos": [
+    {
+     "videoId": "How To Make Friends Using Science",
+     "channel": "Zoomology",
+     "title": ""
+    }
+   ]
   },
   {
    "heading": "Ask better questions",
@@ -110,7 +138,14 @@
     "Follow the energy: when someone talks faster or leans in, ask about THAT - 'wait, you built what?'",
     "The echo: 'I just got back from Japan' becomes 'Japan - what surprised you most?' (echo plus a specific question)."
    ],
-   "cover": "assets/sections/getting-friends-5.jpg"
+   "cover": "assets/sections/getting-friends-5.jpg",
+   "videos": [
+    {
+     "videoId": "How To Talk To Anyone Using Science",
+     "channel": "Zoomology",
+     "title": ""
+    }
+   ]
   },
   {
    "heading": "Go deeper: the 36 questions",
@@ -129,7 +164,14 @@
     "One 36-questions example: 'If you could change anything about how you were raised, what would it be?' - asked only after warmth exists.",
     "Pace rule: one level deeper per meeting, not per minute."
    ],
-   "cover": "assets/sections/getting-friends-6.jpg"
+   "cover": "assets/sections/getting-friends-6.jpg",
+   "videos": [
+    {
+     "videoId": "How To Talk To Anyone Using Science",
+     "channel": "Zoomology",
+     "title": ""
+    }
+   ]
   },
   {
    "heading": "Be the friend you'd want",

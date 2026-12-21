@@ -29,7 +29,14 @@
     "What the library does not claim: that looks do not matter. Smithyman says plainly that they do - they are just one piece.",
     "A drill: after your next meeting with someone, rate yourself on the three tracks (did I look put-together, was I warm, did I move the conversation closer?) instead of on a single score."
    ],
-   "cover": "assets/sections/appearing-handsome-1.jpg"
+   "cover": "assets/sections/appearing-handsome-1.jpg",
+   "videos": [
+    {
+     "videoId": "MR_X75FOY0w",
+     "channel": "Dr Thomas Smithyman",
+     "title": ""
+    }
+   ]
   },
   {
    "heading": "The honest gap: grooming, fit, hair, skin",
@@ -76,7 +83,14 @@
     "Do not skip cardio or sleep. The library has nothing on either, but they are the plain consensus for how your face and energy read.",
     "A proportion check in the mirror: front and side, shoulders relaxed, waist not sucked in. Judge the shape, not the number on the scale."
    ],
-   "cover": "assets/sections/appearing-handsome-3.jpg"
+   "cover": "assets/sections/appearing-handsome-3.jpg",
+   "videos": [
+    {
+     "videoId": "JCjw1v2xuhY",
+     "channel": "Zoomology",
+     "title": ""
+    }
+   ]
   },
   {
    "heading": "Your face is not your self",
@@ -97,7 +111,14 @@
     "When someone new gives you a flat look, remember the same gap is running in them. A flat face is often a bad day, not a bad opinion of you.",
     "Face care is a routine, not a verdict: wash, moisturize, sunscreen, sleep. The library covers none of that - that part is plain advice, not a finding."
    ],
-   "cover": "assets/sections/appearing-handsome-4.jpg"
+   "cover": "assets/sections/appearing-handsome-4.jpg",
+   "videos": [
+    {
+     "videoId": "2KHOHfz6W5Y",
+     "channel": "The School of Life",
+     "title": ""
+    }
+   ]
   },
   {
    "heading": "Familiarity does more than symmetry",
@@ -123,7 +144,14 @@
     "Do not mistake exposure for persistence. Repeated contact people enjoy is the mechanism; repeated contact they do not enjoy is just annoyance.",
     "Symmetry caveat: you cannot change your bone structure with a mirror, but you can change grooming, sleep and expression - the things that make a face read well."
    ],
-   "cover": "assets/sections/appearing-handsome-5.jpg"
+   "cover": "assets/sections/appearing-handsome-5.jpg",
+   "videos": [
+    {
+     "videoId": "Etj_nQ1uCIo",
+     "channel": "5-Minute Psych",
+     "title": ""
+    }
+   ]
   },
   {
    "heading": "First impressions are better than you think",
@@ -145,7 +173,14 @@
     "After the meeting, write down one thing the person said that you could follow up on. The follow-up is what turns a first impression into a second one.",
     "On the 70% figure: SECONDARY, from one channel. The direction - most first impressions are not disasters - matches ordinary experience."
    ],
-   "cover": "assets/sections/appearing-handsome-6.jpg"
+   "cover": "assets/sections/appearing-handsome-6.jpg",
+   "videos": [
+    {
+     "videoId": "BauKaB8Nd3I",
+     "channel": "Dr Thomas Smithyman",
+     "title": ""
+    }
+   ]
   },
   {
    "heading": "Warmth is the attractive trait",
@@ -171,7 +206,14 @@
     "Boundary check: warmth says 'I hear you'; it does not say 'anything you want'. You can be kind and still say no.",
     "A warm habit that costs nothing: use people's names once, remember one detail, bring it up next time."
    ],
-   "cover": "assets/sections/appearing-handsome-7.jpg"
+   "cover": "assets/sections/appearing-handsome-7.jpg",
+   "videos": [
+    {
+     "videoId": "MR_X75FOY0w",
+     "channel": "Dr Thomas Smithyman",
+     "title": ""
+    }
+   ]
   },
   {
    "heading": "Own what you are, mask off",
@@ -201,7 +243,14 @@
     "The mask audit: which parts of how you present are for you, and which are for an imagined audience? Keep the first. Be suspicious of the second.",
     "On the 'please broadly' line: being liked by everyone is usually bought by being known by no one."
    ],
-   "cover": "assets/sections/appearing-handsome-8.jpg"
+   "cover": "assets/sections/appearing-handsome-8.jpg",
+   "videos": [
+    {
+     "videoId": "HBSnQSVdTic",
+     "channel": "Dr Thomas Smithyman",
+     "title": ""
+    }
+   ]
   },
   {
    "heading": "Let them impress you",
@@ -223,7 +272,14 @@
     "Exit well: 'I liked this - let's continue it sometime' plus a specific next thing beats a vague 'we should hang out'.",
     "The simplest drill: in your next conversation, count how many questions you ask versus statements you make about yourself. Aim for more questions than statements."
    ],
-   "cover": "assets/sections/appearing-handsome-9.jpg"
+   "cover": "assets/sections/appearing-handsome-9.jpg",
+   "videos": [
+    {
+     "videoId": "How to Cultivate Charisma – Become Socially Powerful",
+     "channel": "Academy of Ideas",
+     "title": ""
+    }
+   ]
   }
  ]
 }

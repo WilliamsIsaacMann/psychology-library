@@ -592,8 +592,13 @@ def thumb_tag(video_id, alt, cls="thumb"):
 
 STYLE_LINK = '<link rel="stylesheet" href="{prefix}assets/style.css">'
 
+SITE_URL = "https://williamsisaacmann.github.io/psychology-library/"
 
-def page(title, body, prefix="", description="A local library of psychology concepts. The channels that teach them speak in their own words."):
+
+def page(title, body, prefix="", description="A local library of psychology concepts. The channels that teach them speak in their own words.",
+         url_path="", og_image="assets/covers/library.jpg"):
+    og_url = SITE_URL + url_path
+    og_img = SITE_URL + og_image.lstrip("/")
     return f"""<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -601,6 +606,13 @@ def page(title, body, prefix="", description="A local library of psychology conc
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{escape(title)}</title>
 <meta name="description" content="{escape(description)}">
+<meta property="og:title" content="{escape(title)}">
+<meta property="og:description" content="{escape(description)}">
+<meta property="og:type" content="website">
+<meta property="og:url" content="{escape(og_url)}">
+<meta property="og:image" content="{escape(og_img)}">
+<meta property="og:site_name" content="The Concept Library">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="{prefix}assets/style.css">
 </head>
 <body>
@@ -906,7 +918,7 @@ def build_guide_page(g, guides):
     for i, s in enumerate(g.get("sections", []), 1):
         heading = s.get("heading", "")
         toc_items.append(f'<li><a href="#s{i}">{escape(heading)}</a></li>')
-        parts = [f'<section class="guide-section" id="s{i}"><h2>{escape(heading)}</h2>']
+        parts = [f'<section class="guide-section" id="s{i}"><h2><span class="step-num">{i}</span>{escape(heading)}</h2>']
         for p in s.get("teach", []) + s.get("paras", []):
             parts.append(f"<p>{escape(p)}</p>")
         img = s.get("image")
@@ -925,7 +937,8 @@ def build_guide_page(g, guides):
                 f'<figure class="guide-image"><img src="../{escape(cover)}" alt="" loading="lazy"></figure>'
             )
         if s.get("examples"):
-            parts.append("<h3>Examples</h3><ul>" + "".join(f"<li>{escape(x)}</li>" for x in s["examples"]) + "</ul>")
+            items = "".join(f"<li>{escape(x)}</li>" for x in s["examples"])
+            parts.append(f'<div class="tips"><h3>Tips &amp; examples</h3><ul>{items}</ul></div>')
         if s.get("why"):
             parts.append("<h3>Why it works</h3>" + "".join(f"<p>{escape(p)}</p>" for p in s["why"]))
         if s.get("background"):
@@ -942,6 +955,19 @@ def build_guide_page(g, guides):
             parts.append("<ul>" + "".join(f"<li>{escape(x)}</li>" for x in s["list"]) + "</ul>")
         if s.get("diagram"):
             parts.append(render_diagram(s["diagram"]))
+        vids = s.get("videos") or []
+        if vids:
+            embeds = "".join(
+                f'<div class="video-embed"><iframe src="https://www.youtube-nocookie.com/embed/{escape(v["videoId"])}" '
+                f'title="{escape(v.get("title") or v.get("channel") or "source video")}" loading="lazy" '
+                f'allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>'
+                f'<p class="video-credit">{badge(v.get("channel", ""))} <span>{escape(v.get("channel", ""))}</span></p></div>'
+                for v in vids
+            )
+            parts.append(
+                f'<details class="source-videos"><summary>Watch the sources ({len(vids)})</summary>'
+                f'<div class="video-grid">{embeds}</div></details>'
+            )
         parts.append("</section>")
         sections.append("".join(parts))
     others = "".join(
@@ -962,7 +988,14 @@ def build_guide_page(g, guides):
 {''.join(sections)}
 <nav class="toc"><h2>More guides</h2><ul>{others}</ul></nav>
 """
-    return page(f'{g.get("title", "Guide")} - The Concept Library', body, prefix="../")
+    return page(
+        f'{g.get("title", "Guide")} - The Concept Library',
+        body,
+        prefix="../",
+        description=(g.get("subtitle") or g.get("intro") or "")[:300],
+        url_path=f'guides/{g.get("slug", "")}.html',
+        og_image=(cover.replace("../", "") if cover else "assets/covers/library.jpg"),
+    )
 
 
 def build_guides_index(guides, at_root=False):
@@ -1002,7 +1035,13 @@ def build_guides_index(guides, at_root=False):
 </section>
 <div class="guide-grid">{cards}</div>
 """
-    return page("Guides - The Concept Library", body, prefix=prefix)
+    return page(
+        "Guides - The Concept Library",
+        body,
+        prefix=prefix,
+        url_path="" if at_root else "guides/index.html",
+        og_image="assets/covers/guides.jpg",
+    )
 
 
 # ----------------------------------------------------------------- grammar book
@@ -1262,8 +1301,21 @@ def main():
     for c in concepts:
         ch = by_folder.get(c["channel"]) or {"folder": c["channel"]}
         (SITE / "concepts" / f"{c['id']}.html").write_text(build_concept_page(c, ch))
+    write_sitemap()
     print(f"built: {stats['concepts']} concepts, {stats['channels']} channels, "
           f"{stats['saved']} saved transcripts indexed")
+
+
+def write_sitemap():
+    urls = []
+    for f in sorted(SITE.rglob("*.html")):
+        rel = f.relative_to(SITE).as_posix()
+        urls.append(f"  <url><loc>{SITE_URL}{rel}</loc></url>")
+    xml = ('<?xml version="1.0" encoding="UTF-8"?>\n'
+           '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+           + "\n".join(urls) + "\n</urlset>\n")
+    (SITE / "sitemap.xml").write_text(xml)
+    (SITE / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {SITE_URL}sitemap.xml\n")
 
 
 APP_JS = """// Library filtering: search + channel select.
@@ -1474,6 +1526,15 @@ main { max-width: 1120px; margin: 0 auto; padding: 0 24px 72px; }
 .section-tile:hover { border-color: var(--ink); }
 .section-tile img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-bottom: 1px solid var(--line); filter: saturate(0.85); }
 .section-tile span { display: block; padding: 10px 14px; font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted); }
+.step-num { display: inline-flex; align-items: center; justify-content: center; min-width: 34px; height: 34px; margin-right: 12px; border-radius: 50%; background: color-mix(in srgb, var(--oxblood) 10%, transparent); border: 1px solid color-mix(in srgb, var(--oxblood) 45%, transparent); font-family: var(--sans); font-size: 15px; color: var(--oxblood); vertical-align: middle; }
+.tips { margin: 18px 0; padding: 14px 18px; background: color-mix(in srgb, var(--moss) 7%, var(--card)); border: 1px solid color-mix(in srgb, var(--moss) 35%, var(--line)); border-left: 3px solid var(--moss); border-radius: 3px; }
+.tips h3 { margin: 0 0 8px; color: var(--moss); font-style: normal; font-size: 12px; letter-spacing: 0.16em; text-transform: uppercase; }
+.tips ul { margin: 0; }
+.source-videos { margin: 20px 0; border: 1px solid var(--line); border-radius: 3px; background: var(--card); }
+.source-videos summary { cursor: pointer; padding: 10px 16px; font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--oxblood); }
+.video-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 16px; padding: 0 16px 16px; }
+.video-embed iframe { width: 100%; aspect-ratio: 16 / 9; border: 1px solid var(--line); display: block; }
+.video-credit { display: flex; align-items: center; gap: 8px; margin: 6px 0 0; font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); }
 
 /* front page entry cards + topics index */
 .entry-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 16px; padding: 28px 0 8px; }

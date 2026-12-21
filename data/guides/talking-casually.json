@@ -29,7 +29,19 @@
     "If someone clearly wants the ritual (weather, queue, 'how do you know the host'), give them the ritual cheerfully.",
     "With a friend who hates small talk, open with a real question instead: 'What's been eating your week?'"
    ],
-   "cover": "assets/sections/talking-casually-1.jpg"
+   "cover": "assets/sections/talking-casually-1.jpg",
+   "videos": [
+    {
+     "videoId": "How To Talk To Anyone Using Science",
+     "channel": "Zoomology",
+     "title": ""
+    },
+    {
+     "videoId": "-OaGcYB1_Fo",
+     "channel": "ADHD Chatter Podcast",
+     "title": ""
+    }
+   ]
   },
   {
    "heading": "Read the situation before you open your mouth",
@@ -55,7 +67,14 @@
     "Event: 'What brought you here?' beats 'What do you do?'",
     "If they give a one-word answer and do not turn toward you, let it die politely. Not every opener owes you a conversation."
    ],
-   "cover": "assets/sections/talking-casually-2.jpg"
+   "cover": "assets/sections/talking-casually-2.jpg",
+   "videos": [
+    {
+     "videoId": "How To Talk To Anyone Using Science",
+     "channel": "Zoomology",
+     "title": ""
+    }
+   ]
   },
   {
    "heading": "The answer-plus rule: never close the door",
@@ -81,7 +100,14 @@
     "Add a but for complexity: 'I like the city, but I never got used to how loud it is at night.'",
     "Add a now for motion: 'I'm not reading much right now; I'm halfway through a book about attention.'"
    ],
-   "cover": "assets/sections/talking-casually-3.jpg"
+   "cover": "assets/sections/talking-casually-3.jpg",
+   "videos": [
+    {
+     "videoId": "A25HHOtMp2U",
+     "channel": "Dr Thomas Smithyman",
+     "title": ""
+    }
+   ]
   },
   {
    "heading": "Energy matching: meet them where they are",
@@ -111,7 +137,24 @@
     "Replace 'I already knew that' with 'that's right'; replace 'you're wrong' with 'I see it a bit differently.'",
     "Keep one ear on your own volume - being the loudest person at a quiet table is a way of talking alone."
    ],
-   "cover": "assets/sections/talking-casually-4.jpg"
+   "cover": "assets/sections/talking-casually-4.jpg",
+   "videos": [
+    {
+     "videoId": "TWcyN1X-roA",
+     "channel": "Jimmy on Relationships",
+     "title": ""
+    },
+    {
+     "videoId": "Developing Assertiveness Skills & Improving Communication",
+     "channel": "Doc Snipes",
+     "title": ""
+    },
+    {
+     "videoId": "The Science Behind Instant Likeability",
+     "channel": "Zoomology",
+     "title": ""
+    }
+   ]
   },
   {
    "heading": "Humor that lands",
@@ -141,7 +184,14 @@
     "Straight-faced absurdity: 'How old are your kids?' 'No idea.'",
     "Self-deprecation only when it is true and light: 'I brought a book to a party. I'm that guy.'"
    ],
-   "cover": "assets/sections/talking-casually-5.jpg"
+   "cover": "assets/sections/talking-casually-5.jpg",
+   "videos": [
+    {
+     "videoId": "4 Ways To Make Anything Funny",
+     "channel": "Zoomology",
+     "title": ""
+    }
+   ]
   },
   {
    "heading": "Silence is a tool",
@@ -171,7 +221,24 @@
     "After you make an ask - a number, a favor - do not fill the silence; let them answer.",
     "Never use silence as punishment: that is stonewalling, not listening."
    ],
-   "cover": "assets/sections/talking-casually-6.jpg"
+   "cover": "assets/sections/talking-casually-6.jpg",
+   "videos": [
+    {
+     "videoId": "JTzrd-nNwDs",
+     "channel": "Dr Thomas Smithyman",
+     "title": ""
+    },
+    {
+     "videoId": "3 Simple Questions To Spark Intimacy",
+     "channel": "Zoomology",
+     "title": ""
+    },
+    {
+     "videoId": "E7b20Qnyz90",
+     "channel": "Jung at Night",
+     "title": ""
+    }
+   ]
   },
   {
    "heading": "Strangers and friends are different games",
@@ -201,7 +268,24 @@
     "Watch the lean: if they lean in you can stay; if they keep their distance or glance away, give it back.",
     "End a stranger conversation earlier than feels necessary - it leaves them liking you."
    ],
-   "cover": "assets/sections/talking-casually-7.jpg"
+   "cover": "assets/sections/talking-casually-7.jpg",
+   "videos": [
+    {
+     "videoId": "wYD309vjiXw",
+     "channel": "Zoomology",
+     "title": ""
+    },
+    {
+     "videoId": "A25HHOtMp2U",
+     "channel": "Dr Thomas Smithyman",
+     "title": ""
+    },
+    {
+     "videoId": "The Science Behind Being Creepy",
+     "channel": "Zoomology",
+     "title": ""
+    }
+   ]
   },
   {
    "heading": "When your mind goes blank",
@@ -231,7 +315,14 @@
     "Lower the bar: say the dull thing ('I slept and did laundry') and let them find a thread.",
     "Ask the one follow-up you are actually curious about instead of hunting for a better question."
    ],
-   "cover": "assets/sections/talking-casually-8.jpg"
+   "cover": "assets/sections/talking-casually-8.jpg",
+   "videos": [
+    {
+     "videoId": "JTzrd-nNwDs",
+     "channel": "Dr Thomas Smithyman",
+     "title": ""
+    }
+   ]
   },
   {
    "heading": "End it well",
@@ -261,7 +352,19 @@
     "Say goodbye to the group, not just to the person you liked best.",
     "If you are done with a stranger, finish on their best line, not yours."
    ],
-   "cover": "assets/sections/talking-casually-9.jpg"
+   "cover": "assets/sections/talking-casually-9.jpg",
+   "videos": [
+    {
+     "videoId": "The Science Behind A Deep Conversation",
+     "channel": "Zoomology",
+     "title": ""
+    },
+    {
+     "videoId": "The Science Behind Being Creepy",
+     "channel": "Zoomology",
+     "title": ""
+    }
+   ]
   }
  ]
 }

@@ -28,7 +28,14 @@
     "Plan the first ten minutes, not the whole evening. After the opener the conversation should carry itself - if it cannot, let it end politely.",
     "If the first minute is awkward, say so lightly ('that came out wrong - let me try again') and keep going. A first impression is a draft, not a sentence."
    ],
-   "cover": "assets/sections/attracting-girls-1.jpg"
+   "cover": "assets/sections/attracting-girls-1.jpg",
+   "videos": [
+    {
+     "videoId": "BauKaB8Nd3I",
+     "channel": "Dr Thomas Smithyman",
+     "title": ""
+    }
+   ]
   },
   {
    "heading": "The gap between your face and your self",
@@ -53,7 +60,14 @@
     "When a blank face reads as rejection, remember she is also inside her own gap, maybe thinking about lunch.",
     "Groom for proximity, not for the mirror: breath, deodorant, and washed clothes matter more at conversation distance than anything visible from across a room."
    ],
-   "cover": "assets/sections/attracting-girls-2.jpg"
+   "cover": "assets/sections/attracting-girls-2.jpg",
+   "videos": [
+    {
+     "videoId": "2KHOHfz6W5Y",
+     "channel": "The School of Life",
+     "title": ""
+    }
+   ]
   },
   {
    "heading": "Opening: ordinary beats impressive",
@@ -78,7 +92,19 @@
     "One honest observation plus one real question beats five compliments.",
     "If she gives a short answer and turns away, that is a complete sentence. Thank her and leave without hovering."
    ],
-   "cover": "assets/sections/attracting-girls-3.jpg"
+   "cover": "assets/sections/attracting-girls-3.jpg",
+   "videos": [
+    {
+     "videoId": "BauKaB8Nd3I",
+     "channel": "Dr Thomas Smithyman",
+     "title": ""
+    },
+    {
+     "videoId": "How to Cultivate Charisma – Become Socially Powerful",
+     "channel": "Academy of Ideas",
+     "title": ""
+    }
+   ]
   },
   {
    "heading": "Flirting is attention, not lines",
@@ -103,7 +129,19 @@
     "Share something small first - the song you replayed all week, the thing you got wrong - so she has a model for disclosing too.",
     "End on a high note you did not force: 'I have to go, but I want to hear the end of that story.'"
    ],
-   "cover": "assets/sections/attracting-girls-4.jpg"
+   "cover": "assets/sections/attracting-girls-4.jpg",
+   "videos": [
+    {
+     "videoId": "How to Cultivate Charisma – Become Socially Powerful",
+     "channel": "Academy of Ideas",
+     "title": ""
+    },
+    {
+     "videoId": "MR_X75FOY0w",
+     "channel": "Dr Thomas Smithyman",
+     "title": ""
+    }
+   ]
   },
   {
    "heading": "Chemistry: what makes closeness grow",
@@ -128,7 +166,14 @@
     "Watch whether she asks follow-ups. A conversation that only runs one direction is an interview, and interviews end.",
     "Leave space between dates. Chemistry needs something to be measured against - absence is part of the experiment."
    ],
-   "cover": "assets/sections/attracting-girls-5.jpg"
+   "cover": "assets/sections/attracting-girls-5.jpg",
+   "videos": [
+    {
+     "videoId": "zv6pH7-RcYE",
+     "channel": "Psych2Go",
+     "title": ""
+    }
+   ]
   },
   {
    "heading": "Tension without games",
@@ -157,7 +202,14 @@
     "Name the thing lightly when it is clear: 'I keep wanting to say something that isn't a question.' Then say it.",
     "Do not manufacture jealousy with other people. It reads as instability, not value."
    ],
-   "cover": "assets/sections/attracting-girls-6.jpg"
+   "cover": "assets/sections/attracting-girls-6.jpg",
+   "videos": [
+    {
+     "videoId": "dOpLfwiAbWw",
+     "channel": "5-Minute Psych",
+     "title": ""
+    }
+   ]
   },
   {
    "heading": "Reading signals honestly",
@@ -186,7 +238,19 @@
     "Red: she moves away from touch, answers in monosyllables, or says no. That is the whole message.",
     "The reliable instrument is words: 'I'd like to see you again - is that the same for you?'"
    ],
-   "cover": "assets/sections/attracting-girls-7.jpg"
+   "cover": "assets/sections/attracting-girls-7.jpg",
+   "videos": [
+    {
+     "videoId": "Y4L1otBX3fI",
+     "channel": "Lisa Feldman Barrett",
+     "title": ""
+    },
+    {
+     "videoId": "VXkl3i0hhjE",
+     "channel": "Dr. G Explains",
+     "title": ""
+    }
+   ]
   },
   {
    "heading": "Escalation with consent",
@@ -216,7 +280,19 @@
     "Drunk is not consent. If either of you is significantly intoxicated, postpone.",
     "If she says no to a kiss, say 'no problem', change the subject naturally, and let the evening continue."
    ],
-   "cover": "assets/sections/attracting-girls-8.jpg"
+   "cover": "assets/sections/attracting-girls-8.jpg",
+   "videos": [
+    {
+     "videoId": "KCYM9J7QKMg",
+     "channel": "Forrest Hanson",
+     "title": ""
+    },
+    {
+     "videoId": "Developing Assertiveness Skills & Improving Communication",
+     "channel": "Doc Snipes",
+     "title": ""
+    }
+   ]
   },
   {
    "heading": "Rejection, handled well",
@@ -241,7 +317,19 @@
     "Debrief in private: what went well, what you would change. Then go do something else with your evening.",
     "Ask again later only if the context genuinely changed - a different setting, a real new signal - never just because time passed."
    ],
-   "cover": "assets/sections/attracting-girls-9.jpg"
+   "cover": "assets/sections/attracting-girls-9.jpg",
+   "videos": [
+    {
+     "videoId": "MD84ct2_2Uo",
+     "channel": "Therapy in a Nutshell",
+     "title": ""
+    },
+    {
+     "videoId": "HBSnQSVdTic",
+     "channel": "Dr Thomas Smithyman",
+     "title": ""
+    }
+   ]
   }
  ]
 }

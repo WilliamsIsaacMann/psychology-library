@@ -55,7 +55,19 @@
     "Buy the exact thing they mentioned once, rather than the impressive thing they never asked for.",
     "Set the budget first, then find the best thing inside it - never the reverse."
    ],
-   "cover": "assets/sections/gifting-2.jpg"
+   "cover": "assets/sections/gifting-2.jpg",
+   "videos": [
+    {
+     "videoId": "How to Cultivate Charisma – Become Socially Powerful",
+     "channel": "Academy of Ideas",
+     "title": ""
+    },
+    {
+     "videoId": "KCYM9J7QKMg",
+     "channel": "Forrest Hanson",
+     "title": ""
+    }
+   ]
   },
   {
    "heading": "Experiences or objects: pick the job first",
@@ -81,7 +93,19 @@
     "Consumables - good coffee, a candle, a meal - are underrated: no clutter, no debt.",
     "Experience plus a photo or a small souvenir extends the memory past the day."
    ],
-   "cover": "assets/sections/gifting-3.jpg"
+   "cover": "assets/sections/gifting-3.jpg",
+   "videos": [
+    {
+     "videoId": "3rJavRglfsE",
+     "channel": "Apex Psychology",
+     "title": ""
+    },
+    {
+     "videoId": "dOpLfwiAbWw",
+     "channel": "5-Minute Psych",
+     "title": ""
+    }
+   ]
   },
   {
    "heading": "Timing: occasions are context, surprises are seasoning",
@@ -107,7 +131,14 @@
     "Keep their dates - birthdays, exams, the day they quit - in a calendar with two-week reminders.",
     "Do not give a big gift on someone else's occasion; a lavish present at a small dinner is pressure."
    ],
-   "cover": "assets/sections/gifting-4.jpg"
+   "cover": "assets/sections/gifting-4.jpg",
+   "videos": [
+    {
+     "videoId": "TBDyntAqSsQ",
+     "channel": "Psychology Simplified",
+     "title": ""
+    }
+   ]
   },
   {
    "heading": "Wrapping is the gift's face",
@@ -133,7 +164,19 @@
     "Reuse good boxes and bags; a nice bag is a gift to the next giver too.",
     "Never make them perform for a camera before they have even opened it."
    ],
-   "cover": "assets/sections/gifting-5.jpg"
+   "cover": "assets/sections/gifting-5.jpg",
+   "videos": [
+    {
+     "videoId": "2KHOHfz6W5Y",
+     "channel": "The School of Life",
+     "title": ""
+    },
+    {
+     "videoId": "9yEPHUKyBOM",
+     "channel": "Lisa Feldman Barrett",
+     "title": ""
+    }
+   ]
   },
   {
    "heading": "The gift of attention is the only one you cannot outsource",
@@ -159,7 +202,19 @@
     "Give a day of your help - moving, painting, tax forms - and do not narrate the cost.",
     "A letter beats a message; a voice note beats a like."
    ],
-   "cover": "assets/sections/gifting-6.jpg"
+   "cover": "assets/sections/gifting-6.jpg",
+   "videos": [
+    {
+     "videoId": "sK79oJtZAFs",
+     "channel": "Pursuit of Wonder",
+     "title": ""
+    },
+    {
+     "videoId": "MR_X75FOY0w",
+     "channel": "Dr Thomas Smithyman",
+     "title": ""
+    }
+   ]
   },
   {
    "heading": "Receiving is half of the gift",
@@ -185,7 +240,14 @@
     "If it is wrong, regift or donate quietly - do not tell the giver unless they ask.",
     "If it comes with strings, decline warmly - 'that's generous, but I can't accept it' - then change the subject."
    ],
-   "cover": "assets/sections/gifting-7.jpg"
+   "cover": "assets/sections/gifting-7.jpg",
+   "videos": [
+    {
+     "videoId": "m5Yc28zCBGE",
+     "channel": "DoctorRamani",
+     "title": ""
+    }
+   ]
   },
   {
    "heading": "Gift grammar differs by culture",
@@ -215,7 +277,24 @@
     "Knives, clocks and handkerchiefs carry meanings in some places: cutting a bond, running out of time, tears.",
     "When unsure, give a consumable - food, tea, wine - fewer meanings attach to it."
    ],
-   "cover": "assets/sections/gifting-8.jpg"
+   "cover": "assets/sections/gifting-8.jpg",
+   "videos": [
+    {
+     "videoId": "KabR6O-DBCM",
+     "channel": "Phoenix Trauma Center & Dr Scott Giacomucci",
+     "title": ""
+    },
+    {
+     "videoId": "X6r9Lwd4Isk",
+     "channel": "Phoenix Trauma Center & Dr Scott Giacomucci",
+     "title": ""
+    },
+    {
+     "videoId": "k8_E14YK-bk",
+     "channel": "5-Minute Psych",
+     "title": ""
+    }
+   ]
   },
   {
    "heading": "Bad gifts, and the debt hidden inside them",
@@ -241,7 +320,19 @@
     "A gift with a demand attached is a contract. Read the terms before you open it.",
     "When a gift is controlling, decline once, warmly, then hold the boundary: 'I appreciate it, but it isn't for me.'"
    ],
-   "cover": "assets/sections/gifting-9.jpg"
+   "cover": "assets/sections/gifting-9.jpg",
+   "videos": [
+    {
+     "videoId": "wV7hSnv7RX0",
+     "channel": "Psychology with Dr. Ana",
+     "title": ""
+    },
+    {
+     "videoId": "rgflGXTQxQ0",
+     "channel": "Thynksee",
+     "title": ""
+    }
+   ]
   }
  ]
 }

@@ -24,7 +24,14 @@
     "Warmth is not a constant smile. It is being glad to see each person, one at a time, and letting your face know.",
     "The test I use: would I do this warm thing if nobody saw it? If not, it is marketing, not warmth."
    ],
-   "cover": "assets/sections/being-beloved-1.jpg"
+   "cover": "assets/sections/being-beloved-1.jpg",
+   "videos": [
+    {
+     "videoId": "BauKaB8Nd3I",
+     "channel": "Dr Thomas Smithyman",
+     "title": ""
+    }
+   ]
   },
   {
    "heading": "Be interested, not interesting",
@@ -44,7 +51,14 @@
     "Let silence do some work - people often fill it with the best thing they will say all night.",
     "If you are about to tell your own version of their story, ask one more question first."
    ],
-   "cover": "assets/sections/being-beloved-2.jpg"
+   "cover": "assets/sections/being-beloved-2.jpg",
+   "videos": [
+    {
+     "videoId": "How to Cultivate Charisma – Become Socially Powerful",
+     "channel": "Academy of Ideas",
+     "title": ""
+    }
+   ]
   },
   {
    "heading": "Remember the small things",
@@ -64,7 +78,14 @@
     "Mark the hard anniversaries, not just the birthdays.",
     "Repeat a name back immediately when introduced - the cheapest memory trick that works."
    ],
-   "cover": "assets/sections/being-beloved-3.jpg"
+   "cover": "assets/sections/being-beloved-3.jpg",
+   "videos": [
+    {
+     "videoId": "2KHOHfz6W5Y",
+     "channel": "The School of Life",
+     "title": ""
+    }
+   ]
   },
   {
    "heading": "Humor that includes people",
@@ -85,7 +106,14 @@
     "Laugh properly at other people's jokes. It costs nothing and makes them feel witty.",
     "If a joke lands badly, say so and move on - the repair is often funnier than the joke was."
    ],
-   "cover": "assets/sections/being-beloved-4.jpg"
+   "cover": "assets/sections/being-beloved-4.jpg",
+   "videos": [
+    {
+     "videoId": "lTbOCgA4Nyg",
+     "channel": "Academy of Ideas",
+     "title": ""
+    }
+   ]
   },
   {
    "heading": "Reliability is the quiet part of charisma",
@@ -110,7 +138,19 @@
     "Cancel well when you must: early, with a reason, and with a new date.",
     "Be the same version of yourself on tired days and in bad moods - people need to know which person will show up."
    ],
-   "cover": "assets/sections/being-beloved-5.jpg"
+   "cover": "assets/sections/being-beloved-5.jpg",
+   "videos": [
+    {
+     "videoId": "Etj_nQ1uCIo",
+     "channel": "5-Minute Psych",
+     "title": ""
+    },
+    {
+     "videoId": "KCYM9J7QKMg",
+     "channel": "Forrest Hanson",
+     "title": ""
+    }
+   ]
   },
   {
    "heading": "Generosity without a ledger",
@@ -134,7 +174,14 @@
     "Say yes fully or no clearly. A grudging yes is worse for both people than an honest no.",
     "Watch the scoreboard: if you can name who owes you what, the relationship is already a transaction."
    ],
-   "cover": "assets/sections/being-beloved-6.jpg"
+   "cover": "assets/sections/being-beloved-6.jpg",
+   "videos": [
+    {
+     "videoId": "m5Yc28zCBGE",
+     "channel": "DoctorRamani",
+     "title": ""
+    }
+   ]
   },
   {
    "heading": "Be the same person in every room",
@@ -158,7 +205,14 @@
     "Try not to have two stories about the same event, each optimized for a different audience.",
     "Let people see you be wrong once in a while; a flawless front is exhausting to be around."
    ],
-   "cover": "assets/sections/being-beloved-7.jpg"
+   "cover": "assets/sections/being-beloved-7.jpg",
+   "videos": [
+    {
+     "videoId": "HBSnQSVdTic",
+     "channel": "Dr Thomas Smithyman",
+     "title": ""
+    }
+   ]
   },
   {
    "heading": "Deeply liked, not merely tolerated",
@@ -182,7 +236,14 @@
     "Someone calls you when it is inconvenient for them - the strongest signal there is.",
     "The 40-minute test: would this person drive 40 minutes for you, or only say they should?"
    ],
-   "cover": "assets/sections/being-beloved-8.jpg"
+   "cover": "assets/sections/being-beloved-8.jpg",
+   "videos": [
+    {
+     "videoId": "MR_X75FOY0w",
+     "channel": "Dr Thomas Smithyman",
+     "title": ""
+    }
+   ]
   },
   {
    "heading": "What not to do",
@@ -202,7 +263,14 @@
     "Do not use vulnerability as a lever - sharing to get something back is a transaction in disguise.",
     "Do not collect people like followers; the point is depth, not headcount."
    ],
-   "cover": "assets/sections/being-beloved-9.jpg"
+   "cover": "assets/sections/being-beloved-9.jpg",
+   "videos": [
+    {
+     "videoId": "ywGZGVcV32I",
+     "channel": "PsychToons",
+     "title": ""
+    }
+   ]
   }
  ]
 }
