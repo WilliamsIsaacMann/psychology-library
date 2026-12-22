@@ -49,3 +49,39 @@ works for money: not how much you can spend either."
 
 `python3 tools/check_guide_style.py data/guides/<slug>.json` must report 0 errors.
 Fix warnings where they point at real slop (abstract paragraphs, promo words).
+
+## Rev 3 - the old wikiHow voice (2010/2021 snapshots, 2026-12-22)
+
+Mined from Wayback snapshots of the same pages (style-corpus/wiki-how/old, gitignored;
+inventory in wiki-how-templates-old.md). The old pages sound human because:
+
+1. **They talk to the reader like a friend.** "Do you always stay calm, cool and collected,
+   even in hurried situations?" Rare in modern wikiHow, everywhere in 2010.
+2. **They pile up concrete specifics.** Not "pursue your interests" but "baton twirling,
+   martial arts, classic cars, musicianship, or basket weaving".
+3. **They give a colon list of real actions** right after the reason:
+   "Try these tricks: Shower daily, brush and floss your teeth, and groom your skin and hair."
+4. **They keep an honest caveat inside the step**: "Be careful not to base your confidence
+   on your outside appearance."
+5. **The rhythm is uneven.** A 30-word ramble, then a 3-word fragment. Question, answer, list.
+6. **Plain words, no cleverness.** No compressed aphorisms, no abstractions like "the frame".
+7. **They never talk about the page.** No sourcing meta, no "this guide".
+
+### Rev 3 rules (in addition to the hard rules above)
+
+- Write each section as: short opener -> reason -> colon list of actions or specifics -> caveat.
+- Ask the reader a direct question at most once per section, never in every one.
+- Every section ends with something usable: a caveat, a test, or a small action.
+- Prefer naming things (people, studies, numbers, situations) over describing them.
+- Allow fragments. Allow a long sentence followed by a very short one.
+- Keep warmth; cut exclamation-mark giddiness and motivational speeches.
+
+### Rev 3 worked example (gifting intro)
+
+"Most people are better at getting gifts than at picking them. That's normal, and it's
+fixable. Picking well is a short loop you repeat for years: notice something about a person,
+guess what it means, spend time or money, then see what happened. Do it well and both people
+change - the giver learns to see someone accurately, and the receiver gets proof of being
+seen. Keep reading for the whole loop, from choosing to receiving, and the spots where it
+usually breaks: projecting your own taste, using surprise as pressure, and gifts with a
+hidden bill."

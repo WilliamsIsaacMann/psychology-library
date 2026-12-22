@@ -13,6 +13,9 @@ import subprocess
 import sys
 
 META = re.compile(r"\b(the library|this guide|in this guide|the map|the frame)\b", re.I)
+JARGON = re.compile(r"\b(thus|hence|moreover|furthermore|thereby|utilize|utilise|conceptualize|"
+                    r"consequently|nevertheless|in order to|prior to|subsequently|"
+                    r"aforementioned|leverage|facilitate)\b", re.I)
 PROMO = re.compile(r"\b(very|really|incredibly|amazing|powerful|ultimate|life-changing)\b", re.I)
 CONCRETE = re.compile(r"(\d|e\.g\.|for example|imagine|“|\"|: |[A-Z][a-z]+ (et al|says|notes|warns))")
 EDITORIAL = ("intro", "subtitle", "paras", "teach", "why", "background", "examples", "list", "heading")
@@ -49,8 +52,27 @@ def main(path):
             for sent in sentences(t):
                 n = len(sent.split())
                 lens.append(n)
-                if n > 30:
-                    errors.append(f"{name}: sentence of {n} words: {sent[:80]!r}...")
+                if n > 25:
+                    errors.append(f"{name}: sentence of {n} words (cap 25): {sent[:80]!r}...")
+                elif n > 20:
+                    warnings.append(f"{name}: long sentence ({n} words)")
+            if ";" in t:
+                errors.append(f"{name}: semicolon (split the sentence): {t[:70]!r}")
+            for m in JARGON.finditer(t):
+                errors.append(f"{name}: academic connector {m.group(0)!r}: {t[:70]!r}")
+            for para in (t if name.endswith(("paras", "examples", "list")) else [t]):
+                colons = para.count(":")
+                dashes = para.count(" - ")
+                if colons >= 2:
+                    errors.append(f"{name}: {colons} colons in one paragraph")
+                elif colons == 1:
+                    tail = para.split(":", 1)[1]
+                    if "," not in tail and "“" not in tail and "\"" not in tail:
+                        warnings.append(f"{name}: colon not introducing a list or quote")
+                if dashes >= 2:
+                    errors.append(f"{name}: {dashes} spaced dashes in one paragraph")
+                elif dashes == 1:
+                    warnings.append(f"{name}: spaced dash (wikiHow rate is 0.15 per 1000 words)")
             for m in META.finditer(t):
                 errors.append(f"{name}: meta phrase {m.group(0)!r} in: {t[:80]!r}")
             for m in PROMO.finditer(t):
@@ -66,6 +88,8 @@ def main(path):
     except subprocess.CalledProcessError:
         warnings.append("could not compare with HEAD (file untracked?)")
     avg = sum(lens) / len(lens) if lens else 0
+    if lens and (avg < 8 or avg > 18):
+        warnings.append(f"rhythm: average sentence {avg:.1f} words (wikiHow averages 17.3; aim 12-18)")
     print(f"{path}: {len(lens)} sentences, avg {avg:.1f} words, max {max(lens) if lens else 0}")
     for e in errors[:25]:
         print("ERROR  ", e)

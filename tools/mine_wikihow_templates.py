@@ -51,8 +51,17 @@ NOISE = re.compile(
 def sentences():
     for f in sorted(glob.glob(os.path.join(CORPUS, "*.txt"))):
         text = open(f, encoding="utf-8", errors="ignore").read()
-        for marker in ("You Might Also Like", "Trending Articles", "wikiHow Newsletter"):
-            text = text.split(marker)[0]
+        low = text.lower()
+        markers = ("references", "external links", "all rights reserved", "embed this",
+                   "powered by", "about wikihow", "terms of use", "privacy policy",
+                   "was this article accurate", "random article", "you might also like",
+                   "trending articles", "wikihow newsletter", "discuss this article")
+        cut = len(text)
+        for mk in markers:
+            i = low.rfind(mk)
+            if i > len(text) * 0.5 and i < cut:
+                cut = i
+        text = text[:cut]
         for raw in re.split(r"(?<=[.!?])\s+|\n", text):
             s = re.sub(r"\s+", " ", raw).strip()
             if not (3 < len(s) < 200) or NOISE.search(s) or not re.search(r"[a-z]", s):
