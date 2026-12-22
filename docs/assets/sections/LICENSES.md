@@ -104,3 +104,4 @@
 - `steering-conversations-3.jpg` - REPLACED assets/sections/steering-conversations-3.jpg -> File:MND-B DCG listens to Iraqi concerns west of Baghdad DVIDS76726.jpg - Public domain - https://commons.wikimedia.org/wiki/File:MND-B_DCG_listens_to_Iraqi_concerns_west_of_Baghdad_DVIDS76726.jpg
 - `steering-conversations-2.png` - REPLACED -> File:Ballroom dance.png - CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Ballroom_dance.png
 
+- `manners-2.jpg` - Helping Hand - BY 2.0 - by Jon_Marshall - https://www.flickr.com/photos/51983028@N00/7970479916

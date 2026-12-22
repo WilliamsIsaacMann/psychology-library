@@ -2,15 +2,15 @@
  "slug": "reading-people",
  "title": "How to Predict What Someone Is Thinking",
  "kicker": "Social intelligence",
- "subtitle": "Infer what people think from context, tone, baseline and behavior - then check the inference instead of calling it mind-reading.",
- "intro": "Mind-reading is not literally possible, and the library's Lisa Feldman Barrett material is blunt about it: no one detects emotion in anyone else - not you, not judges, not algorithms. What we actually do is infer: the brain takes a face, a body, a situation and a history, and guesses. This guide is about making that guess honestly - reading context before faces, getting a baseline before trusting a deviation, listening to tone, asking instead of accusing, and checking a read before acting on it. The quotes are verbatim from the captions. I wrote the connecting sentences. Where a channel states something as fact that is really a pop statistic, I label it.",
+ "subtitle": "Inferring what people think from context, tone, baseline and behavior, then checking the inference rather than treating it as mind-reading.",
+ "intro": "Mind-reading is not literally possible, and the library's Lisa Feldman Barrett material is blunt about it: no one detects emotion in anyone else - not an ordinary observer, not judges, not algorithms. What people actually do is infer: the brain takes a face, a body, a situation and a history, and guesses. This guide is about making that guess honestly - reading context before faces, getting a baseline before trusting a deviation, listening to tone, asking instead of accusing, and checking a read before acting on it. Quotes are verbatim from the captions; the connecting sentences are original. Where a channel states something as fact that is really a pop statistic, it is labeled as such.",
  "sections": [
   {
    "heading": "Start with the situation, not the face",
    "paras": [
-    "A face on its own is a terrible source of information. The same expression can be disgust, fear, celebration or frustration - Barrett's channel makes this point with screaming. What disambiguates the face is everything around it: what just happened, who is in the room, what the person has been through.",
-    "So before I interpret an expression, I answer three cheaper questions. Where is this person? What just happened to them? What do they normally look like? Only then does the face add information instead of inventing it.",
-    "This is also why video feels more readable than it is. We see a face and a story at the same time, and then we credit the face for what the story told us."
+    "A face on its own is a poor source of information. The same expression can mean disgust, fear, celebration or frustration - Barrett's channel makes this point with screaming. What disambiguates the face is everything around it: what just happened, who is in the room, and what the person has been through.",
+    "Before interpreting an expression, three cheaper questions come first: Where is this person? What just happened to them? What do they normally look like? Only then does the face add information instead of inventing it.",
+    "This is also why video feels more readable than it is: a face and a story appear at the same time, and the face then gets credit for what the story told."
    ],
    "quotes": [
     {
@@ -27,11 +27,11 @@
     }
    ],
    "examples": [
-    "What it looks like: someone seems tense at a party - but the room is loud, they have been standing for an hour, and their resting face is serious. Situation first, face last.",
-    "The three questions: Where are we? What just happened? What is this person's normal? Only then: what changed?",
-    "Same face, different emotions: a person can scream in fear or in celebration. If all you have is the scream, you have nothing yet.",
+    "What it looks like: someone seems tense at a party, but the room is loud, they have been standing for an hour, and their resting face is serious. Situation first, face last.",
+    "The three questions: Where is this happening? What just happened? What is this person's normal? Only then: what changed?",
+    "Same face, different emotions: a person can scream in fear or in celebration. If the scream is all there is to observe, nothing is known yet.",
     "The gap is permanent: every face under-reports its owner's inner state, so a blank face is not evidence of a blank person.",
-    "Honest label: 'context first' is psychological consensus; specific percentages people attach to faces are usually SECONDARY pop science."
+    "Honest label: 'context first' is psychological consensus; the specific percentages often attached to faces are usually SECONDARY pop science."
    ],
    "cover": "assets/sections/reading-people-1.jpg",
    "videos": [
@@ -55,9 +55,9 @@
   {
    "heading": "Body language is a clue, not a confession",
    "paras": [
-    "Body language is real information, but it is weak and multiple-meaning. A blink can be stress, dry eyes or bright lights. Crossed arms can be defensiveness, cold, or a comfortable habit.",
-    "The people who analyze it professionally hedge for a reason. Dr. G calls his body-language analyses opinions rather than evaluations, and he reads a blink as suggesting stress - not as proof of anything.",
-    "My rule: body language can move my suspicion, never settle it. It tells me where to ask a question, not what the answer is."
+    "Body language is real information, but it is weak and has multiple possible meanings. A blink can indicate stress, dry eyes or bright lights. Crossed arms can indicate defensiveness, cold, or a comfortable habit.",
+    "People who analyze it professionally hedge for a reason. Dr. G calls his body-language analyses opinions rather than evaluations, and he reads a blink as suggesting stress - not as proof of anything.",
+    "A useful rule: body language can move suspicion, never settle it. It indicates where to ask a question, not what the answer is."
    ],
    "quotes": [
     {
@@ -76,9 +76,9 @@
    "examples": [
     "What it is good for: noticing a change - hands that stop moving, a blink rate that jumps, a face that locks - and then asking a neutral question.",
     "What it is bad for: lie detection. There is no single gesture that means lying; arousal looks the same whether someone is afraid, excited, or uncomfortable.",
-    "Dr. G's read of one hearing: blinking suggested stress, one-handed speaking suggested preparation, raised eyebrows suggested emphasis. Notice the word 'suggests' in each.",
-    "A raised eyebrow at a wedding can be joy or irony. The gesture alone will not tell you which.",
-    "If a read rests on one clip, label it: OPINION (Dr. G), not evidence."
+    "Dr. G's read of one hearing: blinking suggested stress, one-handed speaking suggested preparation, raised eyebrows suggested emphasis. The word 'suggests' does the work in each.",
+    "A raised eyebrow at a wedding can be joy or irony. The gesture alone does not distinguish them.",
+    "A read that rests on one clip deserves the label OPINION (Dr. G), not evidence."
    ],
    "cover": "assets/sections/reading-people-2.jpg",
    "videos": [
@@ -137,9 +137,9 @@
   {
    "heading": "Tone carries what the transcript drops",
    "paras": [
-    "Text strips everything except words. A short 'fine' over message is unreadable; a short 'fine' out loud is not.",
+    "Text strips everything except words: a short 'fine' in a message is unreadable, while a short 'fine' spoken aloud is not.",
     "Mehrabian's 7% figure is famous and widely misused - it came from a narrow study about communicating feelings - but the direction is right: how something is said carries information the words do not.",
-    "I listen for pace, pitch, pauses and what happens at the end of a sentence. A sentence that speeds up is often a sentence the person cares about."
+    "Worth listening for: pace, pitch, pauses and what happens at the end of a sentence. A sentence that speeds up is often a sentence the person cares about."
    ],
    "quotes": [
     {
@@ -158,8 +158,8 @@
    "examples": [
     "What to listen for: a pause mid-sentence (thinking, editing, discomfort), pitch rising with excitement, flatness that was not there last week.",
     "Weak evidence: 'she sounded annoyed' after one text message. Unless something was typed in caps, there is no tone to hear.",
-    "On the 7%: SECONDARY and over-applied (Zoomology). Do not quote it as 'words do not matter' - it measured feelings, not information.",
-    "A quick calibration: say 'great, thanks' in your head in two tones. The difference you hear is exactly the channel you are trying to read.",
+    "On the 7%: SECONDARY and over-applied (Zoomology). It should not be quoted as 'words do not matter' - it measured feelings, not information.",
+    "A quick calibration: 'great, thanks' can be rehearsed silently in two tones; the difference between them is exactly the channel being read.",
     "Better audio than video for lie detection is still not good lie detection - it is a relative result, not a superpower."
    ],
    "cover": "assets/sections/reading-people-3.jpg",
@@ -182,11 +182,11 @@
    ]
   },
   {
-   "heading": "Get a baseline before you trust a deviation",
+   "heading": "Get a baseline before trusting a deviation",
    "paras": [
-    "No gesture means anything until you know what the person is like at rest. Someone who always talks with their hands is not lying when the hands keep moving; someone who never does may be holding something back when they stop.",
-    "So I watch first. How fast do they normally talk, how much do they blink, what does their face do while waiting? Only the deviation from that is data.",
-    "With people I know, the baseline is the relationship itself. That is what makes 'you seem off tonight' a real observation instead of a projection."
+    "No gesture means anything until the person's resting behavior is known. Someone who always talks with their hands is not lying when the hands keep moving; someone who never does may be holding something back when they stop.",
+    "So the first step is watching: how fast does the person normally talk, how much do they blink, what does their face do while waiting? Only the deviation from that is data.",
+    "With people already known well, the baseline is the relationship itself. That is what makes an observation such as 'something seems off tonight' a real observation instead of a projection."
    ],
    "quotes": [
     {
@@ -203,10 +203,10 @@
     }
    ],
    "examples": [
-    "The baseline interview: first ten minutes, no interpretation. Note speed, volume, blink rate, posture, and what they do while not talking.",
+    "The baseline interview: the first ten minutes pass without interpretation, noting speed, volume, blink rate, posture, and what the person does while not talking.",
     "Then compare: what changed when the topic changed? The contrast is the signal; the gesture is not.",
     "The resting face: a person with a stern resting face is not angry. Doc Snipes calls her own version a resting bitchface - the face is not the mood.",
-    "With a partner: 'you seem quieter than usual' is baseline plus deviation. 'You are angry at me' is a deviation with no baseline - usually a guess.",
+    "With a partner, an observation such as 'quieter than usual' is baseline plus deviation, while an assertion such as 'angry at someone' is a deviation with no baseline - usually a guess.",
     "Kati Morton's caution: people from volatile homes get very good at noticing changes - but noticing a change is not the same as knowing what it means."
    ],
    "cover": "assets/sections/reading-people-4.jpg",
@@ -232,8 +232,8 @@
    "heading": "Ask, don't accuse",
    "paras": [
     "An accusation asks someone to defend an identity. A question asks them for information. Both can be direct; only one gets a useful answer.",
-    "The structure I use is the I-statement Doc Snipes teaches: behavior, feeling, tangible effect. 'When you're late, I get worried and I interrogate you when you get home' is honest and opens a door. 'You don't care about me' closes one.",
-    "Good questions are about what, not why-do-you-hate-me. 'What happened at lunch?' gets a story. 'Why are you avoiding me?' gets a defense."
+    "The structure is the I-statement Doc Snipes teaches: behavior, feeling, tangible effect. A statement that names the late arrival, the worry it causes and the interrogation that follows is honest and opens a door; a charge that the other person does not care closes one.",
+    "Good questions ask what happened, not why someone is hostile. A question about the lunch break gets a story; a question framing the other person as avoidant gets a defense."
    ],
    "quotes": [
     {
@@ -250,10 +250,10 @@
     }
    ],
    "examples": [
-    "Accusation: 'You clearly don't respect my time.' Question: 'When you're late, I get worried - could you text me?'",
-    "Accusation: 'You're lying.' Question: 'Your story changed on the second telling - help me understand what happened?'",
+    "Accusation: 'always late, never a text.' Question: 'lateness is worrying - a text would help.'",
+    "Accusation: 'lying.' Question: 'the story changed on the second telling - what happened?'",
     "The curious frame (Smithyman): discover whether someone is interested; do not decide it for them from one ambiguous signal.",
-    "Direct is not harsh: say what you want instead of hinting, then feeling ignored when the hint is missed (Forrest Hanson).",
+    "Direct is not harsh: stating what is wanted, instead of hinting and then feeling ignored when the hint is missed, is the more honest course (Forrest Hanson).",
     "When to skip the question: if the answer will not change anything - repeated betrayals, abuse - the pattern is already the answer."
    ],
    "cover": "assets/sections/reading-people-5.png",
@@ -278,9 +278,9 @@
   {
    "heading": "Emotion-reading is inference, not detection",
    "paras": [
-    "Barrett's point is not that we are blind to each other. It is that perception is construction: the brain takes a face, a body, a situation and its own past, and guesses. Sometimes the guess matches the person's state. Sometimes it does not.",
+    "Barrett's point is not that people are blind to each other. It is that perception is construction: the brain takes a face, a body, a situation and its own past, and guesses. Sometimes the guess matches the person's state; sometimes it does not.",
     "That is why confidence is a bad guide. A vivid guess feels like a perception, and it is still a guess.",
-    "The honest move is to hold the guess as a hypothesis: say it out loud, ask, and let the answer update you."
+    "The honest move is to hold the guess as a hypothesis: say it out loud, ask, and let the answer update it."
    ],
    "quotes": [
     {
@@ -297,11 +297,11 @@
     }
    ],
    "examples": [
-    "Same face, different emotions: one expression can be disgust, fear, celebration or frustration. With only the face you are guessing from one variable.",
-    "Same emotion, many faces: happiness laughs, cries, smiles and screams. If you are looking for one 'happy face', you will miss most of them.",
-    "The lens: what you see is filtered by your memory and mood (Jung at Night). The colleague who did not greet you may be preoccupied, not hostile.",
-    "A test: write the read ('he is dismissive'), then write what evidence would make it wrong ('he answers warmly when asked about his week'). Then go get the evidence.",
-    "Honest label: 'I feel like she hates me' is a feeling - an INFERENCE, not evidence."
+    "Same face, different emotions: one expression can be disgust, fear, celebration or frustration. With only the face, the inference rests on one variable.",
+    "Same emotion, many faces: happiness laughs, cries, smiles and screams. A search for one 'happy face' will miss most of them.",
+    "The lens: perception is filtered by memory and mood (Jung at Night). The colleague who did not say hello may be preoccupied, not hostile.",
+    "A test: state the read ('he is dismissive'), then state what evidence would make it wrong ('he answers warmly when asked about his week'), then collect that evidence.",
+    "Honest label: the impression 'she is hostile' is a feeling - an INFERENCE, not evidence."
    ],
    "cover": "assets/sections/reading-people-6.jpg",
    "videos": [
@@ -321,8 +321,8 @@
    "heading": "What actually predicts behavior",
    "paras": [
     "A person's mood predicts the next minute. Their incentives and their history predict the next month.",
-    "So instead of interpreting one moment, I look at three things: what someone did when it was costly, how they treat people who can do nothing for them, and what their situation rewards. Those are far more stable than a glance.",
-    "Feelings are real data about the relationship, but they are not necessarily data about the person. 'Is this person a narcissist?' is mostly unanswerable. 'What does this behavior do to me over time?' is answerable."
+    "So instead of interpreting one moment, three things carry more weight: what someone did when it was costly, how they treat people who can do nothing for them, and what their situation rewards. Those are far more stable than a glance.",
+    "Feelings are real data about the relationship, but not necessarily about the person. 'Is this person a narcissist?' is mostly unanswerable. 'What does this behavior do to the relationship over time?' is answerable."
    ],
    "quotes": [
     {
@@ -339,11 +339,11 @@
     }
    ],
    "examples": [
-    "Track the pattern: one forgotten birthday is noise; forgetting only your birthday is a pattern.",
+    "Track the pattern: one forgotten birthday is noise; forgetting only one person's birthday is a pattern.",
     "Watch incentives: what someone does when a benefit appears is more informative than what they said about themselves before it did.",
     "The waiter test: how someone treats the waiter, the janitor, or the person who cannot help them says more than how they treat the boss.",
-    "Believe the record: the friend who was late to everything for a year will probably be late again. Past behavior is not destiny, but it is the best data you own.",
-    "The relationship question: 'does this behavior make me feel safe or unsafe' is answerable; 'is this person a narcissist' mostly is not."
+    "Believe the record: the friend who was late to everything for a year will probably be late again. Past behavior is not destiny, but it is the best available data.",
+    "The relationship question: whether a behavior makes someone feel safe or unsafe is answerable; whether a person is a narcissist mostly is not."
    ],
    "cover": "assets/sections/reading-people-7.jpg",
    "videos": [
@@ -365,11 +365,11 @@
    ]
   },
   {
-   "heading": "Check your read before you act on it",
+   "heading": "Check the read before acting on it",
    "paras": [
     "Every read is a hypothesis, and every hypothesis deserves one cheap test before it becomes an action. The cheap test is almost always a question, or a wait.",
-    "There are two failure modes: deciding too early (treating a guess as a fact) and never deciding (staying endlessly open). I try to date the read: 'this is a guess from one conversation' versus 'this is a pattern from three months'.",
-    "And when the read is about danger, the check matters less than the exit. You do not owe a stranger a second data point if your body says leave."
+    "There are two failure modes: deciding too early (treating a guess as a fact) and never deciding (staying endlessly open). Dating the read helps: 'a guess from one conversation' versus 'a pattern from three months'.",
+    "When the read is about danger, the check matters less than the exit. No one owes a stranger a second data point when the body says leave."
    ],
    "quotes": [
     {
@@ -386,11 +386,11 @@
     }
    ],
    "examples": [
-    "The one-question test: turn the read into a neutral question - 'I got the sense you were annoyed after the call; was it something I said?' - and notice whether the answer fits.",
-    "The time test: most one-off reads do not need an action. Wait a week. Patterns persist; moods do not.",
-    "The inversion: write the kindest plausible explanation and the least kind one. If both fit the evidence, you do not have a read yet.",
-    "The body exception: in a genuinely unsafe situation, do not A/B test - leave. Checking is for ambiguity, not for danger.",
-    "The friend check: say the read out loud to someone who knows the person. If they laugh, your confidence was the wrong variable."
+    "The one-question test: turn the read into a neutral question ('annoyance after the call - was something said?') and notice whether the answer fits.",
+    "The time test: most one-off reads do not need an action; a week's wait is usually enough. Patterns persist; moods do not.",
+    "The inversion: write the kindest plausible explanation and the least kind one. If both fit the evidence, there is no read yet.",
+    "The body exception: in a genuinely unsafe situation, testing is the wrong move - leaving is the right one. Checking is for ambiguity, not for danger.",
+    "The friend check: say the read out loud to someone who knows the person. If they laugh, confidence was the wrong variable."
    ],
    "cover": "assets/sections/reading-people-8.jpg",
    "videos": [

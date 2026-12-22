@@ -2,13 +2,13 @@
  "slug": "study-perfectly",
  "title": "How to Study and Learn Things Perfectly",
  "kicker": "Study & Learning",
- "subtitle": "Every concept taught, shown, explained, and traced back to the theory it comes from.",
- "intro": "This page starts from the video you sent me, plus the study channels I collected. Each chapter does four things: it teaches the idea, shows examples, explains why it works, and then traces the background - the experiments and the theory the idea is built on. Channel quotes are verbatim from the captions. I wrote the teaching and the background, and I name the source for every claim I can.",
+ "subtitle": "Each concept is taught, shown, explained, and traced back to the theory it comes from.",
+ "intro": "This page begins with the source video and the study channels gathered with it. Each chapter does four things: it teaches the idea, shows examples, explains why it works, and traces the background - the experiments and the theory the idea is built on. Channel quotes are verbatim from the captions. The teaching and background text is original, and every claim that can be sourced is attributed.",
  "sections": [
   {
-   "heading": "The forest in your head",
+   "heading": "The forest in the brain",
    "teach": [
-    "Learning is not something that happens to you while you watch. It is a physical change in the connections between neurons, and the connections that get used together get stronger. The channel draws this as a forest with no path through it: every attempt to remember something tramples the same line of grass a little flatter, until an invisible trail becomes a road you can walk without thinking. That image earns its place because the most common way to study badly is to mistake the feeling of familiarity for the presence of a path - when you re-read your notes the words look easy and your brain says I know this, but looking at a road is not the same as having walked it."
+    "Learning is not something that happens while watching. It is a physical change in the connections between neurons, and connections that are used together grow stronger. The channel draws this as a forest with no path through it: every attempt to remember something tramples the same line of grass a little flatter, until an invisible trail becomes a road that can be walked without thinking. The image is apt because the most common way to study badly is to mistake the feeling of familiarity for the presence of a path - when notes are re-read the words look easy and the brain reports that the material is already known, but looking at a road is not the same as having walked it."
    ],
    "image": {
     "videoId": "bNu26dHGDtY",
@@ -29,21 +29,21 @@
     }
    ],
    "why": [
-    "A memory is a pattern of connections that has been made easier to fire together. Every successful recall is a rehearsal of exactly that pattern, so the act of pulling something out of your head strengthens the thing you pulled. Merely seeing the material again runs a much weaker version of the same pattern - the sensory input does most of the work, and the memory itself barely has to fire."
+    "A memory is a pattern of connections that has become easier to fire together. Every successful recall rehearses exactly that pattern, so the act of retrieving something strengthens it. Merely seeing the material again runs a much weaker version of the same pattern - the sensory input does most of the work, and the memory itself barely has to fire."
    ],
    "background": [
     "The idea has a name and a date. Donald Hebb proposed in 1949 that when one neuron repeatedly helps fire another, the connection between them strengthens - usually summarized as neurons that fire together, wire together. Modern neuroscience keeps the core of it under the name synaptic plasticity, and it is the reason practice, not exposure, changes the brain.",
     "The forest illustration in the source video is credited in its own description to Halo Neuroscience's video on the neuroscience of learning."
    ],
    "examples": [
-    "A forest is a schema. Once you know 'forest', every new tree finds its place. A fact without a forest is a tree in a shopping cart.",
-    "Example: learn 'entropy' in physics, then meet it again in an information-theory paper - the second time you feel the forest grow."
+    "A forest is a schema. Once the forest exists, every new tree finds its place. A fact without a forest is a tree in a shopping cart.",
+    "Example: learn 'entropy' in physics, then meet it again in an information-theory paper - the second encounter connects to the first instead of standing alone."
    ]
   },
   {
    "heading": "The active-recall loop",
    "teach": [
-    "The method itself is embarrassingly small. Take in one piece of information, close the source, force your brain to produce the information from memory alone, then check yourself against the source and repeat until the reproduction is right without help. It is the difference between recognizing a face in a crowd and being able to draw the face, and the uncomfortable part is exactly the point. Written out, the loop is short, and the only hard rule is that the unit stays small - not a chapter, not a lecture. The first attempt is supposed to be poor: it makes the initial contact between the neurons that will hold the memory, and the second attempt is where the path starts to widen."
+    "The method itself is small. Take in one piece of information, close the source, produce the information from memory alone, then check the result against the source and repeat until the reproduction is correct without help. It is the difference between recognizing a face in a crowd and being able to draw the face, and the uncomfortable part is exactly the point. Written out, the loop is short, and the only hard rule is that the unit stays small - not a chapter, not a lecture. The first attempt is supposed to be poor: it makes the initial contact between the neurons that will hold the memory, and the second attempt is where the path starts to widen."
    ],
    "quotes": [
     {
@@ -60,11 +60,11 @@
     }
    ],
    "list": [
-    "Take one small piece of information - not a whole chapter.",
-    "Close the source completely.",
-    "Reformulate it in your own words.",
-    "Go back to the source, check what you missed, and try again.",
-    "Repeat until you can articulate it without looking - only then move on."
+    "One small piece of information at a time - not a whole chapter.",
+    "The source is closed completely.",
+    "The information is reformulated in the learner's own words.",
+    "The source is reopened, the gaps are checked, and the attempt is repeated.",
+    "Repetition continues until the material can be articulated without looking; only then does the next piece begin."
    ],
    "diagram": {
     "kind": "cycle",
@@ -76,7 +76,7 @@
     ]
    },
    "examples": [
-    "A worked rep: read the claim 'spacing beats cramming'. Close the page. Say it back: 'spreading reviews over days beats one long session.' Open the page. You missed 'because forgetting between sessions makes each review work harder'. Close it again. Try the fuller version.",
+    "A worked rep: read the claim 'spacing beats cramming'. Close the page. Say it back: 'spreading reviews over days beats one long session.' Open the page. The first attempt missed 'because forgetting between sessions makes each review work harder'. Close it again. Try the fuller version.",
     "Too big: 'explain chapter 3'. Right size: 'explain what the testing effect is, in one sentence'."
    ],
    "why": [
@@ -95,7 +95,7 @@
     "caption": "Stop Using Active Recall in 2027, Do This Instead - Justin Sung"
    },
    "teach": [
-    "A learning coach sharpens the vocabulary here, and the sharpening is useful. Active recall is a family of techniques, not one technique, and the family splits in two. Retrieval is producing the answer from memory. Recognition is reading the answer and deciding that it makes sense. Recognition is much easier, much faster, and mostly useless, because it manufactures the illusion of fluency - the warm feeling of understanding something you have only ever seen while it was open in front of you. That is the exact mechanism by which highlighting and re-reading fail while feeling like they work."
+    "A learning coach sharpens the vocabulary here, and the sharpening is useful. Active recall is a family of techniques, not one technique, and the family splits in two. Retrieval is producing the answer from memory. Recognition is reading the answer and judging that it makes sense. Recognition is much easier, much faster, and mostly useless, because it manufactures the illusion of fluency - the sense of understanding something that has only ever been seen while it was open in front of the reader. That is the exact mechanism by which highlighting and re-reading fail while feeling like they work."
    ],
    "quotes": [
     {
@@ -112,15 +112,15 @@
     }
    ],
    "why": [
-    "Recognition only needs a match between what is in front of you and something stored. The material supplies most of the information, so very little has to come from memory. Retrieval has to rebuild the whole answer from the stored pattern, which is precisely the operation you want to be good at when the page is gone."
+    "Recognition only needs a match between the material in front of the reader and something stored. The material supplies most of the information, so very little has to come from memory. Retrieval has to rebuild the whole answer from the stored pattern, which is precisely the operation that matters when the page is gone."
    ],
    "background": [
-    "Psychologists call your sense of how well you remember something a judgment of learning, and the research on those judgments shows a systematic error: fluency - how easily material goes down - gets mistaken for knowledge. That is why re-reading and highlighting feel so effective while doing so little.",
-    "Recognition memory - the sense that you have seen something before - is cheap to generate and easy to inflate. Recall, producing the thing with nothing in front of you, is the harder and more honest test."
+    "Psychologists call the sense of how well something has been remembered a judgment of learning, and the research on those judgments shows a systematic error: fluency - how easily material goes down - gets mistaken for knowledge. That is why re-reading and highlighting feel so effective while doing so little.",
+    "Recognition memory - the sense that something has been seen before - is cheap to generate and easy to inflate. Recall, producing the material with nothing in front of the reader, is the harder and more honest test."
    ],
    "examples": [
     "Re-reading a chapter feels fluent because the page feels familiar - that is recognition of the page, not recall of the idea.",
-    "The honest test: after one read, close the book and write what you remember. Usually three items. That is the real score."
+    "The honest test: after one read, close the book and write down what remains in memory. Usually three items. That is the real score."
    ]
   },
   {
@@ -130,7 +130,7 @@
     "caption": "The Secret to Remembering Things Long-Term - Yanjaa"
    },
    "teach": [
-    "One more piece of the system is rhythm. Brief sessions spread across days beat a single heroic cram, because each return to the material re-opens the path just as it starts to fade, and the student the video follows scored perfectly using exactly that pattern. The video puts the alternative bluntly - if you cram, you retain the information briefly, which is close to not having studied at all - so the practical choice is between a small amount of work repeated often and a large amount of work thrown away."
+    "One more piece of the system is rhythm. Brief sessions spread across days beat a single long cram, because each return to the material re-opens the path just as it starts to fade, and the student followed in the video scored perfectly using exactly that pattern. The video states the alternative plainly - cramming retains the information only briefly, which is close to not having studied at all - so the practical choice is between a small amount of work repeated often and a large amount of work thrown away."
    ],
    "quotes": [
     {
@@ -150,7 +150,7 @@
     "The spacing effect - distributed practice beating massed practice - has been replicated for over a century. A 2006 meta-analysis by Cepeda and colleagues, pooling hundreds of experiments, found it one of the most robust findings in the learning literature."
    ],
    "examples": [
-    "Same four hours: (a) all tonight - forget most by Friday; (b) one hour tonight, one in two days, one in a week, one in a month - nearly all survives.",
+    "Same four hours: (a) all in one night - most is forgotten by Friday; (b) one hour tonight, one in two days, one in a week, one in a month - nearly all survives.",
     "A deck reviewed on day 1, 3, 7 and 21 beats the same deck reviewed four times on day 1."
    ]
   },
@@ -158,10 +158,10 @@
    "heading": "It's supposed to feel hard",
    "examples": [
     "First attempt: 'harder is better.' Second attempt: 'conditions that make practice harder now and memory stronger later.'",
-    "Re-reading feels smooth. Smooth feels like learning. That feeling is the trap."
+    "Re-reading feels smooth, and smoothness is easily mistaken for learning; that impression is the trap."
    ],
    "teach": [
-    "Struggling to explain something in your own words feels like a verdict on you, so most people stop at the first failure and go back to re-reading, which feels fine and teaches nothing. The channel's claim is the opposite of that instinct: the struggle is the mechanism working, not the mechanism failing. The correct response to a bad first attempt is to look at the source again and make a second, better attempt - not to abandon the method. There are also three ways to do the reformulation, and the channel ranks them: doing it silently in your mind is the weakest, saying it out loud is better, and writing it by hand is best - probably the least popular of the three, and the one it recommends anyway."
+    "Struggling to explain something in the learner's own words feels like a verdict on the learner, so most people stop at the first failure and go back to re-reading, which feels fine and teaches nothing. The channel's claim is the opposite of that instinct: the struggle is the mechanism working, not the mechanism failing. The correct response to a bad first attempt is to consult the source again and make a second, better attempt - not to abandon the method. Reformulation also comes in three forms, which the channel ranks: doing it silently in the mind is the weakest, saying it out loud is better, and writing it by hand is best - probably the least popular of the three, and the one it recommends anyway."
    ],
    "quotes": [
     {
@@ -178,10 +178,10 @@
     }
    ],
    "why": [
-    "Difficulty during practice is a poor signal of learning and often an inverted one. Conditions that slow you down now - spacing, testing, mixing topics, producing instead of reading - tend to improve retention later, while conditions that feel smooth tend to do the opposite."
+    "Difficulty during practice is a poor signal of learning and often an inverted one. Conditions that slow the learner down now - spacing, testing, mixing topics, producing instead of reading - tend to improve retention later, while conditions that feel smooth tend to do the opposite."
    ],
    "background": [
-    "Bjork named desirable difficulties in the 1990s, and the term gathers several findings under one roof. The generation effect (Slamecka and Graf, 1978) shows you remember what you produced yourself better than what you read. The testing effect shows the same for what you retrieved. The counterintuitive part is consistent across them: these manipulations usually make performance look worse during learning and better later, so your in-the-moment sense of progress is a bad guide."
+    "Bjork named desirable difficulties in the 1990s, and the term gathers several findings under one roof. The generation effect (Slamecka and Graf, 1978) shows that material produced by the learner is remembered better than material read. The testing effect shows the same for what was retrieved. The counterintuitive part is consistent across them: these manipulations usually make performance look worse during learning and better later, so the in-the-moment sense of progress is a bad guide."
    ],
    "cover": "assets/sections/study-perfectly-5.jpg"
   },
@@ -192,7 +192,7 @@
     "caption": "A Better Way to Take Notes - Benjamin Keep"
    },
    "teach": [
-    "Once you have the retrieval-versus-recognition distinction, the next question is which kind of recall to practice, and the coach's answer is that there is no best one - it depends on the goal. Isolated facts (dates, definitions, the third paragraph of a page) need one kind of drilling, and that is what memory champions train. Understanding something (how concepts connect, how one fact influences another) needs integrated recall - a slower, less flashy kind of practice that most people never deliberately do. Getting this mismatch wrong is expensive, because perfect practice of the wrong skill still costs the same hours."
+    "Once the retrieval-versus-recognition distinction is in place, the next question is which kind of recall to practice, and the coach's answer is that there is no best one - it depends on the goal. Isolated facts (dates, definitions, the third paragraph of a page) need one kind of drilling, and that is what memory champions train. Understanding something (how concepts connect, how one fact influences another) needs integrated recall - a slower, less conspicuous kind of practice that most people never deliberately do. Getting this mismatch wrong is expensive, because perfect practice of the wrong skill still costs the same hours."
    ],
    "quotes": [
     {
@@ -209,10 +209,10 @@
     }
    ],
    "why": [
-    "Practice strengthens what it exercises. If you drill isolated facts, you get faster at isolated facts - and the exam or job that asks you to connect ideas will find you prepared for a different test than the one in front of you."
+    "Practice strengthens what it exercises. Drilling isolated facts makes the learner faster at isolated facts - and the exam or job that asks for connected ideas will find the learner prepared for a different test than the one in front of them."
    ],
    "background": [
-    "This maps onto transfer-appropriate processing (Morris, Bransford and Franks, 1977): memory is best when the way you learned matches the way you will be asked to use it. Studying for recognition prepares you for recognition questions; studying for production prepares you for the exam that says explain this. If the goal is understanding connections, practicing isolated recall is practicing a different test."
+    "This maps onto transfer-appropriate processing (Morris, Bransford and Franks, 1977): memory is best when the way material was learned matches the way it will be used. Studying for recognition prepares for recognition questions; studying for production prepares for the exam that says explain this. If the goal is understanding connections, practicing isolated recall is practicing a different test."
    ],
    "examples": [
     "Goal 'recognize a wine' -> tasting practice. Goal 'explain wine' -> writing about it. Goal 'remember a name' -> retrieval with faces.",
@@ -222,7 +222,7 @@
   {
    "heading": "Interleaving and dual coding",
    "teach": [
-    "A med-school channel ranks eight evidence-based study strategies, and three of them are worth spelling out. Small study groups of two or three work through motivation and accountability - any bigger and the hangout wins. Dual coding means letting the same concept enter through several formats - read it, watch it, draw it - until it clicks. Interleaving means deliberately switching topics inside one session, so your brain has to find the links and the differences between them instead of settling into one comfortable groove."
+    "A med-school channel ranks eight evidence-based study strategies, and three of them are worth spelling out. Small study groups of two or three work through motivation and accountability - any bigger and socializing outweighs the accountability. Dual coding means letting the same concept enter through several formats - reading it, watching it, drawing it - until it clicks. Interleaving means deliberately switching topics inside one session, so the brain has to find the links and the differences between them instead of settling into one comfortable groove."
    ],
    "image": {
     "videoId": "eqFbvX1AncY",
@@ -243,21 +243,21 @@
     }
    ],
    "why": [
-    "Switching between topics forces you to re-select the right approach each time, which is the skill you actually need on a test where the problems are mixed and unlabeled. Staying on one topic lets you ride momentum instead of judgment."
+    "Switching between topics forces a re-selection of the right approach each time, which is the skill needed on a test where the problems are mixed and unlabeled. Staying on one topic allows momentum to substitute for judgment."
    ],
    "background": [
     "Interleaving was tested directly in mathematics. Rohrer and Taylor (2007) had students practice one kind of problem in blocks or mixed with other kinds. The mixed group performed worse during practice and better on a test a week later.",
     "Dual coding traces back to Allan Paivio's work in the 1970s on verbal and imagery systems: information that arrives through two channels - words and pictures - gets two traces instead of one."
    ],
    "examples": [
-    "Twenty algebra problems of one type teach pattern-matching the block. Twenty mixed problems force you to choose the method - that is the exam condition.",
-    "Dual coding: the same idea as a sentence, a diagram and a concrete example - three doors into one room."
+    "Twenty algebra problems of one type teach pattern-matching within the block. Twenty mixed problems force the choice of method - that is the exam condition.",
+    "Dual coding: the same idea as a sentence, a diagram and a concrete example - three formats for one concept."
    ]
   },
   {
-   "heading": "Filter what you memorize",
+   "heading": "Filter what gets memorized",
    "teach": [
-    "Before any of this, there is a filter: decide what deserves to be memorized at all. Memory and memorization are not the same thing - memory is the stored result, memorization is the process, usually rote repetition - and the pipeline only works if you are honest about which facts deserve permanent space. Without that filter, high-volume studying turns into a hamster wheel of flashcards, a treadmill some students literally call Anki hell, where every new fact adds five future reviews and none of them ever end. The same logic applies to speed: the tempting metric is how much material you cover per hour, and it is the least accurate one, because fast methods often skip the thinking, the knowledge then leaks, and you pay for it later in maintenance."
+    "Before any of this, there is a filter: decide what deserves to be memorized at all. Memory and memorization are not the same thing - memory is the stored result, memorization is the process, usually rote repetition - and the pipeline only works if the learner is honest about which facts deserve permanent space. Without that filter, high-volume studying becomes an endless flashcard queue - a treadmill some students literally call Anki hell - where every new fact adds five future reviews and none of them ever end. The same logic applies to speed: the tempting metric is how much material is covered per hour, and it is the least accurate one, because fast methods often skip the thinking, the knowledge then leaks, and the cost is paid later in maintenance."
    ],
    "image": {
     "videoId": "-gqYldhjZVk",
@@ -282,21 +282,21 @@
     }
    ],
    "why": [
-    "Every card you add is a debt with compound interest: the scheduler brings it back more and more rarely only if you keep succeeding, and every failure resets the interval. A fact you never needed costs the same reviews as a fact you did."
+    "Every card added is a debt with compound interest: the scheduler brings it back more and more rarely only if the learner keeps succeeding, and every failure resets the interval. A fact that was never needed costs the same reviews as a fact that was."
    ],
    "background": [
-    "Flashcard schedulers are literally built on Ebbinghaus's curve - the popular SM-2 algorithm spaces each card further apart as you succeed with it - which is exactly why unfiltered use creates a treadmill.",
-    "Cognitive-load theory (Sweller, 1988) adds the other half of the argument: working memory is tiny, so anything you memorize without a reason spends capacity you needed for understanding."
+    "Flashcard schedulers are literally built on Ebbinghaus's curve - the popular SM-2 algorithm spaces each card further apart as the learner succeeds with it - which is exactly why unfiltered use creates a treadmill.",
+    "Cognitive-load theory (Sweller, 1988) adds the other half of the argument: working memory is tiny, so anything memorized without a reason spends capacity that understanding needed."
    ],
    "examples": [
-    "Memorize: definitions, formulas, principles. Skip: today's UI, that one error message - keep them searchable.",
-    "The decade test: will I still need it in 10 years? If not, let it be looked up, not stored."
+    "Worth memorizing: definitions, formulas, principles. Not worth it: today's UI, a single error message - those stay searchable.",
+    "The decade test: will it still be needed in 10 years? If not, it should be looked up, not stored."
    ]
   },
   {
    "heading": "The experiments at a glance",
    "teach": [
-    "Everything above rests on a small set of named studies. Here they are in one place, so you can check any of them yourself."
+    "Everything above rests on a small set of named studies. They are collected here in one place, so any of them can be checked directly."
    ],
    "table": {
     "head": [
@@ -367,18 +367,18 @@
   {
    "heading": "A small glossary",
    "teach": [
-    "The words this page uses, in plain terms."
+    "The terms this page uses, in plain terms."
    ],
    "list": [
-    "Retrieval - producing information from memory with nothing in front of you.",
-    "Recognition - matching what is in front of you against something stored; much easier and much weaker.",
-    "Fluency illusion - mistaking how easily material goes down for how well you know it.",
-    "Testing effect - being tested on something improves your memory of it more than re-studying does.",
+    "Retrieval - producing information from memory with nothing in front of the learner.",
+    "Recognition - matching the material in front of the learner against something stored; much easier and much weaker.",
+    "Fluency illusion - mistaking how easily material goes down for how well it is known.",
+    "Testing effect - being tested on something improves memory of it more than re-studying does.",
     "Spacing effect - reviews spread over time beat the same total time done at once.",
     "Desirable difficulty - practice conditions that feel harder now and leave stronger memory later.",
     "Interleaving - mixing different topics or problem types inside one session.",
     "Dual coding - taking the same idea in through two channels, like words and pictures.",
-    "Transfer-appropriate processing - memory is best when practice matches how you will use it.",
+    "Transfer-appropriate processing - memory is best when practice matches how it will be used.",
     "Cognitive load - the total mental effort a task demands; working memory is the bottleneck."
    ],
    "cover": "assets/sections/study-perfectly-10.jpg"
