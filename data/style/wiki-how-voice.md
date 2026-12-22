@@ -1,32 +1,51 @@
-# The site's writing voice - wikiHow templates (2026-12-22)
+# The site's writing voice - wikiHow templates (2026-12-22, rev 2)
 
-The template library mined from 60 wikiHow pages lives in `wiki-how-templates.md`
-(skeletons with `{adjective}` `{noun}` `{gerund}` `{adverb}` `{verb}` slots, plus the
-bare-bone step block). Use the skeletons as structure, fill the slots with our content.
+The template inventory mined from 60 wikiHow pages lives in `wiki-how-templates.md`.
+The complete comparison against wikiHow (2026-12-22) added the rules below.
 
-## How to write a guide with the templates
+## The real differences (ours vs wikiHow)
 
-1. **Section opener** - start each section with a short bold-feeling statement using a
-   skeleton: `Be {adjective}.` / `Take a {adjective} {noun}.` / `Notice {noun} when {gerund}.`
-   Keep it <= 10 words. For explanatory sections the adapted opener is
-   `Notice/Compare/Describe {noun} when {gerund}.` - imperative but not instructional.
-2. **Why** - one sentence on what it does: `This {noun} {verb}s {noun}.`
-3. **How** - one or two concrete sentences, plain words first, term second.
-4. **Example** - a recognisable situation.
-5. **Evidence** - the verbatim channel quote, attributed, introduced naturally
-   (never "I quote the library..."), then one sentence interpreting it.
-6. **Implication** - what follows from it, no motivational close.
+| wikiHow | ours (before rev 2) |
+|---|---|
+| opener: 2-5 word instruction ("Stand up straight.") | long abstract opener ("Start with the frame.") |
+| one idea per sentence, 8-14 words | 3 clauses per sentence, 25-40 words |
+| concrete action right after the reason ("Write them on sticky notes.") | abstraction ("a small experiment in attention") |
+| plain words: "a quick confidence boost" | compressed clever phrasing ("it says how much, never what for") |
+| never talks about the article itself | "This guide follows the loop...", "the library treats..." |
+| defines by doing ("Good posture can go a long way.") | defines by naming ("a constraint, not a design") |
 
-## Slots for this site
+## Rules (hard)
 
-- `{adjective}`: specific, concrete, honest, simple, short, clear, real, common
-- `{noun}`: the concept, the behaviour, the situation (never vague: "the vibe")
-- `{gerund}`: the observable action (smiling, interrupting, listening)
+1. Open a section with a 2-6 word plain statement or instruction. No "the frame", no "the map".
+2. One idea per sentence. Max 30 words per sentence (the checker fails longer ones).
+3. Average sentence length under 18 words.
+4. Every paragraph contains at least one concrete thing: a number, an example, a named
+   situation, a quote, or a colon list.
+5. Never talk about the guide or the library in the body: no "this guide", no "the library",
+   no meta about sourcing. Quotes are simply attributed: "The Hungry Psychologist puts it
+   this way: '...'".
+6. Explain like wikiHow: say what it is in five plain words, then a reason, then what to do
+   or what happens, then an example.
+7. "you" is fine. Keep the verbatim quotes exactly as captured.
+8. No promo intensifiers (very, really, powerful...) outside quotes.
 
-## Hard rules
+## Worked example (target style)
 
-- Verbatim channel quotes are NEVER rewritten, shortened or corrected.
-- Explain plainly before naming a technical term.
-- No promo intensifiers (amazing, powerful, ultimate) outside quotes.
-- "you" is allowed where it clarifies; vary sentence rhythm.
-- Sourced claims keep their channel attribution next to them.
+Intro: "Most people are better at getting gifts than at picking them. That is easy to fix.
+Picking well is a short loop you repeat for years: notice something about a person, guess
+what it means, spend time or money, then see what happened. Do it well and both people
+change. The giver learns to see someone accurately. The receiver gets proof of being seen."
+
+Section: "Give first: it is a strength, not a tax
+Start with what a gift is for. A gift is not a tax you pay for being liked. It is not a move
+in a game. Done well, it changes both people: you practice seeing someone accurately, and
+they get evidence of having been seen.
+That is why "what's the budget?" is a poor first question. A budget is a limit, not a plan.
+It says how much, never what for. The Hungry Psychologist puts the measure of strength where
+it belongs - in how much you can love, not how much you can lift - and the same correction
+works for money: not how much you can spend either."
+
+## Gate
+
+`python3 tools/check_guide_style.py data/guides/<slug>.json` must report 0 errors.
+Fix warnings where they point at real slop (abstract paragraphs, promo words).

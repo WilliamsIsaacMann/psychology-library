@@ -2,14 +2,14 @@
  "slug": "getting-friends",
  "title": "How to Get Friends",
  "kicker": "Friendship and connection",
- "subtitle": "Small talk, groups, deeper questions, and the habits that keep a friend.",
- "intro": "This guide explains how friendships start and how they last. The principles come from social psychology; the anecdotes come from YouTube and are illustrations, not evidence. Lines in quotation marks are verbatim from the captions, and the sentences connecting them are editorial.",
+ "subtitle": "Start a conversation, go one level deeper, and keep the friends you make.",
+ "intro": "Most people can talk to strangers but not keep them. Friendship is a short loop: meet someone, talk about ordinary things, share something real, then show up again. Do it well and both people change. You learn to listen, and they get proof that someone noticed them. The loop breaks in a few places: skipping the small talk, winning the room instead of one person, and going deep too fast.",
  "sections": [
   {
-   "heading": "Small talk opens the door",
+   "heading": "Start with small talk",
    "paras": [
-    "Start small. Friendship rarely begins with a deep conversation; it begins with ordinary remarks, repeated over time.",
-    "The point of small talk is not to impress. It is to make talking cheap - easy to enter, easy to leave, low stakes on both sides."
+    "Say something ordinary. Friendship rarely starts with a deep talk. It starts small: the same bus stop, the same class, the same coffee line, over weeks.",
+    "Keep it cheap to enter. Small talk is not for impressing anyone. It makes talking easy: easy to start, easy to leave, little at stake on either side."
    ],
    "quotes": [
     {
@@ -18,11 +18,11 @@
     }
    ],
    "examples": [
-    "What it is: light talk about something both people can see - the room, the queue, the weather - offered cheerfully, so a conversation with a stranger costs little to start.",
-    "Lines that work ask about shared ground: how you know the host, whether the long talk was worth it, whether the coffee is always this slow, what someone is working on.",
-    "Lines that fail: a bare question about a job with no follow-up, or five interview questions in a row with nothing shared in return.",
-    "The formula: notice something shared, name it aloud, return the question (what brought you here?), and offer something small back.",
-    "About the 70% figure: it is SECONDARY, from Zoomology, and should be read as a rough number. The mechanism behind it is well supported - people come to like what they see often, and like those who are nearby."
+    "What it is: light talk about what both of you can see, like the room, the queue, or the weather. Say it cheerfully, and a chat with a stranger costs almost nothing to start.",
+    "Lines that work ask about shared ground: how you know the host, whether the talk was worth it, whether the coffee is always this slow.",
+    "Lines that fail: a bare question about a job with no follow-up. Five interview questions in a row with nothing shared back also fails.",
+    "The formula: notice something shared, name it out loud, return the question, and offer something small back.",
+    "Treat the 70% figure as rough. The idea behind it is well tested: people come to like what they see often, and like those who sit nearby."
    ],
    "cover": "assets/sections/getting-friends-1.jpg",
    "videos": [
@@ -34,10 +34,10 @@
    ]
   },
   {
-   "heading": "Win one person at a time",
+   "heading": "Aim at one person",
    "paras": [
-    "Choose one person, not the whole room. Listen closely and ask something specific about what that person just said; the answerer turns toward the listener, and the rest of the group sees who is worth talking to.",
-    "Zoomology makes the point with a chilling historical figure. Take the principle, not the person."
+    "Pick one person, not the room: listen closely and ask something specific about what that person just said. They turn toward you, and the group sees who is worth talking to.",
+    "Zoomology makes the point with a chilling historical figure: even a crowd is won one person at a time. Take the principle, not the person."
    ],
    "quotes": [
     {
@@ -46,9 +46,9 @@
     }
    ],
    "examples": [
-    "A group of six is a stage; a group of two is a room. Peel one person off with a specific question and make that single connection first.",
-    "At a party, the quiet person at the edge beats the circle by the snacks: one twenty-minute conversation does more than ten shallow ones.",
-    "Follow up one to one. A generic 'great meeting everyone' loses to a specific reference - asking how someone's thesis defense went."
+    "Six people is a stage. Two is a room. Ask one person a specific question and finish that single connection first.",
+    "At a party, the quiet person by the wall beats the circle by the snacks. One twenty-minute talk does more than ten shallow ones.",
+    "Follow up one to one. 'Great meeting everyone' loses to a specific note: 'How did your thesis defense go?'"
    ],
    "cover": "assets/sections/getting-friends-2.jpg",
    "videos": [
@@ -62,8 +62,8 @@
   {
    "heading": "Your body talks first",
    "paras": [
-    "Posture is read before sentences are. Turn your shoulders off a straight face-to-face line, keep arms and legs open rather than crossed, and smile most of the time - not all of it.",
-    "The message these signals send is safety. People read a body faster than they parse words, and an open one tends to be answered with an open one."
+    "Posture is read before words. Turn your shoulders off a straight face-to-face line. Keep arms and legs open, not crossed. Smile most of the time, about 80%, not all of it.",
+    "These signals say safety. People read a body faster than they parse a sentence. An open body tends to get an open body back: crossed arms usually meet crossed arms."
    ],
    "quotes": [
     {
@@ -80,9 +80,9 @@
     }
    ],
    "examples": [
-    "Open posture: shoulders back, phone away, eyes up. A closed body says 'do not approach' before a single word is spoken.",
-    "Mirroring gently: match energy level and pace of speech, without copying gestures.",
-    "A smile that reaches the eyes reads real; a mouth-only smile reads like a mask."
+    "Open posture: shoulders back, phone away, eyes up. A closed body says 'do not approach' before you speak.",
+    "Mirror gently: match their energy and pace of speech. Do not copy their gestures.",
+    "A smile that reaches the eyes reads real. A mouth-only smile reads like a mask."
    ],
    "cover": "assets/sections/getting-friends-3.jpg",
    "videos": [
@@ -94,9 +94,10 @@
    ]
   },
   {
-   "heading": "Keep the conversation going",
+   "heading": "Keep the talk going",
    "paras": [
-    "Every sentence has jump points. These are the words a reply can bounce off: if someone says the town is too crowded, ask which town they would rather live in, or whether the countryside appeals."
+    "Every sentence has jump points: the words a reply can bounce off. If someone says the town is too crowded, ask which town they would rather live in.",
+    "Take one point and hand it back. A jump point is an opening, not a script: ask about the part with energy in it."
    ],
    "quotes": [
     {
@@ -105,9 +106,9 @@
     }
    ],
    "examples": [
-    "Sources of material: the room (the playlist carrying the night), the person (a pin, and whether it came from a conference), yourself (mid-move, life in boxes).",
-    "The answer-plus rule: never answer with one word. Add a detail and return the question. A description of a day spent chasing a bug that turned out to be a missing comma, then a question about the other person's work, does both.",
-    "When stuck, ask for a story - the weirdest thing that happened to the other person that week."
+    "Your material: the room (the playlist carrying the night), the person (a pin, and where it came from), yourself (mid-move, life in boxes).",
+    "The answer-plus rule: never answer with one word. Add a detail, then return the question. 'I spent all day chasing a bug that was a missing comma. What are you working on?' does both.",
+    "When stuck, ask for a story: the weirdest thing that happened to them that week."
    ],
    "cover": "assets/sections/getting-friends-4.jpg",
    "videos": [
@@ -119,10 +120,10 @@
    ]
   },
   {
-   "heading": "Trade closed questions for open ones",
+   "heading": "Ask open questions",
    "paras": [
-    "Observational statements beat interviews. Instead of asking how someone is, name something both of you can see and add to it: the weather, the queue, the spot where you are both standing.",
-    "The next step is swapping closed questions, which take one-word answers, for open ones starting with why, how, or what that was like."
+    "Observation beats interview. Instead of asking how someone is, name something you both can see and add to it: the weather, the queue, the spot where you both stand.",
+    "Then swap closed questions for open ones. 'Was it fun?' gets one word. 'What was the best part?' gets a story."
    ],
    "quotes": [
     {
@@ -135,9 +136,9 @@
     }
    ],
    "examples": [
-    "Weak: asking how the weekend was. Strong: asking what happened, or whether anything ridiculous did. Open questions get stories; yes/no questions get walls.",
-    "Follow the energy: when someone talks faster or leans in, ask about that thing - what exactly was built, how it broke.",
-    "The echo: when someone mentions returning from Japan, repeat 'Japan' and ask what surprised them most."
+    "Weak: 'How was your weekend?' Strong: 'What happened this weekend, anything ridiculous?' Open questions get stories; yes/no questions get walls.",
+    "Follow the energy. When someone talks faster or leans in, ask about that thing: what exactly was built, how it broke.",
+    "The echo: when someone mentions a trip to Japan, repeat 'Japan' and ask what surprised them most."
    ],
    "cover": "assets/sections/getting-friends-5.jpg",
    "videos": [
@@ -149,9 +150,9 @@
    ]
   },
   {
-   "heading": "Go deeper with personal questions",
+   "heading": "Climb one rung at a time",
    "paras": [
-    "Closeness needs honesty from both sides. Small talk opens the door, but in a 1997 experiment, pairs of strangers who worked through increasingly personal questions felt far closer than pairs left to chat freely.",
+    "Closeness needs honesty from both sides. Small talk opens the door, but depth needs a real answer. In a 1997 experiment, pairs of strangers worked through increasingly personal questions. They felt far closer than pairs left to chat freely.",
     "The exact list matters less than the shape: escalating honesty, one rung at a time, with both people climbing."
    ],
    "quotes": [
@@ -162,7 +163,7 @@
    ],
    "examples": [
     "The ladder: preferences (a favorite movie), experiences (weekend activities), values (what someone would regret not doing), then vulnerability (what someone is struggling with).",
-    "One of the 36 questions asks what someone would change about how they were raised - a question for after warmth exists.",
+    "One of the 36 questions asks what someone would change about how they were raised. Save it for after warmth exists.",
     "Pace rule: one level deeper per meeting, not per minute."
    ],
    "cover": "assets/sections/getting-friends-6.jpg",
@@ -175,43 +176,43 @@
    ]
   },
   {
-   "heading": "Be a friend worth keeping",
+   "heading": "Be the friend who stays",
    "paras": [
-    "Everything above gets you into the room. The habits below keep you there. None of them is a trick:"
+    "Everything above gets you into the room. The habits below keep you there. Pick 2 to practice this week:"
    ],
    "list": [
-    "Remember details - names, plans, worries - and ask about them later.",
-    "Start things: most people wait, so whoever texts first ends up with the friends.",
+    "Remember details: names, plans, worries. Ask about them later.",
+    "Start things. Most people wait, so whoever texts first ends up with the friends.",
     "Invite clearly: an activity, a day, a time.",
-    "Be reliable: do what you said you would do.",
+    "Be reliable. Do what you said you would do.",
     "Listen without fixing, unless someone asks for a fix.",
     "Share something real, so others are allowed to do the same.",
-    "Let friendships have seasons: some fade with no one at fault."
+    "Let friendships have seasons. Some fade with no one at fault."
    ],
    "examples": [
     "The friend worth having remembers small things, keeps promises, and shows up when it is inconvenient.",
     "In practice: put the birthday in the calendar, reply when it matters, and do not call only when you need something.",
-    "The asymmetry test: if a behavior would hurt you to receive, skip it; if it would be welcome, do it."
+    "The asymmetry test: if a behavior would hurt you to receive, skip it. If it would be welcome, do it."
    ],
    "cover": "assets/sections/getting-friends-7.jpg"
   },
   {
-   "heading": "Habits that push people away",
+   "heading": "What pushes people away",
    "paras": [
-    "The same sources keep naming the same failures:"
+    "6 habits undo most friendships. Each is easy to spot:"
    ],
    "list": [
-    "Trying to win a whole group at once instead of one person at a time.",
+    "Trying to win the whole group at once, instead of one person at a time.",
     "Interviewing people instead of threading their answers into a conversation.",
-    "Monopolizing the conversation. The person who asks and listens is remembered as interesting.",
-    "Trauma-dumping in a first conversation; closeness should grow on both sides at once.",
-    "A constant smile or constant energy, which reads as fake.",
+    "Monopolizing. The person who asks and listens is remembered as interesting.",
+    "Trauma-dumping in the first conversation. Closeness should grow on both sides at once.",
+    "A constant smile or constant energy. It reads as fake.",
     "Keeping score of favors. Give because you like someone, not to make them owe you."
    ],
    "examples": [
     "Monopoly check: after five minutes of talking without a break, ask a question.",
-    "Depth has a speed limit; trauma-dumping on a new friend exceeds it.",
-    "Vanishing for months and reappearing with a catch-up proposal undercuts the friendship. Consistency is the friendship."
+    "Depth has a speed limit. Trauma-dumping on a new friend goes over it.",
+    "Vanishing for months and coming back with a catch-up plan undercuts the friendship. Consistency is the friendship."
    ],
    "cover": "assets/sections/getting-friends-8.jpg"
   }
