@@ -85,3 +85,45 @@ change - the giver learns to see someone accurately, and the receiver gets proof
 seen. Keep reading for the whole loop, from choosing to receiving, and the spots where it
 usually breaks: projecting your own taste, using surprise as pressure, and gifts with a
 hidden bill."
+
+## Rev 4 - flow (2026-12-22)
+
+The remaining complaint: ideas do not flow; "super short dumb sentences". Each sentence is
+true on its own, but none develops the last one.
+
+### Flow rules
+
+1. One idea spans 2-4 sentences: claim, then develop it (why, how, example), then move on.
+2. Given-new: start each sentence with something the previous sentence just mentioned.
+3. Short sentences (under 9 words) are for emphasis only - never three in a row.
+4. Target average 13-18 words per sentence (wikiHow averages 17.3). Hard cap 28.
+5. Connect by meaning, not glue: "because", "so", "if", "that is why" are fine;
+   "moreover"/"furthermore" are not.
+6. Never chop one idea into a stack of five-word fragments.
+
+### Worked example
+
+Before (choppy): "Learning changes the brain. What changes is the strength of connections
+between neurons. Connections used together grow stronger."
+
+After (flowing): "Learning physically changes the brain: connections between neurons that
+fire together get stronger. That is the whole mechanism - use a path and it widens, leave it
+and it fades."
+
+## Rev 5 - idea density (2026-12-22)
+
+The owner: "our ideas are missing too much things, like a sponge dried without water".
+Measured context: wikiHow's paragraphs are short (median 32 words, 2 sentences) and its
+explanatory connectors per 1,000 words are 10.5 (ours: 9.8) - so density is not longer
+paragraphs; it is a full explanation chain per idea.
+
+### Rules
+
+1. Every idea gets the full chain before the next idea starts:
+   what it is -> why it works (mechanism) -> what it looks like (concrete) -> when it fails (limit).
+2. Add sentences about the SAME idea, not new ideas. Depth, not breadth.
+3. Logical order inside a section: definition, mechanism, example, evidence, implication.
+4. A claim with no mechanism is unfinished: add the why ("because...", "that is why...").
+5. Every section names at least one limit or boundary ("unless...", "only when...").
+6. Never trade the chain for cleverness: if a sentence could be cut without losing
+   explanation, cut it; if an explanation is missing, add it.

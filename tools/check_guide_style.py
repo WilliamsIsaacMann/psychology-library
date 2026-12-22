@@ -49,18 +49,22 @@ def main(path):
                 if len(t.split()) > 10:
                     warnings.append(f"{name}: heading longer than 10 words: {t!r}")
                 continue
+            run = 0
             for sent in sentences(t):
                 n = len(sent.split())
                 lens.append(n)
-                if n > 25:
-                    errors.append(f"{name}: sentence of {n} words (cap 25): {sent[:80]!r}...")
-                elif n > 20:
+                if n > 28:
+                    errors.append(f"{name}: sentence of {n} words (cap 28): {sent[:80]!r}...")
+                elif n > 24:
                     warnings.append(f"{name}: long sentence ({n} words)")
+                run = run + 1 if n < 9 else 0
+                if run >= 3:
+                    errors.append(f"{name}: {run} short sentences in a row - develop the idea: {sent[:60]!r}...")
             if ";" in t:
                 errors.append(f"{name}: semicolon (split the sentence): {t[:70]!r}")
             for m in JARGON.finditer(t):
                 errors.append(f"{name}: academic connector {m.group(0)!r}: {t[:70]!r}")
-            for para in (t if name.endswith(("paras", "examples", "list")) else [t]):
+            for para in [t]:
                 colons = para.count(":")
                 dashes = para.count(" - ")
                 if colons >= 2:
@@ -79,6 +83,19 @@ def main(path):
                 warnings.append(f"{name}: promo word {m.group(0)!r}")
             if name.endswith("paras") and len(t.split()) > 25 and not CONCRETE.search(t):
                 warnings.append(f"{name}: abstract paragraph (no number, example, quote or name): {t[:70]!r}...")
+    # idea density: each section must explain (mechanism) and should bound (limit)
+    MECH = re.compile(r"\b(because|means|works|happens|so that|when you|if you|that is why|which is why)\b", re.I)
+    LIMIT = re.compile(r"\b(unless|but|only if|only when|fails|doesn't work|does not work|not always|except|with limits?)\b", re.I)
+    for i, s in enumerate(g["sections"], 1):
+        texts = []
+        for k in ("paras", "teach", "why", "background"):
+            walk(s.get(k), texts)
+        prose = " ".join(texts)
+        if prose:
+            if not MECH.search(prose):
+                errors.append(f"#{i}: no mechanism sentence (why/how it works) in the explanation")
+            if not LIMIT.search(prose):
+                warnings.append(f"#{i}: no limit/caveat sentence (when it fails)")
     # quotes must be unchanged vs HEAD
     try:
         old = json.loads(subprocess.check_output(["git", "show", f"HEAD:{path}"]))
@@ -88,8 +105,14 @@ def main(path):
     except subprocess.CalledProcessError:
         warnings.append("could not compare with HEAD (file untracked?)")
     avg = sum(lens) / len(lens) if lens else 0
-    if lens and (avg < 8 or avg > 18):
-        warnings.append(f"rhythm: average sentence {avg:.1f} words (wikiHow averages 17.3; aim 12-18)")
+    if lens:
+        targets = {"1-6": (12.2, 1, 6), "7-14": (31.7, 7, 14), "15-25": (39.3, 15, 25), "26+": (16.8, 26, 99)}
+        for band_name, (target, lo, hi) in targets.items():
+            share = sum(1 for l in lens if lo <= l <= hi) / len(lens) * 100
+            if abs(share - target) > 10:
+                errors.append(f"distribution: {share:.0f}% of sentences are {band_name} words (wikiHow: {target:.0f}%)")
+        if not (14 <= avg <= 20):
+            errors.append(f"distribution: average {avg:.1f} words (wikiHow: 17.3)")
     print(f"{path}: {len(lens)} sentences, avg {avg:.1f} words, max {max(lens) if lens else 0}")
     for e in errors[:25]:
         print("ERROR  ", e)

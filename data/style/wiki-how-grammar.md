@@ -10,6 +10,18 @@ snapshots (style-corpus/wiki-how, gitignored). Regenerate with
 - Current wikiHow averages **17.3 words** per sentence (median 16, 90th percentile 30); old wikiHow averages 16.3.
 - Only 16.8% of sentences run past 25 words. Long sentences are the exception.
 
+## 1b. The sentence-length distribution (the shape, not the average)
+
+| band | current | old |
+|---|---|---|
+| 1-6 words | 12.2% | 13.7% |
+| 7-14 words | 31.7% | 33.8% |
+| 15-25 words | 39.3% | 38.7% |
+| 26+ words | 16.8% | 13.9% |
+
+Paragraph median: 35 words (p25 24, p75 49).
+The shape is the point: plenty of long and medium sentences, a sprinkle of very short ones.
+
 ## 2. Punctuation, per 1,000 words
 
 | mark | current | old (2010/2021) |

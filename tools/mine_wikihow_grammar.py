@@ -80,6 +80,15 @@ def row(name, a, b, fmt=".1f"):
 def main():
     modern = stats(load(MODERN))
     old = stats(load(OLD))
+    # distribution table
+    def lens_of(text):
+        return sorted(len(s.split()) for s in re.split(r"(?<=[.!?])\s+", text)
+                      if 2 < len(s.strip().split()) < 80)
+    def band(ls, lo, hi):
+        return sum(1 for l in ls if lo <= l <= hi) / len(ls) * 100
+    modern_l = lens_of(load(MODERN))
+    old_l = lens_of(load(OLD))
+    para_l = sorted(len(p.split()) for p in load(MODERN).splitlines() if 15 < len(p.split()) < 400)
     lines = [
         "# The Grammar of wikiHow",
         "",
@@ -93,6 +102,18 @@ def main():
         f"- Current wikiHow averages **{modern['avg_sent']:.1f} words** per sentence (median {modern['med_sent']}, "
         f"90th percentile {modern['p90_sent']}); old wikiHow averages {old['avg_sent']:.1f}.",
         f"- Only {modern['share_gt25']*100:.1f}% of sentences run past 25 words. Long sentences are the exception.",
+        "",
+        "## 1b. The sentence-length distribution (the shape, not the average)",
+        "",
+        "| band | current | old |",
+        "|---|---|---|",
+        f"| 1-6 words | {band(modern_l,1,6):.1f}% | {band(old_l,1,6):.1f}% |",
+        f"| 7-14 words | {band(modern_l,7,14):.1f}% | {band(old_l,7,14):.1f}% |",
+        f"| 15-25 words | {band(modern_l,15,25):.1f}% | {band(old_l,15,25):.1f}% |",
+        f"| 26+ words | {band(modern_l,26,99):.1f}% | {band(old_l,26,99):.1f}% |",
+        "",
+        f"Paragraph median: {para_l[len(para_l)//2]} words (p25 {para_l[len(para_l)//4]}, p75 {para_l[3*len(para_l)//4]}).",
+        "The shape is the point: plenty of long and medium sentences, a sprinkle of very short ones.",
         "",
         "## 2. Punctuation, per 1,000 words",
         "",
